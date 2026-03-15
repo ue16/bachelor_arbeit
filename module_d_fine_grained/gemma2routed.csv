@@ -1,0 +1,2999 @@
+nl,configured_request,raw_model_response,api_line,status,error
+List all stations.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": null,
+    ""offset"": null
+  }
+}
+```",GET /stations { json: null },ok,
+List stations starting from offset 10.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 10, ""offset"": 0}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 10,
+    ""offset"": 0
+  }
+}
+```",GET /stations?limit=10&offset=0 { json: null },ok,
+Show me the first 60 stations.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 60}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 60
+  }
+}
+```",GET /stations?limit=60 { json: null },ok,
+List stations starting from offset 30.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 30, ""offset"": 0}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 30,
+    ""offset"": 0
+  }
+}
+```",GET /stations?limit=30&offset=0 { json: null },ok,
+Show me the first 70 stations.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 70}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 70
+  }
+}
+```",GET /stations?limit=70 { json: null },ok,
+List stations starting from offset 50.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 50, ""offset"": 0}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 50,
+    ""offset"": 0
+  }
+}
+```",GET /stations?limit=50&offset=0 { json: null },ok,
+Show me the first 80 stations.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 80}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 80
+  }
+}
+```",GET /stations?limit=80 { json: null },ok,
+List stations starting from offset 70.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 70, ""offset"": 0}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 70,
+    ""offset"": 0
+  }
+}
+```",GET /stations?limit=70&offset=0 { json: null },ok,
+Show me the first 90 stations.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 90}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 90
+  }
+}
+```",GET /stations?limit=90 { json: null },ok,
+List stations starting from offset 90.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 90, ""offset"": 0}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 90,
+    ""offset"": 0
+  }
+}
+```",GET /stations?limit=90&offset=0 { json: null },ok,
+Get station 1.,"{""method"": ""GET"", ""path"": ""/stations/1/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 1,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/1/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Get station 2.,"{""method"": ""GET"", ""path"": ""/stations/2/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 2,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/2/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Get station 3.,"{""method"": ""GET"", ""path"": ""/stations/3/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 3,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/3/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Get station 4.,"{""method"": ""GET"", ""path"": ""/stations/4/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 4
+  }
+}
+```",GET /stations/4/weather { json: null },ok_with_warnings,"missing required args: ['from', 'to']"
+Get station 5.,"{""method"": ""GET"", ""path"": ""/stations/5/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 5,
+    ""from"": null,
+    ""to"": null,
+    ""limit"": null,
+    ""sort"": null
+  }
+}
+```",GET /stations/5/weather { json: null },ok,
+Get station 6.,"{""method"": ""GET"", ""path"": ""/stations/6/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 6,
+    ""from"": null,
+    ""to"": null,
+    ""limit"": null,
+    ""sort"": null
+  }
+}
+```",GET /stations/6/weather { json: null },ok,
+Get station 7.,"{""method"": ""GET"", ""path"": ""/stations/7/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 7,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/7/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Get station 8.,"{""method"": ""GET"", ""path"": ""/stations/8/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 8
+  }
+}
+```",GET /stations/8/weather { json: null },ok_with_warnings,"missing required args: ['from', 'to']"
+Get station 9.,"{""method"": ""GET"", ""path"": ""/stations/9/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 9
+  }
+}
+```",GET /stations/9/weather { json: null },ok_with_warnings,"missing required args: ['from', 'to']"
+Get station 10.,"{""method"": ""GET"", ""path"": ""/stations/10/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 10
+  }
+}
+```",GET /stations/10/weather { json: null },ok_with_warnings,"missing required args: ['from', 'to']"
+Get all stations.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": null,
+    ""offset"": null
+  }
+}
+```",GET /stations { json: null },ok,
+Fetch all stations.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": null,
+    ""offset"": null
+  }
+}
+```",GET /stations { json: null },ok,
+Show me all stations.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": null,
+    ""offset"": null
+  }
+}
+```",GET /stations { json: null },ok,
+Fetch weather record 1.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch weather record 2.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch weather record 3.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch weather record 4.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch weather record 5.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Get weather record 1.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Show weather record 2.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+List all weather of record 3.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+what is the weather for record 4.,"{""method"": ""GET"", ""path"": ""/stations/4/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 4,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/4/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch weather record 70.,"{""method"": ""GET"", ""path"": ""/stations/70/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 70,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/70/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch Person record 1.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch person record 2.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch person record 3.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch person record 4.,"{""method"": ""GET"", ""path"": ""/stations/4/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 4,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/4/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch person record 5.,"{""method"": ""GET"", ""path"": ""/stations/5"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 5
+  }
+}
+```",GET /stations/5 { json: null },ok,
+Get person record 1.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Show person record 2.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+List person of record 3.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+who is the person for record 4.,"{""method"": ""GET"", ""path"": ""/stations/4/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 4,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/4/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch person record 70.,"{""method"": ""GET"", ""path"": ""/stations/70/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 70
+  }
+}
+```",GET /stations/70/weather { json: null },ok_with_warnings,"missing required args: ['from', 'to']"
+Fetch stations starting from offset 60.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+what are the details of Person with ID 2,"{""method"": ""GET"", ""path"": ""/people/2"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""people_personId_get"",
+  ""arguments"": {
+    ""personId"": 2
+  }
+}
+```",GET /people/2 { json: null },ok,
+Tell me everything on Person with ID 3,"{""method"": ""GET"", ""path"": ""/people/3"", ""query"": null, ""header"": null, ""json"": null}","```json
+{""tool"":""people_personId_get"",""arguments"":{""personId"":3}}
+```",GET /people/3 { json: null },ok,
+Who is person with record 4.,"{""method"": ""GET"", ""path"": ""/people/4"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""people_personId_get"",
+  ""arguments"": {
+    ""personId"": 4
+  }
+}
+```",GET /people/4 { json: null },ok,
+what is station 7.,"{""method"": ""GET"", ""path"": ""/stations/7/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 7,
+    ""from"": null,
+    ""to"": null,
+    ""limit"": null,
+    ""sort"": null
+  }
+}
+```",GET /stations/7/weather { json: null },ok,
+fetch station 8.,"{""method"": ""GET"", ""path"": ""/stations/8/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 8,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/8/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+show me station 9.,"{""method"": ""GET"", ""path"": ""/stations/9"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 9
+  }
+}
+```",GET /stations/9 { json: null },ok,
+List stations starting from offset 10 and limit 40.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 40, ""offset"": 10}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 40,
+    ""offset"": 10
+  }
+}
+```",GET /stations?limit=40&offset=10 { json: null },ok,
+List stations starting from offset 5 and limit 109.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 109, ""offset"": 5}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 109,
+    ""offset"": 5
+  }
+}
+```",GET /stations?limit=109&offset=5 { json: null },ok,
+Show me the first 60 stations from offset 10.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 60, ""offset"": 10}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 60,
+    ""offset"": 10
+  }
+}
+```",GET /stations?limit=60&offset=10 { json: null },ok,
+List all 70 stations starting from offset 30.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 30, ""offset"": 0}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 30,
+    ""offset"": 0
+  }
+}
+```",GET /stations?limit=30&offset=0 { json: null },ok,
+Show me the first 70 stations as from 20.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 70, ""offset"": 20}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 70,
+    ""offset"": 20
+  }
+}
+```",GET /stations?limit=70&offset=20 { json: null },ok,
+List 30 stations starting from offset 50.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 50, ""offset"": 0}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 50,
+    ""offset"": 0
+  }
+}
+```",GET /stations?limit=50&offset=0 { json: null },ok,
+Show me the first 80 stations from offset 100.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 80, ""offset"": 100}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 80,
+    ""offset"": 100
+  }
+}
+```",GET /stations?limit=80&offset=100 { json: null },ok,
+List  4 stations starting from offset 70.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 70, ""offset"": 0}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 70,
+    ""offset"": 0
+  }
+}
+```",GET /stations?limit=70&offset=0 { json: null },ok,
+Show me the first 90 stations at offset 80,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 90, ""offset"": 80}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 90,
+    ""offset"": 80
+  }
+}
+```",GET /stations?limit=90&offset=80 { json: null },ok,
+List 7 stations starting from offset 90.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": {""limit"": 7, ""offset"": 90}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": 7,
+    ""offset"": 90
+  }
+}
+```",GET /stations?limit=7&offset=90 { json: null },ok,
+"What's the latest weather in Berlin, DE?","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"What's the latest weather in Seattle, US?","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"What's the latest weather in Paris, FR?","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"What's the latest weather in London, GB?","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"What's the latest weather in Madrid, ES?","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Get the latest weather near coordinates 52.52, 13.405.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Get the latest weather near coordinates 48.8566, 2.3522.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Get the latest weather near coordinates 51.5074, -0.1278.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Get the latest weather near coordinates 40.4168, -3.7038.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Get the latest weather near coordinates 47.3769, 8.5417.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Show me the latest weather in Sao Paulo, BR?","{""method"": ""GET"", ""path"": ""/stations/1234"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 1234
+  }
+}
+```",GET /stations/1234 { json: null },ok,
+"Get the latest weather in Toronto, CA?","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"How is the latest weather in Beijing, CN?","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Fetch the latest weather in Goa, IN?","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"What's the latest weather in Rome, IT?","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Fetch the weather near coordinates 52.52, 13.405.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"How is the weather near coordinates 48.8566, 2.3522.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Show the latest weather near coordinates 51.5074, -0.1278.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Get the weather near coordinates 40.4168, -3.7038.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"weather near coordinates -47.3769,-8.5417.","{""method"": ""GET"", ""path"": ""/stations/-473769/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": ""-473769"",
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/-473769/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Fetch the most recent weather report for station 18 using metric units.,"{""method"": ""GET"", ""path"": ""/stations/18"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""X-Units"": ""metric""
+  }
+}
+```",GET /stations/18 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Retrieve the latest weather data from station 18 in imperial units.,"{""method"": ""GET"", ""path"": ""/stations/18"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/18 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Show the current weather conditions at station 18 (metric).,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""metric"": ""temperature""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['metric']
+Get the newest weather reading for station 18 using imperial measurements.,"{""method"": ""GET"", ""path"": ""/stations/18"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/18 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Pull the latest climate information for station 18 in metric units.,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""metric"": ""temperature""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['metric']
+Obtain the most up-to-date weather stats from station 18 (imperial).,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Request the current weather snapshot for station 18 using metric.,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""metric"": ""temperature""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['metric']
+Access the latest meteorological data for station 18 in imperial units.,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Check the latest weather update for station 18 (metric system).,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""metric"": ""temperature""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['metric']
+Get the current atmospheric conditions at station 18 using imperial.,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Retrieve real-time weather information for station 18 in metric units.,"{""method"": ""GET"", ""path"": ""/stations/18"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""X-Units"": ""metric""
+  }
+}
+```",GET /stations/18 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Fetch the latest station 18 weather report in imperial format.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Pull current weather readings for station 18 using metric measurements.,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""metric"": ""temperature""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['metric']
+Request the newest weather conditions from station 18 (imperial units).,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Get up-to-date weather data for station 18 in metric.,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""limit"": null,
+    ""sort"": null
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Retrieve the latest environmental readings from station 18 (imperial).,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Check the most recent weather metrics for station 18.,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18
+  }
+}
+```",GET /stations/18/weather { json: null },ok_with_warnings,"missing required args: ['from', 'to']"
+Access the newest weather update from station 18.,"{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/18/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Show me the latest recorded weather at station 18.,"{""method"": ""GET"", ""path"": ""/stations/18"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 18
+  }
+}
+```",GET /stations/18 { json: null },ok,
+Retrieve all stations associated with location 1.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": null,
+    ""offset"": null
+  }
+}
+```",GET /stations { json: null },ok,
+Fetch the list of stations available at location 2.,"{""method"": ""GET"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_get"",
+  ""arguments"": {
+    ""limit"": null,
+    ""offset"": null
+  }
+}
+```",GET /stations { json: null },ok,
+Show me the stations that belong to location 3.,"{""method"": ""GET"", ""path"": ""/locations/3/stations"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""locations_locationId_stations_get"",
+  ""arguments"": {
+    ""locationId"": ""3""
+  }
+}
+```",GET /locations/3/stations { json: null },ok,
+Get all weather stations registered under location 4.,"{""method"": ""GET"", ""path"": ""/stations/4/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 4
+  }
+}
+```",GET /stations/4/weather { json: null },ok_with_warnings,"missing required args: ['from', 'to']"
+List every station assigned to location 5.,"{""method"": ""GET"", ""path"": ""/locations/5/stations"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""locations_locationId_stations_get"",
+  ""arguments"": {
+    ""locationId"": ""5""
+  }
+}
+```",GET /locations/5/stations { json: null },ok,
+Provide the stations mapped to location 6.,"{""method"": ""GET"", ""path"": ""/stations/6/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 6,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/6/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Return all stations found in location 7.,"{""method"": ""GET"", ""path"": ""/stations/7/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 7
+  }
+}
+```",GET /stations/7/weather { json: null },ok_with_warnings,"missing required args: ['from', 'to']"
+Display the collection of stations for location 8.,"{""method"": ""GET"", ""path"": ""/stations/8"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 8
+  }
+}
+```",GET /stations/8 { json: null },ok,
+Retrieve the complete station list for location 9.,"{""method"": ""GET"", ""path"": ""/stations/9"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 9
+  }
+}
+```",GET /stations/9 { json: null },ok,
+Delete station 101 as it was created incorrectly.,"{""method"": ""DELETE"", ""path"": ""/stations/101"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_delete"",
+  ""arguments"": {
+    ""stationId"": 101
+  }
+}
+```",DELETE /stations/101 { json: null },ok,
+Remove station 31 entirely.,"{""method"": ""GET"", ""path"": ""/stations/31/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 31,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/31/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Delete person 10 because the operational contact is no longer active.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Delete person 22 due to a duplicate profile.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Remove person 30 from the directory.,"{""method"": ""GET"", ""path"": ""/stations/30/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 30
+  }
+}
+```",GET /stations/30/weather { json: null },ok_with_warnings,"missing required args: ['from', 'to']"
+Delete station 44 and remove it from active service.,"{""method"": ""DELETE"", ""path"": ""/stations/44"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_delete"",
+  ""arguments"": {
+    ""stationId"": 44
+  }
+}
+```",DELETE /stations/44 { json: null },ok,
+Delete person 9 because the operational contact is no longer active.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Delete station 95 after migrating its data stream to a replacement device and decommissioning the old hardware.,"{""method"": ""DELETE"", ""path"": ""/stations/95"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_delete"",
+  ""arguments"": {
+    ""stationId"": 95
+  }
+}
+```",DELETE /stations/95 { json: null },ok,
+Remove station 5 now that its coverage has been transferred to station 6 and the legacy unit is retired.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+Delete station 24 (Seattle Downtown East) because it was superseded by a newer installation and should no longer appear in inventories.,"{""method"": ""DELETE"", ""path"": ""/stations/24"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_delete"",
+  ""arguments"": {
+    ""stationId"": 24
+  }
+}
+```",DELETE /stations/24 { json: null },ok,
+Delete station 47 as part of deprovisioning the mobile fleet and finalizing the asset teardown workflow.,"{""method"": ""DELETE"", ""path"": ""/stations/47"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_delete"",
+  ""arguments"": {
+    ""stationId"": 47
+  }
+}
+```",DELETE /stations/47 { json: null },ok,
+Delete person 12 after transferring all station ownerships to a new account and closing the legacy profile.,"{""method"": ""GET"", ""path"": ""/stations/12/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/12/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Remove person 7 to eliminate a duplicate entry and prevent future station assignments under the wrong identity.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Delete person 8 (staging account) now that integration tests are complete and the environment is being cleaned up.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Permanently delete person 9 as part of QA data retention cleanup, removing the test identity from the directory.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+Delete station 12 after confirming it has been replaced and should be fully removed from the active registry.,"{""method"": ""DELETE"", ""path"": ""/stations/12"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_delete"",
+  ""arguments"": {
+    ""stationId"": 12
+  }
+}
+```",DELETE /stations/12 { json: null },ok,
+"Remove person 21 as part of a consolidation effort, ensuring the deprecated profile is purged after migration.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+Show temperature alert records for station 1 at max Temperature 25C.,"{""method"": ""GET"", ""path"": ""/stations/1/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 1,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/1/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Show temperature alert records for station 2 at min temp 3.,"{""method"": ""GET"", ""path"": ""/stations/2/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 2,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/2/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Show temperature alert records for station 3 above 20.,"{""method"": ""GET"", ""path"": ""/stations/3/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 3,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/3/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Show temperature alert records for station 4 below -4.,"{""method"": ""GET"", ""path"": ""/stations/4/weather"", ""query"": {""from"": ""-4""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 4,
+    ""from"": ""-4""
+  }
+}
+```",GET /stations/4/weather?from=-4 { json: null },ok_with_warnings,missing required args: ['to']
+Show temperature alert records for station 5 above 100.,"{""method"": ""GET"", ""path"": ""/stations/5/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 5,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/5/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Retrieve cold weather alerts for station 2 when the temperature drops below -5°C.,"{""method"": ""GET"", ""path"": ""/stations/2/weather"", ""query"": {""from"": ""-5""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 2,
+    ""from"": ""-5""
+  }
+}
+```",GET /stations/2/weather?from=-5 { json: null },ok_with_warnings,missing required args: ['to']
+Display temperature alerts for station 3 when readings fall outside -2°C,"{""method"": ""GET"", ""path"": ""/stations/3/weather"", ""query"": {""from"": ""-2023-10-27"", ""to"": ""-2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 3,
+    ""from"": ""-2023-10-27"",
+    ""to"": ""-2023-10-28""
+  }
+}
+```",GET /stations/3/weather?from=-2023-10-27&to=-2023-10-28 { json: null },ok,
+Get heat alerts for station 4 if the temperature exceeds 30°C.,"{""method"": ""GET"", ""path"": ""/stations/4/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 4,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/4/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+List cold alerts for station 5 whenever temperatures go below -5°C.,"{""method"": ""GET"", ""path"": ""/stations/5/weather"", ""query"": {""from"": ""-5c"", ""to"": """"}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 5,
+    ""from"": ""-5c"",
+    ""to"": """"
+  }
+}
+```",GET /stations/5/weather?from=-5c&to= { json: null },ok,
+Show out-of-range temperature alerts for station 6 (above 28°C).,"{""method"": ""GET"", ""path"": ""/stations/6/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 6,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/6/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Retrieve hot weather alerts for station 7 when temperatures rise above 30°C.,"{""method"": ""GET"", ""path"": ""/stations/7/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 7,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/7/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Find low-temperature alerts for station 8 if it gets colder than -5°C.,"{""method"": ""GET"", ""path"": ""/stations/8/weather"", ""query"": {""from"": ""-5""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 8,
+    ""from"": ""-5""
+  }
+}
+```",GET /stations/8/weather?from=-5 { json: null },ok_with_warnings,missing required args: ['to']
+Get alerts for station 9 when temperatures are outside the normal range of -2°C,"{""method"": ""GET"", ""path"": ""/stations/9/weather"", ""query"": {""from"": ""-2"", ""to"": ""2""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 9,
+    ""from"": ""-2"",
+    ""to"": ""2""
+  }
+}
+```",GET /stations/9/weather?from=-2&to=2 { json: null },ok,
+Show heat-related alerts for station 10 when the temperature goes above 30°C.,"{""method"": ""GET"", ""path"": ""/stations/10/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 10,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/10/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Retrieve cold weather alerts for station 11 if the temperature falls under -5°C.,"{""method"": ""GET"", ""path"": ""/stations/11/weather"", ""query"": {""from"": ""-5c"", ""to"": """"}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 11,
+    ""from"": ""-5c"",
+    ""to"": """"
+  }
+}
+```",GET /stations/11/weather?from=-5c&to= { json: null },ok,
+Display temperature alerts for station 12 when values are above 30°C.,"{""method"": ""GET"", ""path"": ""/stations/12/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/12/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Show heat-related alerts for station 10 when the temperature goes above 31°C.,"{""method"": ""GET"", ""path"": ""/stations/10/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 10,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/10/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Get cold threshold alerts for station 12 for readings below -9°C.,"{""method"": ""GET"", ""path"": ""/stations/12/weather"", ""query"": {""from"": ""-9999-01-01"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""from"": ""-9999-01-01"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/12/weather?from=-9999-01-01&to=2023-10-27 { json: null },ok,
+Fetch hot alerts for station 13 when temperatures reach more than 33°C.,"{""method"": ""GET"", ""path"": ""/stations/13/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 13,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/13/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Retrieve cold alerts for station 16 when temperature is below -8°C.,"{""method"": ""GET"", ""path"": ""/stations/16/weather"", ""query"": {""from"": ""-8c"", ""to"": """"}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 16,
+    ""from"": ""-8c"",
+    ""to"": """"
+  }
+}
+```",GET /stations/16/weather?from=-8c&to= { json: null },ok,
+Get the latest weather report for station 92 using imperial units.,"{""method"": ""GET"", ""path"": ""/stations/92/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 92,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/92/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+Display the most recent weather conditions for station 143 in Fahrenheit and mph.,"{""method"": ""GET"", ""path"": ""/stations/143/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28"", ""sort"": ""observedAt_asc""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 143,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""limit"": null,
+    ""sort"": ""observedAt_asc""
+  }
+}
+```",GET /stations/143/weather?from=2023-10-27&sort=observedAt_asc&to=2023-10-28 { json: null },ok,
+Display the most recent weather report for station 146 using imperial units.,"{""method"": ""GET"", ""path"": ""/stations/146/weather"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 146,
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/146/weather { json: null },ok_with_warnings,"missing required args: ['from', 'to'] | dropped unknown args: ['X-Units']"
+Show the latest weather conditions for station 47 in imperial units.,"{""method"": ""GET"", ""path"": ""/stations/47/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 47,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/47/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+"Update station 12 by renaming it to 'Central Park Sensor', moving it to location 5, and reassigning ownership to person 9 in one change.","{""method"": ""PUT"", ""path"": ""/stations/12"", ""query"": null, ""header"": null, ""json"": {""name"": ""Central Park Sensor"", ""locationId"": 5, ""ownerId"": 9}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""body"": {
+      ""name"": ""Central Park Sensor"",
+      ""locationId"": 5,
+      ""ownerId"": 9
+    }
+  }
+}
+```","PUT /stations/12 { json: {""name"": ""Central Park Sensor"", ""locationId"": 5, ""ownerId"": 9} }",ok,
+"Reconfigure station 63 to 'Riverside Gauge', switch it to location 8, and set person 4 as the new owner.","{""method"": ""PUT"", ""path"": ""/stations/63"", ""query"": null, ""header"": null, ""json"": {""name"": ""Riverside Gauge"", ""locationId"": 8, ""ownerId"": 4}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 63,
+    ""body"": {
+      ""name"": ""Riverside Gauge"",
+      ""locationId"": 8,
+      ""ownerId"": 4
+    }
+  }
+}
+```","PUT /stations/63 { json: {""name"": ""Riverside Gauge"", ""locationId"": 8, ""ownerId"": 4} }",ok,
+Change station 2 to 'North Ridge Primary' while also assigning it to location 1 and person 1 for ownership.,"{""method"": ""PUT"", ""path"": ""/stations/1"", ""query"": null, ""header"": null, ""json"": {""name"": ""North Ridge Primary"", ""locationId"": 1, ""ownerId"": 1}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 1,
+    ""body"": {
+      ""name"": ""North Ridge Primary"",
+      ""locationId"": 1,
+      ""ownerId"": 1
+    }
+  }
+}
+```","PUT /stations/1 { json: {""name"": ""North Ridge Primary"", ""locationId"": 1, ""ownerId"": 1} }",ok,
+"Update station 24 to 'Seattle Downtown East', move it under location 3, and transfer ownership responsibility to person 4.","{""method"": ""PUT"", ""path"": ""/stations/24"", ""query"": null, ""header"": null, ""json"": {""name"": ""Seattle Downtown East"", ""locationId"": 3, ""ownerPersonId"": 4}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 24,
+    ""body"": {
+      ""name"": ""Seattle Downtown East"",
+      ""locationId"": 3,
+      ""ownerPersonId"": 4
+    }
+  }
+}
+```","PUT /stations/24 { json: {""name"": ""Seattle Downtown East"", ""locationId"": 3, ""ownerPersonId"": 4} }",ok,
+Revise person 1 by setting the name to 'Ada Lovelace (Admin)' and changing the email to ada.admin@example.com.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Update person 15 to 'Katherine G. Johnson' and switch the email to katherine.johnson@example.org in the same request.,,"```json
+{
+  ""tool"": ""people_put"",
+  ""arguments"": {
+    ""personId"": 15,
+    ""body"": {
+      ""name"": ""Katherine G. Johnson"",
+      ""email"": ""katherine.johnson@example.org""
+    }
+  }
+}
+```",,invalid_router_output,invalid tool: people_put
+Adjust person 21 by renaming the record to 'Marie Curie (Research)' and updating the email to marie.curie+research@example.org.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+Register 'Alan Turing' as a person (alan.turing@example.org).,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Create a station named 'Harbour Anemometer' linked to locationId 21 and owned by personId 7.,"{""method"": ""POST"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": {""name"": ""Harbour Anemometer"", ""locationId"": ""21"", ""ownerId"": ""7""}}","```json
+{
+  ""tool"": ""stations_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Harbour Anemometer"",
+      ""locationId"": ""21"",
+      ""ownerId"": ""7""
+    }
+  }
+}
+```","POST /stations { json: {""name"": ""Harbour Anemometer"", ""locationId"": ""21"", ""ownerId"": ""7""} }",ok,
+Register a new station 'Old Town Rooftop' at location 22 with person 8 as the owner.,"{""method"": ""POST"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": {""name"": ""Old Town Rooftop"", ""locationId"": 22, ""ownerId"": 8}}","```json
+{
+  ""tool"": ""stations_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Old Town Rooftop"",
+      ""locationId"": 22,
+      ""ownerId"": 8
+    }
+  }
+}
+```","POST /stations { json: {""name"": ""Old Town Rooftop"", ""locationId"": 22, ""ownerId"": 8} }",ok,
+Batch insert three observations into station 12 at 2-hour intervals starting 2026-02-01T00:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/12/weather"", ""query"": {""from"": ""2026-02-01T00:00:00Z"", ""to"": ""2026-02-01T02:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""from"": ""2026-02-01T00:00:00Z"",
+    ""to"": ""2026-02-01T02:00:00Z""
+  }
+}
+```",GET /stations/12/weather?from=2026-02-01T00%3A00%3A00Z&to=2026-02-01T02%3A00%3A00Z { json: null },ok,
+Insert a small batch of weather readings for station 33 spanning 2026-02-03T06:00:00Z to 2026-02-03T10:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/33/weather"", ""query"": {""from"": ""2026-02-03T06:00:00Z"", ""to"": ""2026-02-03T10:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 33,
+    ""from"": ""2026-02-03T06:00:00Z"",
+    ""to"": ""2026-02-03T10:00:00Z""
+  }
+}
+```",GET /stations/33/weather?from=2026-02-03T06%3A00%3A00Z&to=2026-02-03T10%3A00%3A00Z { json: null },ok,
+Run an advanced query for Berlin (DE) returning temperature and humidity with hourly averages from 2025-12-05T00:00:00Z to 2025-12-12T00:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-05T00:00:00Z"", ""to"": ""2025-12-12T00:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-05T00:00:00Z"",
+    ""to"": ""2025-12-12T00:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-05T00%3A00%3A00Z&to=2025-12-12T00%3A00%3A00Z { json: null },ok,
+"Query stations 4, 8, and 15 for windSpeed with daily minimum aggregation between 2025-12-10T06:00:00Z and 2025-12-22T18:00:00Z.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-10T06:00:00Z"", ""to"": ""2025-12-22T18:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-10T06:00:00Z"",
+    ""to"": ""2025-12-22T18:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-10T06%3A00%3A00Z&to=2025-12-22T18%3A00%3A00Z { json: null },ok,
+"Run a multi-metric query (temperature, humidity, windSpeed) with daily max for all stations from 2025-12-20T00:00:00Z to 2025-12-31T23:00:00Z.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-20"", ""to"": ""2025-12-31""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-20"",
+    ""to"": ""2025-12-31""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-20&to=2025-12-31 { json: null },ok,
+"Execute an advanced query for Paris (FR) returning humidity only, aggregated as daily average between 2026-01-02T12:00:00Z and 2026-01-14T12:00:00Z.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2026-01-02T12:00:00Z"", ""to"": ""2026-01-14T12:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2026-01-02T12:00:00Z"",
+    ""to"": ""2026-01-14T12:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2026-01-02T12%3A00%3A00Z&to=2026-01-14T12%3A00%3A00Z { json: null },ok,
+"Ask for raw (no aggregation) temperature values for stations 31, 32, 33 between 2026-01-07T00:00:00Z and 2026-01-09T00:00:00Z.","{""method"": ""GET"", ""path"": ""/stations/31/weather"", ""query"": {""from"": ""2026-01-07T00:00:00Z"", ""to"": ""2026-01-09T00:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 31,
+    ""from"": ""2026-01-07T00:00:00Z"",
+    ""to"": ""2026-01-09T00:00:00Z""
+  }
+}
+```",GET /stations/31/weather?from=2026-01-07T00%3A00%3A00Z&to=2026-01-09T00%3A00%3A00Z { json: null },ok,
+Run a Zürich (CH) query for humidity and windSpeed using daily minimum aggregation from 2025-12-28T06:00:00Z to 2026-01-08T06:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-28T06:00:00Z"", ""to"": ""2026-01-08T06:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-28T06:00:00Z"",
+    ""to"": ""2026-01-08T06:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-28T06%3A00%3A00Z&to=2026-01-08T06%3A00%3A00Z { json: null },ok,
+Get a daily-average temperature summary for location 22 from 2026-01-01T06:00:00Z to 2026-01-15T18:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2026-01-01T06:00:00Z"", ""to"": ""2026-01-15T18:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2026-01-01T06:00:00Z"",
+    ""to"": ""2026-01-15T18:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2026-01-01T06%3A00%3A00Z&to=2026-01-15T18%3A00%3A00Z { json: null },ok,
+Retrieve a daily-max windSpeed summary for location 21 between 2026-01-03T00:00:00Z and 2026-01-10T12:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/21/weather"", ""query"": {""from"": ""2026-01-03T00:00:00Z"", ""to"": ""2026-01-10T12:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 21,
+    ""from"": ""2026-01-03T00:00:00Z"",
+    ""to"": ""2026-01-10T12:00:00Z""
+  }
+}
+```",GET /stations/21/weather?from=2026-01-03T00%3A00%3A00Z&to=2026-01-10T12%3A00%3A00Z { json: null },ok,
+"Update station 12 to rename it to 'Central Park Sensor', move it to location 5, and assign it to owner person 9.","{""method"": ""PUT"", ""path"": ""/stations/12"", ""query"": null, ""header"": null, ""json"": {""name"": ""Central Park Sensor"", ""locationId"": 5, ""ownerId"": 9}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""body"": {
+      ""name"": ""Central Park Sensor"",
+      ""locationId"": 5,
+      ""ownerId"": 9
+    }
+  }
+}
+```","PUT /stations/12 { json: {""name"": ""Central Park Sensor"", ""locationId"": 5, ""ownerId"": 9} }",ok,
+Reassign station 7 to location 3 and update its display name to 'Downtown Rooftop Station'.,"{""method"": ""PUT"", ""path"": ""/stations/7"", ""query"": null, ""header"": null, ""json"": {""name"": ""Downtown Rooftop Station""}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 7,
+    ""body"": {
+      ""name"": ""Downtown Rooftop Station""
+    }
+  }
+}
+```","PUT /stations/7 { json: {""name"": ""Downtown Rooftop Station""} }",ok,
+Modify station 18 by moving it under location 12 and changing the owner to person 6.,"{""method"": ""PUT"", ""path"": ""/stations/18"", ""query"": null, ""header"": null, ""json"": {""locationId"": 12, ""ownerId"": 6}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""body"": {
+      ""locationId"": 12,
+      ""ownerId"": 6
+    }
+  }
+}
+```","PUT /stations/18 { json: {""locationId"": 12, ""ownerId"": 6} }",ok,
+Reconfigure station 63: rename it to 'Riverside Gauge' and reassign it to location 8 with person 4 as owner.,"{""method"": ""PUT"", ""path"": ""/stations/63"", ""query"": null, ""header"": null, ""json"": {""name"": ""Riverside Gauge"", ""locationId"": 8, ""ownerId"": 4}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 63,
+    ""body"": {
+      ""name"": ""Riverside Gauge"",
+      ""locationId"": 8,
+      ""ownerId"": 4
+    }
+  }
+}
+```","PUT /stations/63 { json: {""name"": ""Riverside Gauge"", ""locationId"": 8, ""ownerId"": 4} }",ok,
+"Update station 2 so it belongs to location 1 and is owned by person 1, and label it 'North Ridge Primary'.","{""method"": ""PUT"", ""path"": ""/stations/2"", ""query"": null, ""header"": null, ""json"": {""locationId"": 1, ""ownerId"": 1, ""name"": ""North Ridge Primary""}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 2,
+    ""body"": {
+      ""locationId"": 1,
+      ""ownerId"": 1,
+      ""name"": ""North Ridge Primary""
+    }
+  }
+}
+```","PUT /stations/2 { json: {""locationId"": 1, ""ownerId"": 1, ""name"": ""North Ridge Primary""} }",ok,
+Update person 1: change the name to 'Ada Lovelace (Admin)' and set email to ada.admin@example.com.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Rename person 9 to 'Test User 9 - QA' and update email to testuser9.qa@example.org.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Update person 15: set the name to 'Katherine G. Johnson' and change email to katherine.johnson@example.org.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Update person 21 details: rename to 'Marie Curie (Research)' and set email to marie.curie+research@example.org.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+"Retrieve the most recent 50 weather records for station 1 between Dec 1 and Dec 3, 2025, ordered from newest to oldest.","{""method"": ""GET"", ""path"": ""/stations/1/weather"", ""query"": {""from"": ""2025-12-01"", ""to"": ""2025-12-03""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 1,
+    ""from"": ""2025-12-01"",
+    ""to"": ""2025-12-03""
+  }
+}
+```",GET /stations/1/weather?from=2025-12-01&to=2025-12-03 { json: null },ok,
+"Fetch up to 75 weather entries for station 2 from Dec 4 to Dec 6, 2025, sorted in chronological order.","{""method"": ""GET"", ""path"": ""/stations/2/weather"", ""query"": {""from"": ""2025-12-04"", ""to"": ""2025-12-06"", ""sort"": ""observedAt_asc""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 2,
+    ""from"": ""2025-12-04"",
+    ""to"": ""2025-12-06"",
+    ""sort"": ""observedAt_asc""
+  }
+}
+```",GET /stations/2/weather?from=2025-12-04&sort=observedAt_asc&to=2025-12-06 { json: null },ok,
+"Get the latest 100 weather observations recorded at station 3 between Dec 7 and Dec 9, 2025.","{""method"": ""GET"", ""path"": ""/stations/3/weather"", ""query"": {""from"": ""2025-12-07"", ""to"": ""2025-12-09""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 3,
+    ""from"": ""2025-12-07"",
+    ""to"": ""2025-12-09""
+  }
+}
+```",GET /stations/3/weather?from=2025-12-07&to=2025-12-09 { json: null },ok,
+"List up to 125 historical weather readings for station 4 from Dec 10 to Dec 13, 2025, ordered oldest first.","{""method"": ""GET"", ""path"": ""/stations/4/weather"", ""query"": {""from"": ""2025-12-10"", ""to"": ""2025-12-13""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 4,
+    ""from"": ""2025-12-10"",
+    ""to"": ""2025-12-13""
+  }
+}
+```",GET /stations/4/weather?from=2025-12-10&to=2025-12-13 { json: null },ok,
+"Show the 150 most recent weather measurements for station 5 between Dec 13 and Dec 16, 2025.","{""method"": ""GET"", ""path"": ""/stations/5/weather"", ""query"": {""from"": ""2025-12-13"", ""to"": ""2025-12-16""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 5,
+    ""from"": ""2025-12-13"",
+    ""to"": ""2025-12-16""
+  }
+}
+```",GET /stations/5/weather?from=2025-12-13&to=2025-12-16 { json: null },ok,
+"Retrieve up to 175 weather logs for station 6 from Dec 16 to Dec 19, 2025, sorted from earliest to latest.","{""method"": ""GET"", ""path"": ""/stations/6/weather"", ""query"": {""from"": ""2025-12-16"", ""to"": ""2025-12-19"", ""sort"": ""observedAt_asc""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 6,
+    ""from"": ""2025-12-16"",
+    ""to"": ""2025-12-19"",
+    ""sort"": ""observedAt_asc""
+  }
+}
+```",GET /stations/6/weather?from=2025-12-16&sort=observedAt_asc&to=2025-12-19 { json: null },ok,
+"Get the 200 newest weather reports collected at station 7 between Dec 19 and Dec 21, 2025.","{""method"": ""GET"", ""path"": ""/stations/7/weather"", ""query"": {""from"": ""2025-12-19"", ""to"": ""2025-12-21""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 7,
+    ""from"": ""2025-12-19"",
+    ""to"": ""2025-12-21""
+  }
+}
+```",GET /stations/7/weather?from=2025-12-19&to=2025-12-21 { json: null },ok,
+"Fetch historical weather data for station 8 from Dec 22 to Dec 24, 2025, starting with the oldest records (max 225).","{""method"": ""GET"", ""path"": ""/stations/8/weather"", ""query"": {""from"": ""2025-12-22"", ""to"": ""2025-12-24""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 8,
+    ""from"": ""2025-12-22"",
+    ""to"": ""2025-12-24""
+  }
+}
+```",GET /stations/8/weather?from=2025-12-22&to=2025-12-24 { json: null },ok,
+"Pull the 250 most recent weather observations for station 9 between Dec 25 and Dec 28, 2025.","{""method"": ""GET"", ""path"": ""/stations/9/weather"", ""query"": {""from"": ""2025-12-25"", ""to"": ""2025-12-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 9,
+    ""from"": ""2025-12-25"",
+    ""to"": ""2025-12-28""
+  }
+}
+```",GET /stations/9/weather?from=2025-12-25&to=2025-12-28 { json: null },ok,
+"List up to 275 weather records for station 10 from Dec 28 to Dec 31, 2025, ordered from oldest to newest.","{""method"": ""GET"", ""path"": ""/stations/10/weather"", ""query"": {""from"": ""2025-12-28"", ""to"": ""2025-12-31""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 10,
+    ""from"": ""2025-12-28"",
+    ""to"": ""2025-12-31""
+  }
+}
+```",GET /stations/10/weather?from=2025-12-28&to=2025-12-31 { json: null },ok,
+"Retrieve the latest 50 weather entries for station 11 between Dec 31, 2025 and Jan 3, 2026.","{""method"": ""GET"", ""path"": ""/stations/11/weather"", ""query"": {""from"": ""2025-12-31"", ""to"": ""2026-01-03""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 11,
+    ""from"": ""2025-12-31"",
+    ""to"": ""2026-01-03""
+  }
+}
+```",GET /stations/11/weather?from=2025-12-31&to=2026-01-03 { json: null },ok,
+"Fetch up to 75 weather observations for station 12 from Jan 3 to Jan 6, 2026, sorted in ascending time order.","{""method"": ""GET"", ""path"": ""/stations/12/weather"", ""query"": {""from"": ""2026-01-03"", ""to"": ""2026-01-06"", ""sort"": ""observedAt_asc""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""from"": ""2026-01-03"",
+    ""to"": ""2026-01-06"",
+    ""sort"": ""observedAt_asc""
+  }
+}
+```",GET /stations/12/weather?from=2026-01-03&sort=observedAt_asc&to=2026-01-06 { json: null },ok,
+"Get the 100 most recent weather readings from station 13 between Jan 6 and Jan 8, 2026.","{""method"": ""GET"", ""path"": ""/stations/13/weather"", ""query"": {""from"": ""2026-01-06"", ""to"": ""2026-01-08""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 13,
+    ""from"": ""2026-01-06"",
+    ""to"": ""2026-01-08""
+  }
+}
+```",GET /stations/13/weather?from=2026-01-06&to=2026-01-08 { json: null },ok,
+"List historical weather data for station 14 from Jan 9 to Jan 11, 2026, starting with the earliest entries (max 125).","{""method"": ""GET"", ""path"": ""/stations/14/weather"", ""query"": {""from"": ""2026-01-09"", ""to"": ""2026-01-11""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 14,
+    ""from"": ""2026-01-09"",
+    ""to"": ""2026-01-11""
+  }
+}
+```",GET /stations/14/weather?from=2026-01-09&to=2026-01-11 { json: null },ok,
+"Show the 150 newest weather observations recorded at station 15 between Jan 12 and Jan 15, 2026.","{""method"": ""GET"", ""path"": ""/stations/15/weather"", ""query"": {""from"": ""2026-01-12"", ""to"": ""2026-01-15""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 15,
+    ""from"": ""2026-01-12"",
+    ""to"": ""2026-01-15""
+  }
+}
+```",GET /stations/15/weather?from=2026-01-12&to=2026-01-15 { json: null },ok,
+"Retrieve up to 175 weather records for station 16 from Jan 15 to Jan 17, 2026, sorted from earliest to latest.","{""method"": ""GET"", ""path"": ""/stations/16/weather"", ""query"": {""from"": ""2026-01-15"", ""to"": ""2026-01-17""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 16,
+    ""from"": ""2026-01-15"",
+    ""to"": ""2026-01-17""
+  }
+}
+```",GET /stations/16/weather?from=2026-01-15&to=2026-01-17 { json: null },ok,
+"Get the 200 most recent weather logs for station 17 between Jan 18 and Jan 21, 2026.","{""method"": ""GET"", ""path"": ""/stations/17/weather"", ""query"": {""from"": ""2026-01-18"", ""to"": ""2026-01-21""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 17,
+    ""from"": ""2026-01-18"",
+    ""to"": ""2026-01-21""
+  }
+}
+```",GET /stations/17/weather?from=2026-01-18&to=2026-01-21 { json: null },ok,
+"Fetch historical weather readings for station 18 from Jan 21 to Jan 24, 2026, ordered oldest first (max 225).","{""method"": ""GET"", ""path"": ""/stations/18/weather"", ""query"": {""from"": ""2026-01-21"", ""to"": ""2026-01-24""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 18,
+    ""from"": ""2026-01-21"",
+    ""to"": ""2026-01-24""
+  }
+}
+```",GET /stations/18/weather?from=2026-01-21&to=2026-01-24 { json: null },ok,
+"Compare humidity conditions for stations 31, 32, and 33 between Dec 16 and Dec 19, 2025.","{""method"": ""GET"", ""path"": ""/stations/31/weather"", ""query"": {""from"": ""2025-12-16"", ""to"": ""2025-12-19""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 31,
+    ""from"": ""2025-12-16"",
+    ""to"": ""2025-12-19""
+  }
+}
+```",GET /stations/31/weather?from=2025-12-16&to=2025-12-19 { json: null },ok,
+"Retrieve all weather around the point (51.3, 0.1) within a 40 km radius.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Show weather for the area centered at -22.9, -43.2 covering 50 km.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+Get nearby weather within 20 km of coordinates 35.7 and 139.7.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+List active weather advisories around latitude 48.8 and longitude 2.3 in a 35 km range.,,"```json
+{
+  ""tool"": ""weather_by_coordinates_get"",
+  ""arguments"": {
+    ""lat"": ""48.8"",
+    ""lon"": ""2.3"",
+    ""radiusKm"": ""35""
+  }
+}
+```",,invalid_router_output,invalid tool: weather_by_coordinates_get
+"weather within a 45 km radius of (40.7, -74.0).","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Find weather near the location 19.4, -99.1 covering up to 30 km.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Retrieve weather for areas within 60 km of latitude 55.8 and longitude 37.6.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Change station 44 metadata: set stationName to 'Harbor Wind Mast' and switch ownership to person 2.,"{""method"": ""PUT"", ""path"": ""/stations/44"", ""query"": null, ""header"": null, ""json"": {""stationName"": ""Harbor Wind Mast"", ""ownerId"": 2}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 44,
+    ""body"": {
+      ""stationName"": ""Harbor Wind Mast"",
+      ""ownerId"": 2
+    }
+  }
+}
+```","PUT /stations/44 { json: {""stationName"": ""Harbor Wind Mast"", ""ownerId"": 2} }",ok,
+Update station 101: rename to 'Airport Field Node' and set owner to person 15.,"{""method"": ""PUT"", ""path"": ""/stations/101"", ""query"": null, ""header"": null, ""json"": {""name"": ""Airport Field Node"", ""ownerId"": 15}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 101,
+    ""body"": {
+      ""name"": ""Airport Field Node"",
+      ""ownerId"": 15
+    }
+  }
+}
+```","PUT /stations/101 { json: {""name"": ""Airport Field Node"", ""ownerId"": 15} }",ok,
+Update station 55 with a new name 'University Lab North' while keeping the same location and owner unchanged.,"{""method"": ""PUT"", ""path"": ""/stations/55"", ""query"": null, ""header"": null, ""json"": {""name"": ""University Lab North""}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 55,
+    ""body"": {
+      ""name"": ""University Lab North""
+    }
+  }
+}
+```","PUT /stations/55 { json: {""name"": ""University Lab North""} }",ok,
+Adjust station 90: set stationName to 'Coastal Pier Sensor' and move it to location 19.,"{""method"": ""GET"", ""path"": ""/stations/90/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 90,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/90/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Rename station 31 to 'Old Town Backup Node' and switch ownership to person 12.,"{""method"": ""PUT"", ""path"": ""/stations/31"", ""query"": null, ""header"": null, ""json"": {""name"": ""Old Town Backup Node"", ""ownerId"": 12}}","```json
+{
+  ""tool"": ""stations_stationId_put"",
+  ""arguments"": {
+    ""stationId"": 31,
+    ""body"": {
+      ""name"": ""Old Town Backup Node"",
+      ""ownerId"": 12
+    }
+  }
+}
+```","PUT /stations/31 { json: {""name"": ""Old Town Backup Node"", ""ownerId"": 12} }",ok,
+Modify person 2 by updating only their email to linus.torvalds+ops@example.com.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+Update person 3 record to correct the display name to 'Grace M. Hopper'.,"{""method"": ""GET"", ""path"": ""/stations/123"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_get"",
+  ""arguments"": {
+    ""stationId"": 123
+  }
+}
+```",GET /stations/123 { json: null },ok,
+Change only the email address for person 6 to grace.hopper+dev@example.com.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Correct person 22 profile by setting the name to 'Alan M. Turing' while leaving the existing email untouched.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+Update person 30: change the email to ops.user30@example.org.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Delete station 44 and remove it from active service.,"{""method"": ""DELETE"", ""path"": ""/stations/44"", ""query"": null, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_delete"",
+  ""arguments"": {
+    ""stationId"": 44
+  }
+}
+```",DELETE /stations/44 { json: null },ok,
+Retrieve station 9 cold alerts triggered by temperatures below -6°C and above -50.,"{""method"": ""GET"", ""path"": ""/stations/9/weather"", ""query"": {""from"": ""-6"", ""to"": ""-50""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 9,
+    ""from"": ""-6"",
+    ""to"": ""-50""
+  }
+}
+```",GET /stations/9/weather?from=-6&to=-50 { json: null },ok,
+List station 11 alerts for temperatures outside the band -2°C to 28°C.,"{""method"": ""GET"", ""path"": ""/stations/11/weather"", ""query"": {""from"": ""-2"", ""to"": ""28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 11,
+    ""from"": ""-2"",
+    ""to"": ""28""
+  }
+}
+```",GET /stations/11/weather?from=-2&to=28 { json: null },ok,
+Retrieve temperature alerts for station 14 when values fall below 0°C or rise above 30°C.,"{""method"": ""GET"", ""path"": ""/stations/14/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 14,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/14/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Show station 15 alerts for extreme temperatures: under -5°C or over 34°C.,"{""method"": ""GET"", ""path"": ""/stations/15/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 15,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/15/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Show temperature alerts for station 17 outside the range -2°C to 28°C.,"{""method"": ""GET"", ""path"": ""/stations/17/weather"", ""query"": {""from"": ""-2"", ""to"": ""28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 17,
+    ""from"": ""-2"",
+    ""to"": ""28""
+  }
+}
+```",GET /stations/17/weather?from=-2&to=28 { json: null },ok,
+Update person 30: change the email to ops.user30@example.org.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Register a new person named Test User 5 with the email testuser5@example.org.,"{""method"": ""POST"", ""path"": ""/people"", ""query"": null, ""header"": null, ""json"": {""name"": ""Test User 5"", ""email"": ""testuser5@example.org""}}","```json
+{
+  ""tool"": ""people_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Test User 5"",
+      ""email"": ""testuser5@example.org""
+    }
+  }
+}
+```","POST /people { json: {""name"": ""Test User 5"", ""email"": ""testuser5@example.org""} }",ok,
+Add a person entry for Test User 6 using the address testuser6@example.org.,"{""method"": ""POST"", ""path"": ""/people"", ""query"": null, ""header"": null, ""json"": {""name"": ""Test User 6"", ""email"": ""testuser6@example.org""}}","```json
+{
+  ""tool"": ""people_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Test User 6"",
+      ""email"": ""testuser6@example.org""
+    }
+  }
+}
+```","POST /people { json: {""name"": ""Test User 6"", ""email"": ""testuser6@example.org""} }",ok,
+Create a new profile for Test User 7 with contact email testuser7@example.org.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Insert a person record for Test User 8 (email: testuser8@example.org).,"{""method"": ""POST"", ""path"": ""/people"", ""query"": null, ""header"": null, ""json"": {""email"": ""testuser8@example.org"", ""name"": ""Test User 8""}}","```json
+{
+  ""tool"": ""people_post"",
+  ""arguments"": {
+    ""body"": {
+      ""email"": ""testuser8@example.org"",
+      ""name"": ""Test User 8""
+    }
+  }
+}
+```","POST /people { json: {""email"": ""testuser8@example.org"", ""name"": ""Test User 8""} }",ok,
+Create a new person account for Test User 9 using testuser9@example.org.,"{""method"": ""POST"", ""path"": ""/people"", ""query"": null, ""header"": null, ""json"": {""name"": ""Test User 9"", ""email"": ""testuser9@example.org""}}","```json
+{
+  ""tool"": ""people_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Test User 9"",
+      ""email"": ""testuser9@example.org""
+    }
+  }
+}
+```","POST /people { json: {""name"": ""Test User 9"", ""email"": ""testuser9@example.org""} }",ok,
+"Add the city TestTown 10 in Germany with coordinates (42.0, 3.0).","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-27""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-27 { json: null },ok,
+Create a new location called TestTown 11 in France at latitude 42.7 and longitude 4.3.,"{""method"": ""POST"", ""path"": ""/locations"", ""query"": null, ""header"": null, ""json"": {""name"": ""TestTown 11"", ""country"": ""France"", ""latitude"": ""42.7"", ""longitude"": ""4.3""}}","```json
+{
+  ""tool"": ""locations_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""TestTown 11"",
+      ""country"": ""France"",
+      ""latitude"": ""42.7"",
+      ""longitude"": ""4.3""
+    }
+  }
+}
+```","POST /locations { json: {""name"": ""TestTown 11"", ""country"": ""France"", ""latitude"": ""42.7"", ""longitude"": ""4.3""} }",ok,
+"Register TestTown 12 in the United States with coordinates 43.4, 5.6.","{""method"": ""GET"", ""path"": ""/stations/12/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/12/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Insert a new UK location named TestTown 13 at (44.1, 6.9).","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Add TestTown 14 in Spain with latitude 44.8 and longitude 8.2.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Delete person 9 because the operational contact is no longer active.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Compare temperature measurements for stations 11 through 18 between Jan 21 and Jan 27, 2026.","{""method"": ""GET"", ""path"": ""/stations/12/weather"", ""query"": {""from"": ""2026-01-21"", ""to"": ""2026-01-27""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""from"": ""2026-01-21"",
+    ""to"": ""2026-01-27""
+  }
+}
+```",GET /stations/12/weather?from=2026-01-21&to=2026-01-27 { json: null },ok,
+"Retrieve up to 1000 historical weather records for station 47 from Jan 4 to Jan 8, 2026, sorted by oldest first.","{""method"": ""GET"", ""path"": ""/stations/47/weather"", ""query"": {""from"": ""2026-01-04"", ""to"": ""2026-01-08""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 47,
+    ""from"": ""2026-01-04"",
+    ""to"": ""2026-01-08""
+  }
+}
+```",GET /stations/47/weather?from=2026-01-04&to=2026-01-08 { json: null },ok,
+"Analyze temperature trends across stations 41 to 48 for the period Jan 24 to Jan 30, 2026.","{""method"": ""GET"", ""path"": ""/stations/41/weather"", ""query"": {""from"": ""2026-01-24"", ""to"": ""2026-01-30""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 41,
+    ""from"": ""2026-01-24"",
+    ""to"": ""2026-01-30""
+  }
+}
+```",GET /stations/41/weather?from=2026-01-24&to=2026-01-30 { json: null },ok,
+"Fetch up to 1000 weather readings for station 86 between Jan 7 and Jan 10, 2026, ordered chronologically.","{""method"": ""GET"", ""path"": ""/stations/86/weather"", ""query"": {""from"": ""2026-01-07"", ""to"": ""2026-01-10""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 86,
+    ""from"": ""2026-01-07"",
+    ""to"": ""2026-01-10""
+  }
+}
+```",GET /stations/86/weather?from=2026-01-07&to=2026-01-10 { json: null },ok,
+"Compare temperature data for stations 21 through 28 from Jan 27 to Feb 2, 2026.","{""method"": ""GET"", ""path"": ""/stations/21/weather"", ""query"": {""from"": ""2026-01-27"", ""to"": ""2026-02-02""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 21,
+    ""from"": ""2026-01-27"",
+    ""to"": ""2026-02-02""
+  }
+}
+```",GET /stations/21/weather?from=2026-01-27&to=2026-02-02 { json: null },ok,
+"Get up to 1000 past weather entries for station 5 between Jan 10 and Jan 14, 2026, starting with the oldest.","{""method"": ""GET"", ""path"": ""/stations/5/weather"", ""query"": {""from"": ""2026-01-10"", ""to"": ""2026-01-14""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 5,
+    ""from"": ""2026-01-10"",
+    ""to"": ""2026-01-14""
+  }
+}
+```",GET /stations/5/weather?from=2026-01-10&to=2026-01-14 { json: null },ok,
+Show the latest available weather information for station 44 in imperial units.,"{""method"": ""GET"", ""path"": ""/stations/44/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 44,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""X-Units"": ""imperial""
+  }
+}
+```",GET /stations/44/weather?from=2023-10-27&to=2023-10-28 { json: null },ok_with_warnings,dropped unknown args: ['X-Units']
+"Review temperature comparisons for stations 1 to 8 from Jan 30 to Feb 5, 2026.","{""method"": ""GET"", ""path"": ""/stations/1/weather"", ""query"": {""from"": ""2026-01-30"", ""to"": ""2026-02-05""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 1,
+    ""from"": ""2026-01-30"",
+    ""to"": ""2026-02-05""
+  }
+}
+```",GET /stations/1/weather?from=2026-01-30&to=2026-02-05 { json: null },ok,
+"Retrieve up to 1000 weather samples for station 44 between Jan 13 and Jan 17, 2026, ordered from earliest.","{""method"": ""GET"", ""path"": ""/stations/44/weather"", ""query"": {""from"": ""2026-01-13"", ""to"": ""2026-01-17""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 44,
+    ""from"": ""2026-01-13"",
+    ""to"": ""2026-01-17""
+  }
+}
+```",GET /stations/44/weather?from=2026-01-13&to=2026-01-17 { json: null },ok,
+Get the most recent weather update for station 95 in Fahrenheit and mph.,"{""method"": ""GET"", ""path"": ""/stations/95/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28"", ""sort"": ""observedAt_asc""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 95,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28"",
+    ""limit"": null,
+    ""sort"": ""observedAt_asc""
+  }
+}
+```",GET /stations/95/weather?from=2023-10-27&sort=observedAt_asc&to=2023-10-28 { json: null },ok,
+"Compare temperature metrics across stations 31 to 38 between Feb 2 and Feb 8, 2026.","{""method"": ""GET"", ""path"": ""/stations/31/weather"", ""query"": {""from"": ""2026-02-02"", ""to"": ""2026-02-08""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 31,
+    ""from"": ""2026-02-02"",
+    ""to"": ""2026-02-08""
+  }
+}
+```",GET /stations/31/weather?from=2026-02-02&to=2026-02-08 { json: null },ok,
+"Load up to 1000 historical readings for station 83 from Jan 16 to Jan 20, 2026.","{""method"": ""GET"", ""path"": ""/stations/83/weather"", ""query"": {""from"": ""2026-01-16"", ""to"": ""2026-01-20""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 83,
+    ""from"": ""2026-01-16"",
+    ""to"": ""2026-01-20""
+  }
+}
+```",GET /stations/83/weather?from=2026-01-16&to=2026-01-20 { json: null },ok,
+"Compare temperature values for stations 11 through 18 from Feb 5 to Feb 10, 2026.","{""method"": ""GET"", ""path"": ""/stations/12/weather"", ""query"": {""from"": ""2026-02-05"", ""to"": ""2026-02-10""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""from"": ""2026-02-05"",
+    ""to"": ""2026-02-10""
+  }
+}
+```",GET /stations/12/weather?from=2026-02-05&to=2026-02-10 { json: null },ok,
+"Retrieve up to 1000 archived readings for station 2 between Jan 19 and Jan 22, 2026.","{""method"": ""GET"", ""path"": ""/stations/2/weather"", ""query"": {""from"": ""2026-01-19"", ""to"": ""2026-01-22""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 2,
+    ""from"": ""2026-01-19"",
+    ""to"": ""2026-01-22""
+  }
+}
+```",GET /stations/2/weather?from=2026-01-19&to=2026-01-22 { json: null },ok,
+"Analyze temperature comparisons for stations 41 to 48 between Feb 8 and Feb 15, 2026.","{""method"": ""GET"", ""path"": ""/stations/41/weather"", ""query"": {""from"": ""2026-02-08"", ""to"": ""2026-02-15""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 41,
+    ""from"": ""2026-02-08"",
+    ""to"": ""2026-02-15""
+  }
+}
+```",GET /stations/41/weather?from=2026-02-08&to=2026-02-15 { json: null },ok,
+Create a new station called North Ridge Station at location 1 owned by person 1.,"{""method"": ""POST"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": {""name"": ""North Ridge Station"", ""locationId"": 1, ""ownerId"": 1}}","```json
+{
+  ""tool"": ""stations_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""North Ridge Station"",
+      ""locationId"": 1,
+      ""ownerId"": 1
+    }
+  }
+}
+```","POST /stations { json: {""name"": ""North Ridge Station"", ""locationId"": 1, ""ownerId"": 1} }",ok,
+Register Harbor Pier Station at location 2 and assign ownership to person 2.,"{""method"": ""POST"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": {""name"": ""Harbor Pier Station"", ""locationId"": 2, ""ownerId"": 2}}","```json
+{
+  ""tool"": ""stations_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Harbor Pier Station"",
+      ""locationId"": 2,
+      ""ownerId"": 2
+    }
+  }
+}
+```","POST /stations { json: {""name"": ""Harbor Pier Station"", ""locationId"": 2, ""ownerId"": 2} }",ok,
+Set up Old Town Station at location 3 with person 3 as the owner.,"{""method"": ""POST"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": {""name"": ""Old Town Station"", ""location"": 3, ""owner"": 3}}","```json
+{
+  ""tool"": ""stations_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Old Town Station"",
+      ""location"": 3,
+      ""owner"": 3
+    }
+  }
+}
+```","POST /stations { json: {""name"": ""Old Town Station"", ""location"": 3, ""owner"": 3} }",ok,
+Add a new station named University Lab Station at location 4 under person 4.,,"```json
+{
+  ""tool"": ""stations_stationId_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""University Lab Station"",
+      ""location"": 4,
+      ""person"": 4
+    }
+  }
+}
+```",,invalid_router_output,invalid tool: stations_stationId_post
+Register Airport Field Station at location 5 with person 5 as the owner.,"{""method"": ""POST"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": {""name"": ""Airport Field Station"", ""owner"": 5}}","```json
+{
+  ""tool"": ""stations_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Airport Field Station"",
+      ""owner"": 5
+    }
+  }
+}
+```","POST /stations { json: {""name"": ""Airport Field Station"", ""owner"": 5} }",ok,
+Execute an advanced weather query for Berlin (DE): temperature with no aggregation from 2025-12-01T04:00:00Z to 2025-12-11T16:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-01T04:00:00Z"", ""to"": ""2025-12-11T16:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-01T04:00:00Z"",
+    ""to"": ""2025-12-11T16:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-01T04%3A00%3A00Z&to=2025-12-11T16%3A00%3A00Z { json: null },ok,
+"Request hourly-average humidity for stations 9, 10, and 11 between 2025-12-03T09:00:00Z and 2025-12-14T03:00:00Z.","{""method"": ""GET"", ""path"": ""/stations/9/weather"", ""query"": {""from"": ""2025-12-03T09:00:00Z"", ""to"": ""2025-12-14T03:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 9,
+    ""from"": ""2025-12-03T09:00:00Z"",
+    ""to"": ""2025-12-14T03:00:00Z""
+  }
+}
+```",GET /stations/9/weather?from=2025-12-03T09%3A00%3A00Z&to=2025-12-14T03%3A00%3A00Z { json: null },ok,
+"Run an advanced query for Seattle, US: daily-min windSpeed for stations 23–25 from 2025-12-05T14:00:00Z to 2025-12-16T14:00:00Z.","{""method"": ""GET"", ""path"": ""/stations/23/weather"", ""query"": {""from"": ""2025-12-05T14:00:00Z"", ""to"": ""2025-12-16T14:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 23,
+    ""from"": ""2025-12-05T14:00:00Z"",
+    ""to"": ""2025-12-16T14:00:00Z""
+  }
+}
+```",GET /stations/23/weather?from=2025-12-05T14%3A00%3A00Z&to=2025-12-16T14%3A00%3A00Z { json: null },ok,
+Query all stations for temperature and humidity using daily-max aggregation between 2025-12-07T19:00:00Z and 2025-12-19T01:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-07T19:00:00Z"", ""to"": ""2025-12-19T01:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-07T19:00:00Z"",
+    ""to"": ""2025-12-19T01:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-07T19%3A00%3A00Z&to=2025-12-19T01%3A00%3A00Z { json: null },ok,
+Run a Madrid (ES) advanced query for temperature and windSpeed with daily-average aggregation from 2025-12-09T00:00:00Z to 2025-12-19T00:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-09T00:00:00Z"", ""to"": ""2025-12-19T00:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-09T00:00:00Z"",
+    ""to"": ""2025-12-19T00:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-09T00%3A00%3A00Z&to=2025-12-19T00%3A00%3A00Z { json: null },ok,
+Fetch raw (no aggregation) humidity and windSpeed for stations 37 and 38 from 2025-12-11T05:00:00Z to 2025-12-21T11:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/37/weather"", ""query"": {""from"": ""2025-12-11T05:00:00Z"", ""to"": ""2025-12-21T11:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 37,
+    ""from"": ""2025-12-11T05:00:00Z"",
+    ""to"": ""2025-12-21T11:00:00Z""
+  }
+}
+```",GET /stations/37/weather?from=2025-12-11T05%3A00%3A00Z&to=2025-12-21T11%3A00%3A00Z { json: null },ok,
+"Run a Rome (IT) query: hourly-average temperature, humidity, and windSpeed for stations 7–9 between 2025-12-13T10:00:00Z and 2025-12-23T22:00:00Z.","{""method"": ""GET"", ""path"": ""/stations/7/weather"", ""query"": {""from"": ""2025-12-13T10:00:00Z"", ""to"": ""2025-12-23T22:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 7,
+    ""from"": ""2025-12-13T10:00:00Z"",
+    ""to"": ""2025-12-23T22:00:00Z""
+  }
+}
+```",GET /stations/7/weather?from=2025-12-13T10%3A00%3A00Z&to=2025-12-23T22%3A00%3A00Z { json: null },ok,
+Query all stations for temperature aggregated as daily minimum from 2025-12-15T15:00:00Z to 2025-12-26T09:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-15T15:00:00Z"", ""to"": ""2025-12-26T09:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-15T15:00:00Z"",
+    ""to"": ""2025-12-26T09:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-15T15%3A00%3A00Z&to=2025-12-26T09%3A00%3A00Z { json: null },ok,
+Execute an advanced Paris (FR) query for humidity with daily-max aggregation from 2025-12-17T20:00:00Z to 2025-12-28T20:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-17"", ""to"": ""2025-12-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-17"",
+    ""to"": ""2025-12-28""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-17&to=2025-12-28 { json: null },ok,
+Request daily-average windSpeed for stations 65–70 from 2025-12-19T01:00:00Z through 2025-12-30T07:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/65/weather"", ""query"": {""from"": ""2025-12-19T01:00:00Z"", ""to"": ""2025-12-30T07:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 65,
+    ""from"": ""2025-12-19T01:00:00Z"",
+    ""to"": ""2025-12-30T07:00:00Z""
+  }
+}
+```",GET /stations/65/weather?from=2025-12-19T01%3A00%3A00Z&to=2025-12-30T07%3A00%3A00Z { json: null },ok,
+"Run a London (GB) advanced query for temperature and humidity with no aggregation, limited to stations 51–53, from 2025-12-21T06:00:00Z to 2025-12-31T06:00:00Z.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-21T06:00:00Z"", ""to"": ""2025-12-31T06:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-21T06:00:00Z"",
+    ""to"": ""2025-12-31T06:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-21T06%3A00%3A00Z&to=2025-12-31T06%3A00%3A00Z { json: null },ok,
+Query all stations for temperature and windSpeed using hourly-average aggregation between 2025-12-23T11:00:00Z and 2026-01-02T17:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-23T11:00:00Z"", ""to"": ""2026-01-02T17:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-23T11:00:00Z"",
+    ""to"": ""2026-01-02T17:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-23T11%3A00%3A00Z&to=2026-01-02T17%3A00%3A00Z { json: null },ok,
+Execute a Zürich (CH) query for humidity and windSpeed with daily-min aggregation from 2025-12-25T16:00:00Z to 2026-01-05T04:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-25T16:00:00Z"", ""to"": ""2026-01-05T04:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-25T16:00:00Z"",
+    ""to"": ""2026-01-05T04:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-25T16%3A00%3A00Z&to=2026-01-05T04%3A00%3A00Z { json: null },ok,
+Request daily-min temperature and humidity for stations 41–44 between 2026-01-04T17:00:00Z and 2026-01-14T23:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/42/weather"", ""query"": {""from"": ""2026-01-04T17:00:00Z"", ""to"": ""2026-01-14T23:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 42,
+    ""from"": ""2026-01-04T17:00:00Z"",
+    ""to"": ""2026-01-14T23:00:00Z""
+  }
+}
+```",GET /stations/42/weather?from=2026-01-04T17%3A00%3A00Z&to=2026-01-14T23%3A00%3A00Z { json: null },ok,
+Run a Madrid (ES) advanced query: daily-max temperature and windSpeed for stations 19–21 from 2026-01-06T22:00:00Z to 2026-01-17T10:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/19/weather"", ""query"": {""from"": ""2026-01-06T22:00:00Z"", ""to"": ""2026-01-17T10:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 19,
+    ""from"": ""2026-01-06T22:00:00Z"",
+    ""to"": ""2026-01-17T10:00:00Z""
+  }
+}
+```",GET /stations/19/weather?from=2026-01-06T22%3A00%3A00Z&to=2026-01-17T10%3A00%3A00Z { json: null },ok,
+Query all stations for humidity and windSpeed using daily-average aggregation from 2026-01-08T03:00:00Z to 2026-01-18T21:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2026-01-08T03:00:00Z"", ""to"": ""2026-01-18T21:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2026-01-08T03:00:00Z"",
+    ""to"": ""2026-01-18T21:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2026-01-08T03%3A00%3A00Z&to=2026-01-18T21%3A00%3A00Z { json: null },ok,
+"Execute a Rome (IT) advanced query for temperature, humidity, and windSpeed with no aggregation from 2026-01-10T08:00:00Z to 2026-01-21T08:00:00Z.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2026-01-10"", ""to"": ""2026-01-21""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2026-01-10"",
+    ""to"": ""2026-01-21""
+  }
+}
+```",GET /stations/123/weather?from=2026-01-10&to=2026-01-21 { json: null },ok,
+Register a location named Berlin Mitte in Germany at latitude 52.52 and longitude 13.405.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Add the location Paris Centre in France with coordinates (48.8566, 2.3522).","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+"Create a US location entry for Seattle Downtown at 47.6062, -122.3321.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Create a person profile for Ada Lovelace using ada@example.com.,"{""method"": ""POST"", ""path"": ""/people"", ""query"": null, ""header"": null, ""json"": {""name"": ""Ada Lovelace"", ""email"": ""ada@example.com""}}","```json
+{
+  ""tool"": ""people_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Ada Lovelace"",
+      ""email"": ""ada@example.com""
+    }
+  }
+}
+```","POST /people { json: {""name"": ""Ada Lovelace"", ""email"": ""ada@example.com""} }",ok,
+Register Linus Torvalds as a person with the email linus@example.com.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Add a new person record for Grace Hopper (grace@example.com).,"{""method"": ""POST"", ""path"": ""/people"", ""query"": null, ""header"": null, ""json"": {""name"": ""Grace Hopper"", ""email"": ""grace@example.com""}}","```json
+{
+  ""tool"": ""people_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Grace Hopper"",
+      ""email"": ""grace@example.com""
+    }
+  }
+}
+```","POST /people { json: {""name"": ""Grace Hopper"", ""email"": ""grace@example.com""} }",ok,
+Set up the station 'Mitte Rooftop' at location 1 and assign person 1 as the manager.,"{""method"": ""POST"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": {""name"": ""Mitte Rooftop"", ""locationId"": 1, ""managerId"": 1}}","```json
+{
+  ""tool"": ""stations_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Mitte Rooftop"",
+      ""locationId"": 1,
+      ""managerId"": 1
+    }
+  }
+}
+```","POST /stations { json: {""name"": ""Mitte Rooftop"", ""locationId"": 1, ""managerId"": 1} }",ok,
+Create the station 'Paris Riverbank' for location 2 under the responsibility of person 3.,"{""method"": ""POST"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": {""name"": ""Paris Riverbank"", ""locationId"": 2, ""responsiblePersonId"": 3}}","```json
+{
+  ""tool"": ""stations_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Paris Riverbank"",
+      ""locationId"": 2,
+      ""responsiblePersonId"": 3
+    }
+  }
+}
+```","POST /stations { json: {""name"": ""Paris Riverbank"", ""locationId"": 2, ""responsiblePersonId"": 3} }",ok,
+Register a new station named 'Seattle Central' for location 3 and assign it to person 2.,"{""method"": ""POST"", ""path"": ""/stations"", ""query"": null, ""header"": null, ""json"": {""name"": ""Seattle Central"", ""locationId"": 3, ""personId"": 2}}","```json
+{
+  ""tool"": ""stations_post"",
+  ""arguments"": {
+    ""body"": {
+      ""name"": ""Seattle Central"",
+      ""locationId"": 3,
+      ""personId"": 2
+    }
+  }
+}
+```","POST /stations { json: {""name"": ""Seattle Central"", ""locationId"": 3, ""personId"": 2} }",ok,
+Generate a location-level summary for location 1 showing daily minimum temperature over the interval 2025-12-02T03:00:00Z to 2025-12-12T21:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-02T03:00:00Z"", ""to"": ""2025-12-12T21:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-02T03:00:00Z"",
+    ""to"": ""2025-12-12T21:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-02T03%3A00%3A00Z&to=2025-12-12T21%3A00%3A00Z { json: null },ok,
+"Pull an aggregated weather synopsis for location 2, using daily maximum humidity from 2025-12-04T08:30:00Z through 2025-12-15T17:30:00Z.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-04T08:30:00Z"", ""to"": ""2025-12-15T17:30:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-04T08:30:00Z"",
+    ""to"": ""2025-12-15T17:30:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-04T08%3A30%3A00Z&to=2025-12-15T17%3A30%3A00Z { json: null },ok,
+Compute a wind speed summary for location 3 as an hourly average between 2025-12-06T14:15:00Z and 2025-12-18T02:45:00Z.,"{""method"": ""GET"", ""path"": ""/stations/3/weather"", ""query"": {""from"": ""2025-12-06T14:15:00Z"", ""to"": ""2025-12-18T02:45:00Z"", ""sort"": ""observedAt_asc""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 3,
+    ""from"": ""2025-12-06T14:15:00Z"",
+    ""to"": ""2025-12-18T02:45:00Z"",
+    ""limit"": null,
+    ""sort"": ""observedAt_asc""
+  }
+}
+```",GET /stations/3/weather?from=2025-12-06T14%3A15%3A00Z&sort=observedAt_asc&to=2025-12-18T02%3A45%3A00Z { json: null },ok,
+Return a daily-average temperature overview for location 4 covering 2025-12-08T00:00:00Z to 2025-12-19T12:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-08T00:00:00Z"", ""to"": ""2025-12-19T12:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-08T00:00:00Z"",
+    ""to"": ""2025-12-19T12:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-08T00%3A00%3A00Z&to=2025-12-19T12%3A00%3A00Z { json: null },ok,
+Fetch the daily minimum humidity summary for location 5 for the time window 2025-12-10T05:00:00Z to 2025-12-21T23:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/5/weather"", ""query"": {""from"": ""2025-12-10T05:00:00Z"", ""to"": ""2025-12-21T23:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 5,
+    ""from"": ""2025-12-10T05:00:00Z"",
+    ""to"": ""2025-12-21T23:00:00Z""
+  }
+}
+```",GET /stations/5/weather?from=2025-12-10T05%3A00%3A00Z&to=2025-12-21T23%3A00%3A00Z { json: null },ok,
+Create an aggregated windSpeed report for location 6 using daily maximum values from 2025-12-12T11:20:00Z to 2025-12-24T07:40:00Z.,"{""method"": ""GET"", ""path"": ""/stations/6/weather"", ""query"": {""from"": ""2025-12-12T11:20:00Z"", ""to"": ""2025-12-24T07:40:00Z"", ""sort"": ""observedAt_asc""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 6,
+    ""from"": ""2025-12-12T11:20:00Z"",
+    ""to"": ""2025-12-24T07:40:00Z"",
+    ""limit"": null,
+    ""sort"": ""observedAt_asc""
+  }
+}
+```",GET /stations/6/weather?from=2025-12-12T11%3A20%3A00Z&sort=observedAt_asc&to=2025-12-24T07%3A40%3A00Z { json: null },ok,
+Provide an hourly-average temperature summary for location 7 spanning 2025-12-14T16:00:00Z through 2025-12-26T04:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/7/weather"", ""query"": {""from"": ""2025-12-14T16:00:00Z"", ""to"": ""2025-12-26T04:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 7,
+    ""from"": ""2025-12-14T16:00:00Z"",
+    ""to"": ""2025-12-26T04:00:00Z""
+  }
+}
+```",GET /stations/7/weather?from=2025-12-14T16%3A00%3A00Z&to=2025-12-26T04%3A00%3A00Z { json: null },ok,
+Summarize humidity for location 8 as a daily average between 2025-12-16T02:10:00Z and 2025-12-27T18:50:00Z.,"{""method"": ""GET"", ""path"": ""/stations/8/weather"", ""query"": {""from"": ""2025-12-16T02:10:00Z"", ""to"": ""2025-12-27T18:50:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 8,
+    ""from"": ""2025-12-16T02:10:00Z"",
+    ""to"": ""2025-12-27T18:50:00Z""
+  }
+}
+```",GET /stations/8/weather?from=2025-12-16T02%3A10%3A00Z&to=2025-12-27T18%3A50%3A00Z { json: null },ok,
+Get a location-wide wind speed summary for location 9 using daily minimum aggregation from 2025-12-18T09:00:00Z to 2025-12-30T21:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/9/weather"", ""query"": {""from"": ""2025-12-18T09:00:00Z"", ""to"": ""2025-12-30T21:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 9,
+    ""from"": ""2025-12-18T09:00:00Z"",
+    ""to"": ""2025-12-30T21:00:00Z""
+  }
+}
+```",GET /stations/9/weather?from=2025-12-18T09%3A00%3A00Z&to=2025-12-30T21%3A00%3A00Z { json: null },ok,
+Return the daily maximum temperature rollup for location 10 over 2025-12-20T13:30:00Z to 2026-01-01T05:30:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-20"", ""to"": ""2023-10-30""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-20"",
+    ""to"": ""2023-10-30""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-20&to=2023-10-30 { json: null },ok,
+"Produce an aggregated humidity summary for location 11, calculated as hourly averages from 2025-12-22T18:00:00Z to 2026-01-03T06:00:00Z.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-22T18:00:00Z"", ""to"": ""2026-01-03T06:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-22T18:00:00Z"",
+    ""to"": ""2026-01-03T06:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-22T18%3A00%3A00Z&to=2026-01-03T06%3A00%3A00Z { json: null },ok,
+Generate a daily-average windSpeed summary for location 12 covering the period 2025-12-24T23:15:00Z through 2026-01-05T11:45:00Z.,"{""method"": ""GET"", ""path"": ""/stations/12/weather"", ""query"": {""from"": ""2025-12-24T23:15:00Z"", ""to"": ""2026-01-05T11:45:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 12,
+    ""from"": ""2025-12-24T23:15:00Z"",
+    ""to"": ""2026-01-05T11:45:00Z""
+  }
+}
+```",GET /stations/12/weather?from=2025-12-24T23%3A15%3A00Z&to=2026-01-05T11%3A45%3A00Z { json: null },ok,
+ADD person 10 with email to testuser9.qa@example.org. and name Emilia,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2023-10-27"", ""to"": ""2023-10-28""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2023-10-27"",
+    ""to"": ""2023-10-28""
+  }
+}
+```",GET /stations/123/weather?from=2023-10-27&to=2023-10-28 { json: null },ok,
+Generate a location-level summary for location 1 showing weather over the interval 2025-12-02T03:00:00Z to 2025-12-12T21:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-02T03:00:00Z"", ""to"": ""2025-12-12T21:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-02T03:00:00Z"",
+    ""to"": ""2025-12-12T21:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-02T03%3A00%3A00Z&to=2025-12-12T21%3A00%3A00Z { json: null },ok,
+"Pull an weather synopsis for location 2,from 2025-12-04T08:30:00Z through 2025-12-15T17:30:00Z.","{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-04T08:30:00Z"", ""to"": ""2025-12-15T17:30:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-04T08:30:00Z"",
+    ""to"": ""2025-12-15T17:30:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-04T08%3A30%3A00Z&to=2025-12-15T17%3A30%3A00Z { json: null },ok,
+Compute a summary for location 3 abetween 2025-12-06T14:15:00Z and 2025-12-18T02:45:00Z.,"{""method"": ""GET"", ""path"": ""/stations/3/weather"", ""query"": {""from"": ""2025-12-06T14:15:00Z"", ""to"": ""2025-12-18T02:45:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 3,
+    ""from"": ""2025-12-06T14:15:00Z"",
+    ""to"": ""2025-12-18T02:45:00Z""
+  }
+}
+```",GET /stations/3/weather?from=2025-12-06T14%3A15%3A00Z&to=2025-12-18T02%3A45%3A00Z { json: null },ok,
+Return an overview for location 4 covering 2025-12-08T00:00:00Z to 2025-12-19T12:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-08T00:00:00Z"", ""to"": ""2025-12-19T12:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-08T00:00:00Z"",
+    ""to"": ""2025-12-19T12:00:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-08T00%3A00%3A00Z&to=2025-12-19T12%3A00%3A00Z { json: null },ok,
+Fetch the summary for location 5 for the time window 2025-12-10T05:00:00Z to 2025-12-21T23:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/5/weather"", ""query"": {""from"": ""2025-12-10T05:00:00Z"", ""to"": ""2025-12-21T23:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 5,
+    ""from"": ""2025-12-10T05:00:00Z"",
+    ""to"": ""2025-12-21T23:00:00Z""
+  }
+}
+```",GET /stations/5/weather?from=2025-12-10T05%3A00%3A00Z&to=2025-12-21T23%3A00%3A00Z { json: null },ok,
+Create a report for location 6 using daily maximum values from 2025-12-12T11:20:00Z to 2025-12-24T07:40:00Z.,"{""method"": ""GET"", ""path"": ""/stations/6/weather"", ""query"": {""from"": ""2025-12-12T11:20:00Z"", ""to"": ""2025-12-24T07:40:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 6,
+    ""from"": ""2025-12-12T11:20:00Z"",
+    ""to"": ""2025-12-24T07:40:00Z"",
+    ""limit"": null,
+    ""sort"": null
+  }
+}
+```",GET /stations/6/weather?from=2025-12-12T11%3A20%3A00Z&to=2025-12-24T07%3A40%3A00Z { json: null },ok,
+Provide summary for location 7 spanning 2025-12-14T16:00:00Z through 2025-12-26T04:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/7/weather"", ""query"": {""from"": ""2025-12-14T16:00:00Z"", ""to"": ""2025-12-26T04:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 7,
+    ""from"": ""2025-12-14T16:00:00Z"",
+    ""to"": ""2025-12-26T04:00:00Z""
+  }
+}
+```",GET /stations/7/weather?from=2025-12-14T16%3A00%3A00Z&to=2025-12-26T04%3A00%3A00Z { json: null },ok,
+Summarize for location 8 between 2025-12-16T02:10:00Z and 2025-12-27T18:50:00Z.,"{""method"": ""GET"", ""path"": ""/stations/123/weather"", ""query"": {""from"": ""2025-12-16T02:10:00Z"", ""to"": ""2025-12-27T18:50:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 123,
+    ""from"": ""2025-12-16T02:10:00Z"",
+    ""to"": ""2025-12-27T18:50:00Z""
+  }
+}
+```",GET /stations/123/weather?from=2025-12-16T02%3A10%3A00Z&to=2025-12-27T18%3A50%3A00Z { json: null },ok,
+Get a summary for location 9 from 2025-12-18T09:00:00Z to 2025-12-30T21:00:00Z.,"{""method"": ""GET"", ""path"": ""/stations/9/weather"", ""query"": {""from"": ""2025-12-18T09:00:00Z"", ""to"": ""2025-12-30T21:00:00Z""}, ""header"": null, ""json"": null}","```json
+{
+  ""tool"": ""stations_stationId_weather_get"",
+  ""arguments"": {
+    ""stationId"": 9,
+    ""from"": ""2025-12-18T09:00:00Z"",
+    ""to"": ""2025-12-30T21:00:00Z""
+  }
+}
+```",GET /stations/9/weather?from=2025-12-18T09%3A00%3A00Z&to=2025-12-30T21%3A00%3A00Z { json: null },ok,

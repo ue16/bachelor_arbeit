@@ -1,0 +1,2 @@
+comparison,n,acc_A,acc_C,delta_C_minus_A,ci95_lo,ci95_hi,b01_A0_C1,b10_A1_C0,mcnemar_p
+A vs C,0,,,,,,0,0,1.0

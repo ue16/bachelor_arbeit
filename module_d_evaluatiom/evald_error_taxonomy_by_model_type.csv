@@ -1,0 +1,14 @@
+model,error_type,count,n_total,rate
+gemma_new,no_error,798,900,0.8866666666666667
+gemma_new,warning,93,900,0.10333333333333333
+gemma_new,invalid_router_output,9,900,0.01
+mistral_new,no_error,591,900,0.6566666666666666
+mistral_new,invalid_router_output,240,900,0.26666666666666666
+mistral_new,warning,51,900,0.056666666666666664
+mistral_new,parse_error,12,900,0.013333333333333334
+mistral_new,other_error,6,900,0.006666666666666667
+qwen_new,no_error,756,900,0.84
+qwen_new,warning,84,900,0.09333333333333334
+qwen_new,parse_error,39,900,0.043333333333333335
+qwen_new,invalid_router_output,12,900,0.013333333333333334
+qwen_new,other_error,9,900,0.01

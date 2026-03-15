@@ -1,0 +1,46 @@
+model,error_norm,count,n_total,rate
+gemma_new,no_error,798,900,0.8866666666666667
+gemma_new,dropped unknown args: ['X-Units'],39,900,0.043333333333333335
+gemma_new,"missing required args: ['from', 'to']",27,900,0.03
+gemma_new,dropped unknown args: ['metric'],15,900,0.016666666666666666
+gemma_new,missing required args: ['to'],9,900,0.01
+gemma_new,invalid tool: people_put,3,900,0.0033333333333333335
+gemma_new,invalid tool: stations_stationId_post,3,900,0.0033333333333333335
+gemma_new,invalid tool: weather_by_coordinates_get,3,900,0.0033333333333333335
+gemma_new,"missing required args: ['from', 'to'] | dropped unknown args: ['X-Units']",3,900,0.0033333333333333335
+mistral_new,no_error,591,900,0.6566666666666666
+mistral_new,invalid tool: stations_stationId_alerts_get,54,900,0.06
+mistral_new,invalid tool: stations_by-coordinates_get,45,900,0.05
+mistral_new,invalid tool: stations_locationId_weather_summary_get,45,900,0.05
+mistral_new,dropped unknown args: ['metric'],30,900,0.03333333333333333
+mistral_new,invalid tool: stations_personId_delete,21,900,0.023333333333333334
+mistral_new,invalid tool: stations_locationId_stations_get,15,900,0.016666666666666666
+mistral_new,"dropped unknown args: ['metric', 'agg']",12,900,0.013333333333333334
+mistral_new,failed to parse JSON from model response,12,900,0.013333333333333334
+mistral_new,invalid tool: stations_by-place_get,12,900,0.013333333333333334
+mistral_new,invalid tool: stations_locationId_get,12,900,0.013333333333333334
+mistral_new,invalid tool: stations_locationId_weather_get,9,900,0.01
+mistral_new,invalid tool: stations_personId_put,6,900,0.006666666666666667
+mistral_new,invalid tool: stations_stationId_weather_alerts_get,6,900,0.006666666666666667
+mistral_new,missing required args: ['body'] | dropped unknown args: ['query'],6,900,0.006666666666666667
+mistral_new,missing required path params: ['stationId'],6,900,0.006666666666666667
+mistral_new,"dropped unknown args: ['limit', 'from']",3,900,0.0033333333333333335
+mistral_new,invalid tool: stations_101_delete,3,900,0.0033333333333333335
+mistral_new,invalid tool: stations_stationId_alerts_post,3,900,0.0033333333333333335
+mistral_new,invalid tool: stations_stationId_post,3,900,0.0033333333333333335
+mistral_new,invalid tool: stations_stationId_weather_by_coordinates_get,3,900,0.0033333333333333335
+mistral_new,invalid tool: stations_stationId_weather_summary_get,3,900,0.0033333333333333335
+qwen_new,no_error,756,900,0.84
+qwen_new,failed to parse JSON from model response,39,900,0.043333333333333335
+qwen_new,missing required args: ['body'] | dropped unknown args: ['stationId'],27,900,0.03
+qwen_new,"missing required args: ['from', 'to'] | dropped unknown args: ['X-Units']",21,900,0.023333333333333334
+qwen_new,dropped unknown args: ['stationId'],15,900,0.016666666666666666
+qwen_new,invalid tool: stations_locationId_stations_get,9,900,0.01
+qwen_new,"router output must contain exactly: tool, arguments",9,900,0.01
+qwen_new,"dropped unknown args: ['metric_1', 'agg_1']",6,900,0.006666666666666667
+qwen_new,dropped unknown args: ['X-Units'],3,900,0.0033333333333333335
+qwen_new,"dropped unknown args: ['from', 'to', 'metric', 'agg', 'people_personId_get']",3,900,0.0033333333333333335
+qwen_new,"dropped unknown args: ['from', 'to', 'metric', 'agg']",3,900,0.0033333333333333335
+qwen_new,invalid tool: stations_weather_by_coordinates_get,3,900,0.0033333333333333335
+qwen_new,"missing required args: ['from', 'to']",3,900,0.0033333333333333335
+qwen_new,"missing required args: ['stationId'] | dropped unknown args: ['country', 'town', 'lat', 'lon', 'radiusKm']",3,900,0.0033333333333333335

@@ -1,0 +1,4 @@
+model,n,query_partial_true_count,query_partial_true_rate,query_full_true_count,query_partial_only_count,json_partial_true_count,json_partial_true_rate,json_full_true_count,json_strict_true_count,json_partial_only_count
+gemma,900,579,0.6433333333333333,411,168,720,0.8,639,636,81
+mistral,900,636,0.7066666666666667,432,204,675,0.75,654,654,21
+qwen,900,594,0.66,417,177,747,0.83,714,714,33

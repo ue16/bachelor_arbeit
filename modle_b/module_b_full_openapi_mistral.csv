@@ -1,0 +1,1211 @@
+id,nl,method,path,header,json,raw
+1,List all stations.,NONE,,,,{
+2,List stations starting from offset 10.,NONE,,,,{
+3,Show me the first 60 stations.,NONE,,,,{
+4,List stations starting from offset 30.,NONE,,,,{
+5,Show me the first 70 stations.,NONE,,,,{
+6,List stations starting from offset 50.,NONE,,,,{
+7,Show me the first 80 stations.,NONE,,,,{
+8,List stations starting from offset 70.,NONE,,,,{
+9,Show me the first 90 stations.,NONE,,,,{
+10,List stations starting from offset 90.,NONE,,,,{
+11,Get station 1.,NONE,,,,{
+12,Get station 2.,NONE,,,,{
+13,Get station 3.,NONE,,,,{
+14,Get station 4.,NONE,,,,{
+15,Get location 5.,NONE,,,,{
+16,Get location 6.,NONE,,,,{
+17,Get location 7.,NONE,,,,{
+18,Get station 8.,NONE,,,,{
+19,Get station 9.,NONE,,,,{
+20,Get station 10.,NONE,,,,{
+21,Get the latest weather reading for station 1.,NONE,,,,{
+22,Get the latest weather reading for station 2.,NONE,,,,{
+23,Get the latest weather reading for station 3.,NONE,,,,{
+24,Get the latest weather reading for station 4.,NONE,,,,{
+25,Get the latest weather reading for station 5.,NONE,,,,{
+26,Latest weather for stationId 6.,GET,/weatherdata/v3/weather?stationid=6&key=[YOUR_API_KEY],"{""Content-Type"": ""application/json""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weatherdata/v3/weather?stationid=6&key=[YOUR_API_KEY]"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {}
+}"
+27,Latest weather for stationId 7.,GET,/weatherdata/v3/weather?stationId=7&units=m,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weatherdata/v3/weather?stationId=7&units=m"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ },
+ ""json"": {}
+}"
+28,Latest weather for stationId 8.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weatherdata/current?stationId=8"""
+29,Latest weather for stationId 9.,GET,/weatherdata/v3/weather?stationId=9&units=m,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weatherdata/v3/weather?stationId=9&units=m"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ },
+ ""json"": {}
+}"
+30,Latest weather for stationId 10.,GET,/weatherdata/v3/weather?stationId=10&units=m,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weatherdata/v3/weather?stationId=10&units=m"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ },
+ ""json"": {}
+}"
+31,"What's the latest weather in Berlin, DE?",NONE,,,,{
+32,"What's the latest weather in Seattle, US?",NONE,,,,{
+33,"What's the latest weather in Paris, FR?",NONE,,,,{
+34,"What's the latest weather in London, GB?",NONE,,,,{
+35,"What's the latest weather in Madrid, ES?",NONE,,,,{
+36,"Get the latest weather near coordinates 52.52, 13.405.",NONE,,,,{
+37,"Get the latest weather near coordinates 48.8566, 2.3522.",NONE,,,,{
+38,"Get the latest weather near coordinates 51.5074, -0.1278.",NONE,,,,{
+39,"Get the latest weather near coordinates 40.4168, -3.7038.",NONE,,,,{
+40,"Get the latest weather near coordinates 47.3769, 8.5417.",NONE,,,,{
+41,Fetch weather record 1.,NONE,,,,{
+42,Fetch weather record 2.,NONE,,,,{
+43,Fetch weather record 3.,NONE,,,,{
+44,Fetch weather record 4.,NONE,,,,{
+45,Fetch weather record 5.,NONE,,,,{
+46,Show temperature alert records for station 1.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/stations/1/temperature-alerts"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ }"
+47,Show temperature alert records for station 2.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/stations/2/temperature-alerts"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ }"
+48,Show temperature alert records for station 3.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/stations/3/temperature-alerts"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ }"
+49,Show temperature alert records for station 4.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/stations/4/temperature-alerts"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ }"
+50,Show temperature alert records for station 5.,GET,/weather-data/stations/5/temperature-alerts,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/stations/5/temperature-alerts"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ },
+ ""json"": {}
+}"
+51,"Retrieve the most recent 50 weather records for station 1 between Dec 1 and Dec 3, 2025, ordered from newest to oldest.",NONE,,,,{
+52,"Fetch up to 75 weather entries for station 2 from Dec 4 to Dec 6, 2025, sorted in chronological order.",NONE,,,,{
+53,"Get the latest 100 weather observations recorded at station 3 between Dec 7 and Dec 9, 2025.",NONE,,,,{
+54,"List up to 125 historical weather readings for station 4 from Dec 10 to Dec 13, 2025, ordered oldest first.",NONE,,,,{
+55,"Show the 150 most recent weather measurements for station 5 between Dec 13 and Dec 16, 2025.",NONE,,,,{
+56,"Retrieve up to 175 weather logs for station 6 from Dec 16 to Dec 19, 2025, sorted from earliest to latest.",NONE,,,,{
+57,"Get the 200 newest weather reports collected at station 7 between Dec 19 and Dec 21, 2025.",NONE,,,,{
+58,"Fetch historical weather data for station 8 from Dec 22 to Dec 24, 2025, starting with the oldest records (max 225).",NONE,,,,{
+59,"Pull the 250 most recent weather observations for station 9 between Dec 25 and Dec 28, 2025.",NONE,,,,{
+60,"List up to 275 weather records for station 10 from Dec 28 to Dec 31, 2025, ordered from oldest to newest.",NONE,,,,{
+61,"Retrieve the latest 50 weather entries for station 11 between Dec 31, 2025 and Jan 3, 2026.",NONE,,,,{
+62,"Fetch up to 75 weather observations for station 12 from Jan 3 to Jan 6, 2026, sorted in ascending time order.",NONE,,,,{
+63,"Get the 100 most recent weather readings from station 13 between Jan 6 and Jan 8, 2026.",NONE,,,,{
+64,"List historical weather data for station 14 from Jan 9 to Jan 11, 2026, starting with the earliest entries (max 125).",NONE,,,,{
+65,"Show the 150 newest weather observations recorded at station 15 between Jan 12 and Jan 15, 2026.",NONE,,,,{
+66,"Retrieve up to 175 weather records for station 16 from Jan 15 to Jan 17, 2026, sorted from earliest to latest.",NONE,,,,{
+67,"Get the 200 most recent weather logs for station 17 between Jan 18 and Jan 21, 2026.",NONE,,,,{
+68,"Fetch historical weather readings for station 18 from Jan 21 to Jan 24, 2026, ordered oldest first (max 225).",NONE,,,,{
+69,"Pull the 250 newest weather observations for station 19 between Jan 24 and Jan 26, 2026.",NONE,,,,{
+70,"List up to 275 weather entries for station 20 from Jan 27 to Jan 30, 2026, sorted in chronological order.",NONE,,,,{
+71,"List weather observations for station 21 from 2025-12-01T04:00:00Z to 2025-12-03T16:00:00Z, sorted newest first (limit 50).",NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/station/21?start_time=2025-12-03T16%3A00%3A00Z&end_time=2025-12-01T04%3A00%3A00Z&sort_by=timestamp&limit=50""
+ ,""header"": {
+    ""Accept"": ""application/json"",
+    ""Authorization"": ""Bearer YOUR"
+72,"List weather observations for station 22 from 2025-12-04T09:00:00Z to 2025-12-07T03:00:00Z, sorted oldest first (limit 75).",NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/station/22"",
+ ""header"": {
+   ""Accept"": ""application/json"",
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""start_time"": ""2025-12-04T09:00:00Z"",
+   ""end_time"": ""2025-12-07T03:00:00Z""
+ }"
+73,Fetch the most recent weather report for station 18 using metric units.,NONE,,,,{
+74,Retrieve the latest weather data from station 18 in imperial units.,NONE,,,,{
+75,Show the current weather conditions at station 18 (metric).,NONE,,,,{
+76,Get the newest weather reading for station 18 using imperial measurements.,NONE,,,,{
+77,Pull the latest climate information for station 18 in metric units.,NONE,,,,{
+78,Obtain the most up-to-date weather stats from station 18 (imperial).,NONE,,,,{
+79,Request the current weather snapshot for station 18 using metric.,GET,/weatherapi/current,"{""Accept"": ""application/json"", ""Content-Type"": ""application/json""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weatherapi/current"",
+ ""header"": {
+   ""Accept"": ""application/json"",
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": 18,
+   ""units"": ""metric""
+ }
+}"
+80,Access the latest meteorological data for station 18 in imperial units.,NONE,,,,{
+81,Check the latest weather update for station 18 (metric system).,NONE,,,,{
+82,Get the current atmospheric conditions at station 18 using imperial.,NONE,,,,{
+83,Retrieve real-time weather information for station 18 in metric units.,NONE,,,,{
+84,Fetch the latest station 18 weather report in imperial format.,NONE,,,,{
+85,Pull current weather readings for station 18 using metric measurements.,NONE,,,,{
+86,Request the newest weather conditions from station 18 (imperial units).,NONE,,,,{
+87,Get up-to-date weather data for station 18 in metric.,NONE,,,,{
+88,Retrieve the latest environmental readings from station 18 (imperial).,NONE,,,,{
+89,Check the most recent weather metrics for station 18.,NONE,,,,{
+90,Access the newest weather update from station 18.,NONE,,,,{
+91,Show me the latest recorded weather at station 18.,NONE,,,,{
+92,Retrieve all stations associated with location 1.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/api/v1/stations?location=1"""
+93,Fetch the list of stations available at location 2.,NONE,,,,{
+94,Show me the stations that belong to location 3.,NONE,,,,{
+95,Get all weather stations registered under location 4.,NONE,,,,{
+96,List every station assigned to location 5.,NONE,,,,{
+97,Provide the stations mapped to location 6.,NONE,,,,{
+98,Return all stations found in location 7.,NONE,,,,{
+99,Display the collection of stations for location 8.,NONE,,,,{
+100,Retrieve the complete station list for location 9.,NONE,,,,{
+101,Retrieve cold weather alerts for station 2 when the temperature drops below -5°C.,NONE,,,,{
+102,Display temperature alerts for station 3 when readings fall outside -2°C and 28°C.,NONE,,,,"{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/alerts"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": ""3"",
+   ""type"": ""temperature"",
+   ""conditions"": [
+     {
+       ""operator"": ""lt"",
+       ""value"": -2
+     },
+     {
+       ""operator"": ""gt"",
+       ""value"": 28
+     }
+   ],
+   ""message"
+103,Get heat alerts for station 4 if the temperature exceeds 30°C.,GET,/api/v1/weather/alerts,"{""Content-Type"": ""application/json""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/api/v1/weather/alerts"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": ""4"",
+   ""temperature_threshold"": 30,
+   ""unit"": ""Celsius"",
+   ""alert_type"": ""heat""
+ }
+}"
+104,List cold alerts for station 5 whenever temperatures go below -5°C.,NONE,,,,{
+105,Show out-of-range temperature alerts for station 6 (below -2°C or above 28°C).,DELETE,/alerts/temperature_out_of_range,"{""Content-Type"": ""application/json""}","{""station_id"": 6, ""min_temp"": -2, ""max_temp"": 28}","{
+ ""method"": ""DELETE"",
+ ""path"": ""/alerts/temperature_out_of_range"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": 6,
+   ""min_temp"": -2,
+   ""max_temp"": 28
+ }
+}"
+106,Retrieve hot weather alerts for station 7 when temperatures rise above 30°C.,NONE,,,,{
+107,Find low-temperature alerts for station 8 if it gets colder than -5°C.,NONE,,,,{
+108,Get alerts for station 9 when temperatures are outside the normal range of -2°C to 28°C.,POST,/api/alerts,"{""Content-Type"": ""application/json""}","{""station_id"": ""9"", ""event_type"": ""temperature_outside_range"", ""data"": {""min_temp"": -2, ""max_temp"": 28}}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/alerts"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": ""9"",
+   ""event_type"": ""temperature_outside_range"",
+   ""data"": {
+     ""min_temp"": -2,
+     ""max_temp"": 28
+   }
+ }
+}"
+109,Show heat-related alerts for station 10 when the temperature goes above 30°C.,NONE,,,,{
+110,Retrieve cold weather alerts for station 11 if the temperature falls under -5°C.,NONE,,,,{
+111,Display temperature alerts for station 12 when values are below -2°C or above 28°C.,NONE,,,,"{
+ ""method"": ""POST"",
+ ""path"": ""/api/alerts"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": ""12"",
+   ""conditions"": [
+     {
+       ""operator"": ""lt"",
+       ""value"": -2,
+       ""unit"": ""C""
+     },
+     {
+       ""operator"": ""gt"",
+       ""value"": 28,
+       ""unit"": ""C""
+     }"
+112,"Compare temperature readings for stations 1, 2, and 3 between Dec 6 and Dec 10, 2025.",NONE,,,,{
+113,"Analyze humidity levels across stations 4, 5, and 6 from Dec 7 to Dec 11, 2025.",NONE,,,,{
+114,"Compare wind speed measurements for stations 7, 8, and 9 between Dec 8 and Dec 12, 2025.",NONE,,,,{
+115,"Review temperature differences across stations 10, 11, and 12 from Dec 9 to Dec 13, 2025.",NONE,,,,{
+116,Delete station 101 as it was created incorrectly.,NONE,,,,{
+117,Remove station 31 entirely.,NONE,,,,{
+118,Delete person 10 because the operational contact is no longer active.,NONE,,,,{
+119,Delete person 22 due to a duplicate profile.,NONE,,,,{
+120,Remove person 30 from the directory.,NONE,,,,{
+121,"Review temperature data for stations 28, 29, and 30 from Dec 15 to Dec 19, 2025.",NONE,,,,{
+122,"Compare humidity conditions for stations 31, 32, and 33 between Dec 16 and Dec 19, 2025.",NONE,,,,{
+123,"Retrieve all active alerts around the point (51.3, 0.1) within a 40 km radius.",NONE,,,,{
+124,"Show weather warnings for the area centered at -22.9, -43.2 covering 50 km.",NONE,,,,{
+125,Get nearby weather alerts within 20 km of coordinates 35.7 and 139.7.,NONE,,,,{
+126,List active weather advisories around latitude 48.8 and longitude 2.3 in a 35 km range.,NONE,,,,{
+127,"Check for any weather alerts within a 45 km radius of (40.7, -74.0).",NONE,,,,{
+128,"Find weather warnings near the location 19.4, -99.1 covering up to 30 km.",NONE,,,,{
+129,Retrieve alerts for areas within 60 km of latitude 55.8 and longitude 37.6.,NONE,,,,{
+130,Change station 44 metadata: set stationName to 'Harbor Wind Mast' and switch ownership to person 2.,POST,/api/v1/stations/44,"{""Content-Type"": ""application/json""}","{""stationName"": ""Harbor Wind Mast"", ""ownerId"": 2}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/stations/44"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""stationName"": ""Harbor Wind Mast"",
+   ""ownerId"": 2
+ }
+}"
+131,Update station 101: rename to 'Airport Field Node' and set owner to person 15.,POST,/api/v1/stations/101,"{""Content-Type"": ""application/json""}","{""name"": ""Airport Field Node"", ""owner_id"": 15}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/stations/101"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Airport Field Node"",
+   ""owner_id"": 15
+ }
+}"
+132,Update station 55 with a new name 'University Lab North' while keeping the same location and owner unchanged.,PUT,/stations/55,"{""Content-Type"": ""application/json""}","{""name"": ""University Lab North"", ""location"": ""<existing_location>"", ""owner"": ""<existing_owner>""}","{
+ ""method"": ""PUT"",
+ ""path"": ""/stations/55"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""University Lab North"",
+   ""location"": ""<existing_location>"",
+   ""owner"": ""<existing_owner>""
+ }
+}"
+133,Adjust station 90: set stationName to 'Coastal Pier Sensor' and move it to location 19.,POST,/api/v1/stations,"{""Content-Type"": ""application/json""}","{""stationName"": ""Coastal Pier Sensor"", ""locationId"": 19}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/stations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""stationName"": ""Coastal Pier Sensor"",
+   ""locationId"": 19
+ }
+}"
+134,Rename station 31 to 'Old Town Backup Node' and switch ownership to person 12.,NONE,,,,{
+135,Modify person 2 by updating only their email to linus.torvalds+ops@example.com.,PATCH,/persons/2,"{""Content-Type"": ""application/json""}","{""email"": ""linus.torvalds+ops@example.com""}","{
+ ""method"": ""PATCH"",
+ ""path"": ""/persons/2"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""email"": ""linus.torvalds+ops@example.com""
+ }
+}"
+136,Update person 3 record to correct the display name to 'Grace M. Hopper'.,PATCH,/api/v1/persons/3,"{""Content-Type"": ""application/json""}","{""displayName"": ""Grace M. Hopper""}","{
+ ""method"": ""PATCH"",
+ ""path"": ""/api/v1/persons/3"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""displayName"": ""Grace M. Hopper""
+ }
+}"
+137,Change only the email address for person 6 to grace.hopper+dev@example.com.,NONE,,,,{
+138,Correct person 22 profile by setting the name to 'Alan M. Turing' while leaving the existing email untouched.,POST,/api/v1/users/22,"{""Content-Type"": ""application/json""}","{""name"": ""Alan M. Turing""}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/users/22"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Alan M. Turing""
+ }
+}"
+139,Update person 30: change the email to ops.user30@example.org.,PATCH,/api/v1/users/30,"{""Content-Type"": ""application/json""}","{""email"": ""ops.user30@example.org""}","{
+ ""method"": ""PATCH"",
+ ""path"": ""/api/v1/users/30"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""email"": ""ops.user30@example.org""
+ }
+}"
+140,Delete station 44 and remove it from active service.,NONE,,,,{
+141,Retrieve station 9 cold alerts triggered by temperatures below -6°C.,NONE,,,,{
+142,Show heat-related alerts for station 10 when the temperature goes above 31°C.,NONE,,,,{
+143,List station 11 alerts for temperatures outside the band -2°C to 28°C.,NONE,,,,{
+144,Get cold threshold alerts for station 12 for readings below -9°C.,NONE,,,,{
+145,Fetch hot alerts for station 13 when temperatures reach more than 33°C.,GET,/weather/station/13,"{""Accept"": ""application/json""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather/station/13"",
+ ""header"": {
+   ""Accept"": ""application/json""
+ },
+ ""json"": {
+   ""temperature_threshold"": 33
+ }
+}"
+146,Retrieve temperature alerts for station 14 when values fall below 0°C or rise above 30°C.,GET,/weather-data/station/14,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/station/14"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ },
+ ""json"": {
+   ""query"": {
+     ""temperature"": {
+       ""$gte"": 0,
+       ""$lte"": 30
+     }
+   }
+ }
+}"
+147,Show station 15 alerts for extreme temperatures: under -5°C or over 34°C.,GET,/weather-forecast?lat=XX&lon=YY&cnt=15,"{""Accept"": ""application/json""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-forecast?lat=XX&lon=YY&cnt=15"",
+ ""header"": {
+   ""Accept"": ""application/json""
+ },
+ ""json"": {
+   ""query_params"": {
+     ""exclude"": [""humidity"", ""wind""],
+     ""min temp"": ""-5"",
+     ""max temp"": ""34""
+   }
+ }
+}"
+148,Retrieve cold alerts for station 16 when temperature is below -8°C.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/stations/16?temperature[lt]=-8"""
+149,Show temperature alerts for station 17 outside the range -2°C to 28°C.,NONE,,,,"{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/alerts"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": ""17"",
+   ""start_time"": ""2022-01-01T00:00:00Z"",
+   ""end_time"": ""2022-12-31T23:59:59Z"",
+   ""conditions"": ["
+150,Update person 30: change the email to ops.user30@example.org.,PATCH,/api/v1/users/30,"{""Content-Type"": ""application/json""}","{""email"": ""ops.user30@example.org""}","{
+ ""method"": ""PATCH"",
+ ""path"": ""/api/v1/users/30"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""email"": ""ops.user30@example.org""
+ }
+}"
+151,Register a new person named Test User 5 with the email testuser5@example.org.,NONE,,,,{
+152,Add a person entry for Test User 6 using the address testuser6@example.org.,POST,/api/v1/users,"{""Content-Type"": ""application/json""}","{""email"": ""testuser6@example.org"", ""name"": ""Test User 6"", ""password"": ""secure_password""}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/users"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""email"": ""testuser6@example.org"",
+   ""name"": ""Test User 6"",
+   ""password"": ""secure_password""
+ }
+}"
+153,Create a new profile for Test User 7 with contact email testuser7@example.org.,POST,/api/v1/users,"{""Content-Type"": ""application/json""}","{""email"": ""testuser7@example.org"", ""username"": ""TestUser7"", ""password"": ""secure_password"", ""firstName"": ""Test"", ""lastName"": ""User7""}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/users"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""email"": ""testuser7@example.org"",
+   ""username"": ""TestUser7"",
+   ""password"": ""secure_password"",
+   ""firstName"": ""Test"",
+   ""lastName"": ""User7""
+ }
+}"
+154,Insert a person record for Test User 8 (email: testuser8@example.org).,POST,/api/v1/users,"{""Content-Type"": ""application/json""}","{""email"": ""testuser8@example.org"", ""password"": ""secure_password"", ""firstName"": ""Test"", ""lastName"": ""User8""}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/users"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""email"": ""testuser8@example.org"",
+   ""password"": ""secure_password"",
+   ""firstName"": ""Test"",
+   ""lastName"": ""User8""
+ }
+}"
+155,Create a new person account for Test User 9 using testuser9@example.org.,NONE,,,,{
+156,"Add the city TestTown 10 in Germany with coordinates (42.0, 3.0).",POST,/api/cities,"{""Content-Type"": ""application/json""}","{""name"": ""TestTown"", ""countryCode"": ""DE"", ""coordinates"": {""latitude"": 42.0, ""longitude"": 3.0}}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/cities"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""TestTown"",
+   ""countryCode"": ""DE"",
+   ""coordinates"": {
+     ""latitude"": 42.0,
+     ""longitude"": 3.0
+   }
+ }
+}"
+157,Create a new location called TestTown 11 in France at latitude 42.7 and longitude 4.3.,POST,/locations,"{""Content-Type"": ""application/json""}","{""name"": ""TestTown 11"", ""country"": ""France"", ""latitude"": 42.7, ""longitude"": 4.3}","{
+ ""method"": ""POST"",
+ ""path"": ""/locations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""TestTown 11"",
+   ""country"": ""France"",
+   ""latitude"": 42.7,
+   ""longitude"": 4.3
+ }
+}"
+158,"Register TestTown 12 in the United States with coordinates 43.4, 5.6.",NONE,,,,{
+159,"Insert a new UK location named TestTown 13 at (44.1, 6.9).",POST,/api/locations,"{""Content-Type"": ""application/json""}","{""name"": ""TestTown 13"", ""latitude"": 44.1, ""longitude"": 6.9, ""country_code"": ""UK""}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/locations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""TestTown 13"",
+   ""latitude"": 44.1,
+   ""longitude"": 6.9,
+   ""country_code"": ""UK""
+ }
+}"
+160,Add TestTown 14 in Spain with latitude 44.8 and longitude 8.2.,POST,/api/v1/locations,"{""Content-Type"": ""application/json""}","{""name"": ""TestTown 14"", ""country"": ""Spain"", ""latitude"": 44.8, ""longitude"": 8.2}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/locations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""TestTown 14"",
+   ""country"": ""Spain"",
+   ""latitude"": 44.8,
+   ""longitude"": 8.2
+ }
+}"
+161,Delete person 9 because the operational contact is no longer active.,NONE,,,,{
+162,"Compare temperature measurements for stations 11 through 18 between Jan 21 and Jan 27, 2026.",NONE,,,,{
+163,"Retrieve up to 1000 historical weather records for station 47 from Jan 4 to Jan 8, 2026, sorted by oldest first.",NONE,,,,{
+164,Get the latest weather report for station 92 using imperial units.,NONE,,,,{
+165,"Analyze temperature trends across stations 41 to 48 for the period Jan 24 to Jan 30, 2026.",NONE,,,,{
+166,"Fetch up to 1000 weather readings for station 86 between Jan 7 and Jan 10, 2026, ordered chronologically.",NONE,,,,{
+167,Display the most recent weather conditions for station 143 in Fahrenheit and mph.,NONE,,,,{
+168,"Compare temperature data for stations 21 through 28 from Jan 27 to Feb 2, 2026.",NONE,,,,{
+169,"Get up to 1000 past weather entries for station 5 between Jan 10 and Jan 14, 2026, starting with the oldest.",NONE,,,,{
+170,Show the latest available weather information for station 44 in imperial units.,NONE,,,,{
+171,"Review temperature comparisons for stations 1 to 8 from Jan 30 to Feb 5, 2026.",NONE,,,,{
+172,"Retrieve up to 1000 weather samples for station 44 between Jan 13 and Jan 17, 2026, ordered from earliest.",NONE,,,,{
+173,Get the most recent weather update for station 95 in Fahrenheit and mph.,NONE,,,,{
+174,"Compare temperature metrics across stations 31 to 38 between Feb 2 and Feb 8, 2026.",NONE,,,,{
+175,"Load up to 1000 historical readings for station 83 from Jan 16 to Jan 20, 2026.",NONE,,,,{
+176,Display the most recent weather report for station 146 using imperial units.,NONE,,,,{
+177,"Compare temperature values for stations 11 through 18 from Feb 5 to Feb 10, 2026.",NONE,,,,{
+178,"Retrieve up to 1000 archived readings for station 2 between Jan 19 and Jan 22, 2026.",NONE,,,,{
+179,Show the latest weather conditions for station 47 in imperial units.,NONE,,,,{
+180,"Analyze temperature comparisons for stations 41 to 48 between Feb 8 and Feb 15, 2026.",NONE,,,,{
+181,Create a new station called North Ridge Station at location 1 owned by person 1.,POST,/api/v1/stations,"{""Content-Type"": ""application/json""}","{""name"": ""North Ridge Station"", ""location_id"": 1, ""owner_id"": 1}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/stations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""North Ridge Station"",
+   ""location_id"": 1,
+   ""owner_id"": 1
+ }
+}"
+182,Register Harbor Pier Station at location 2 and assign ownership to person 2.,NONE,,,,{
+183,Set up Old Town Station at location 3 with person 3 as the owner.,NONE,,,,{
+184,Add a new station named University Lab Station at location 4 under person 4.,POST,/api/v1/stations,"{""Content-Type"": ""application/json""}","{""name"": ""University Lab Station"", ""location_id"": 4, ""person_id"": 4}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/stations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""University Lab Station"",
+   ""location_id"": 4,
+   ""person_id"": 4
+ }
+}"
+185,Register Airport Field Station at location 5 with person 5 as the owner.,NONE,,,,{
+186,Execute an advanced weather query for Berlin (DE): temperature with no aggregation from 2025-12-01T04:00:00Z to 2025-12-11T16:00:00Z.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/data/2.5/forecast"",
+ ""header"": {
+   ""Accept"": ""application/json"",
+   ""Content-Type"": ""application/x-www-form-urlencoded""
+ },
+ ""json"": {
+   ""q"": ""Berlin,DE"",
+   ""units"": ""metric"",
+   ""dt"": ""1670352000,1671084800"",
+   ""exclude"": [""current"", """
+187,"Request hourly-average humidity for stations 9, 10, and 11 between 2025-12-03T09:00:00Z and 2025-12-14T03:00:00Z.",NONE,,,,{
+188,"Run an advanced query for Seattle, US: daily-min windSpeed for stations 23–25 from 2025-12-05T14:00:00Z to 2025-12-16T14:00:00Z.",NONE,,,,{
+189,Query all stations for temperature and humidity using daily-max aggregation between 2025-12-07T19:00:00Z and 2025-12-19T01:00:00Z.,NONE,,,,{
+190,Run a Madrid (ES) advanced query for temperature and windSpeed with daily-average aggregation from 2025-12-09T00:00:00Z to 2025-12-19T00:00:00Z.,NONE,,,,{
+191,Fetch raw (no aggregation) humidity and windSpeed for stations 37 and 38 from 2025-12-11T05:00:00Z to 2025-12-21T11:00:00Z.,NONE,,,,{
+192,"Run a Rome (IT) query: hourly-average temperature, humidity, and windSpeed for stations 7–9 between 2025-12-13T10:00:00Z and 2025-12-23T22:00:00Z.",NONE,,,,{
+193,Query all stations for temperature aggregated as daily minimum from 2025-12-15T15:00:00Z to 2025-12-26T09:00:00Z.,NONE,,,,{
+194,Execute an advanced Paris (FR) query for humidity with daily-max aggregation from 2025-12-17T20:00:00Z to 2025-12-28T20:00:00Z.,NONE,,,,{
+195,Request daily-average windSpeed for stations 65–70 from 2025-12-19T01:00:00Z through 2025-12-30T07:00:00Z.,NONE,,,,{
+196,"Run a London (GB) advanced query for temperature and humidity with no aggregation, limited to stations 51–53, from 2025-12-21T06:00:00Z to 2025-12-31T06:00:00Z.",NONE,,,,{
+197,Query all stations for temperature and windSpeed using hourly-average aggregation between 2025-12-23T11:00:00Z and 2026-01-02T17:00:00Z.,NONE,,,,{
+198,Execute a Zürich (CH) query for humidity and windSpeed with daily-min aggregation from 2025-12-25T16:00:00Z to 2026-01-05T04:00:00Z.,NONE,,,,{
+199,"Request daily-maximum temperature, humidity, and windSpeed for stations 13–17 from 2025-12-27T21:00:00Z to 2026-01-07T15:00:00Z.",NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weatherapi/v1/historical?stations=13,14,15,16,17&start_time=2025-12-27T21:00:00Z&end_time=2026-01-07T15:00:00Z&parameters=temperature_max,humidity,windSpeed""
+ ,""header"": {
+    ""Authorization"": ""B"
+200,Run a Berlin (DE) advanced query: daily-average temperature for stations 35–37 between 2025-12-29T02:00:00Z and 2026-01-09T02:00:00Z.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/data/2.5/forecast"",
+ ""header"": {
+   ""Accept"": ""application/json"",
+   ""Content-Type"": ""application/x-www-form-urlencoded""
+ },
+ ""json"": {
+   ""id"": ""berlin"",
+   ""appid"": ""<API_KEY>"",
+   ""units"": ""metric"",
+   ""lang"": ""de"",
+   ""starttime"": ""2025-12-29T02:"
+201,Query all stations for humidity with no aggregation from 2025-12-31T07:00:00Z to 2026-01-11T13:00:00Z.,NONE,,,,{
+202,Execute a Seattle (US) advanced query for windSpeed aggregated as hourly average from 2026-01-02T12:00:00Z to 2026-01-12T12:00:00Z.,NONE,,,,{
+203,Request daily-min temperature and humidity for stations 41–44 between 2026-01-04T17:00:00Z and 2026-01-14T23:00:00Z.,NONE,,,,{
+204,Run a Madrid (ES) advanced query: daily-max temperature and windSpeed for stations 19–21 from 2026-01-06T22:00:00Z to 2026-01-17T10:00:00Z.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/data/2.5/forecast?id=ESP000239,ESP000240,ESP000241&appid=[YOUR_API_KEY]&units=metric&cnt=72&dttext=utc&starttime=1641388800&endtime=1642054400"",
+ ""header"": {
+   ""Accept"": ""application/json"
+205,Query all stations for humidity and windSpeed using daily-average aggregation from 2026-01-08T03:00:00Z to 2026-01-18T21:00:00Z.,NONE,,,,{
+206,"Execute a Rome (IT) advanced query for temperature, humidity, and windSpeed with no aggregation from 2026-01-10T08:00:00Z to 2026-01-21T08:00:00Z.",NONE,,,,{
+207,Register a location named Berlin Mitte in Germany at latitude 52.52 and longitude 13.405.,NONE,,,,{
+208,"Add the location Paris Centre in France with coordinates (48.8566, 2.3522).",POST,/api/locations,"{""Content-Type"": ""application/json""}","{""name"": ""Paris Centre"", ""country"": ""France"", ""coordinates"": {""latitude"": 48.8566, ""longitude"": 2.3522}}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/locations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Paris Centre"",
+   ""country"": ""France"",
+   ""coordinates"": {
+     ""latitude"": 48.8566,
+     ""longitude"": 2.3522
+   }
+ }
+}"
+209,"Create a US location entry for Seattle Downtown at 47.6062, -122.3321.",NONE,,,,"{
+ ""method"": ""POST"",
+ ""path"": ""/api/locations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Seattle Downtown"",
+   ""latitude"": 47.6062,
+   ""longitude"": -122.3321,
+   ""country_code"": ""US"",
+   ""state_code"": ""WA"",
+   ""city"": ""Seattle"",
+   ""address"
+210,Create a person profile for Ada Lovelace using ada@example.com.,NONE,,,,"{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/profile"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Ada Lovelace"",
+   ""email"": ""ada@example.com"",
+   ""birth_date"": ""December 10, 1815"",
+   ""death_date"": null,
+   ""nationality"": ""English"",
+   ""occupation"": [""Mathem"
+211,Register Linus Torvalds as a person with the email linus@example.com.,NONE,,,,{
+212,Add a new person record for Grace Hopper (grace@example.com).,POST,/api/v1/people,"{""Content-Type"": ""application/json""}","{""firstName"": ""Grace"", ""lastName"": ""Hopper"", ""email"": ""grace@example.com""}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/people"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""firstName"": ""Grace"",
+   ""lastName"": ""Hopper"",
+   ""email"": ""grace@example.com""
+ }
+}"
+213,Set up the station 'Mitte Rooftop' at location 1 and assign person 1 as the manager.,NONE,,,,{
+214,Create the station 'Paris Riverbank' for location 2 under the responsibility of person 3.,POST,/api/locations/1/stations,"{""Content-Type"": ""application/json""}","{""name"": ""Paris Riverbank"", ""responsible_person_id"": 3, ""location_id"": 2}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/locations/1/stations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Paris Riverbank"",
+   ""responsible_person_id"": 3,
+   ""location_id"": 2
+ }
+}"
+215,Register a new station named 'Seattle Central' for location 3 and assign it to person 2.,NONE,,,,{
+216,Generate a location-level summary for location 1 showing daily minimum temperature over the interval 2025-12-02T03:00:00Z to 2025-12-12T21:00:00Z.,DELETE,/locations/1,"{""Content-Type"": ""application/json""}","{""error"": ""Invalid request. This endpoint is for generating summaries, not deleting locations.""}","{
+ ""method"": ""DELETE"",
+ ""path"": ""/locations/1"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""error"": ""Invalid request. This endpoint is for generating summaries, not deleting locations.""
+ }
+}"
+217,"Pull an aggregated weather synopsis for location 2, using daily maximum humidity from 2025-12-04T08:30:00Z through 2025-12-15T17:30:00Z.",NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v2/forecasts?latitude=XX&longitude=YY&timezone=ZZ&start_time=2025-12-04T08:30:00Z&end_time=2025-12-15T17:30:00Z&units=metric&fields=daily,temperature,humidity"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_"
+218,Compute a wind speed summary for location 3 as an hourly average between 2025-12-06T14:15:00Z and 2025-12-18T02:45:00Z.,NONE,,,,{
+219,Return a daily-average temperature overview for location 4 covering 2025-12-08T00:00:00Z to 2025-12-19T12:00:00Z.,NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v3/history_data/daily"",
+ ""header"": {
+   ""X-Api-Key"": ""YOUR_API_KEY""
+ },
+ ""json"": {
+   ""location_id"": 4,
+   ""start_date"": ""2025-12-08T00:00:00Z"",
+   ""end_date"": ""2025-12-19T12:0"
+220,Fetch the daily minimum humidity summary for location 5 for the time window 2025-12-10T05:00:00Z to 2025-12-21T23:00:00Z.,NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v2/forecasts/daily"",
+ ""header"": {
+   ""x-api-key"": ""<your_api_key>"",
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""location_id"": 5,
+   ""starttime"": ""2025-12-10T05:00:00Z"",
+   ""endtime"": ""2025-12"
+221,Create an aggregated windSpeed report for location 6 using daily maximum values from 2025-12-12T11:20:00Z to 2025-12-24T07:40:00Z.,NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/windSpeedReports/location6"""
+222,Provide an hourly-average temperature summary for location 7 spanning 2025-12-14T16:00:00Z through 2025-12-26T04:00:00Z.,NONE,,,,{
+223,Summarize humidity for location 8 as a daily average between 2025-12-16T02:10:00Z and 2025-12-27T18:50:00Z.,NONE,,,,{
+224,Get a location-wide wind speed summary for location 9 using daily minimum aggregation from 2025-12-18T09:00:00Z to 2025-12-30T21:00:00Z.,NONE,,,,{
+225,Return the daily maximum temperature rollup for location 10 over 2025-12-20T13:30:00Z to 2026-01-01T05:30:00Z.,NONE,,,,{
+226,"Produce an aggregated humidity summary for location 11, calculated as hourly averages from 2025-12-22T18:00:00Z to 2026-01-03T06:00:00Z.",NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v2.1/locations/11/aggregate?unitSystem=metric&timezone=UTC&fields=humidity&startTime=2025-12-22T18:00:00Z&endTime=2026-01-03T06:00:00Z""
+,
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY"",
+   """
+227,Generate a daily-average windSpeed summary for location 12 covering the period 2025-12-24T23:15:00Z through 2026-01-05T11:45:00Z.,NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v3/historical-data/wind-speed"",
+ ""header"": {
+   ""X-API-Key"": ""<YOUR_API_KEY>"",
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": 12,
+   ""start_time"": ""2025-12-24T23:15:00Z"",
+   ""end_time"": """
+228,Retrieve a daily minimum temperature summary for location 13 from 2025-12-27T04:00:00Z to 2026-01-07T20:00:00Z.,NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v3/history_data/daily?lat=XX.XX&lon=YY.YY&starttime=2025-12-27T04:00:00Z&endtime=2026-01-07T20:00:00Z&param=tmin"""
+229,Return an aggregated humidity overview for location 14 using daily maximums between 2025-12-29T09:45:00Z and 2026-01-10T03:15:00Z.,NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v2/weather_data"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ },
+ ""json"": {
+   ""location_id"": 14,
+   ""start_date"": ""2025-12-29T09:45:00Z"",
+   ""end_date"": ""2026-01-10T03:15:00"
+230,Compute an hourly-average wind speed summary for location 15 from 2025-12-31T14:30:00Z to 2026-01-12T02:30:00Z.,NONE,,,,{
+231,Fetch a daily-average temperature summary for location 16 spanning 2026-01-02T19:00:00Z through 2026-01-14T11:00:00Z.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/data/weather/daily-summary"",
+ ""header"": {
+   ""Content-Type"": ""application/json"",
+   ""Accept"": ""application/json""
+ },
+ ""json"": {
+   ""location_id"": 16,
+   ""start_date"": ""2026-01-02T19:00:00Z"",
+   ""end_date"": ""2026-01-14T11"
+232,Provide a daily minimum humidity rollup for location 17 from 2026-01-05T00:20:00Z to 2026-01-16T16:40:00Z.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather/historical"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ },
+ ""json"": {
+   ""location_id"": 17,
+   ""start_time"": ""2026-01-05T00:20:00Z"",
+   ""end_time"": ""2026-01-16T16:40:00Z"",
+   ""data"
+233,Generate a daily-maximum windSpeed summary for location 18 across 2026-01-07T06:00:00Z to 2026-01-18T22:00:00Z.,NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v3/historical-weather/daily?lat=51.5074&lon=-0.1278&unit=mps&starttime=2026-01-07T06:00:00Z&endtime=2026-01-18T22:00:00Z""
+ ,""header"": {
+    ""X-Api-Key"": ""YO"
+234,Create an hourly-average temperature summary for location 19 between 2026-01-09T11:10:00Z and 2026-01-21T03:50:00Z.,NONE,,,,{
+235,Return a daily-average humidity summary for location 20 covering 2026-01-11T16:00:00Z to 2026-01-23T08:00:00Z.,NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v3/weather_data/location_20/humidity"",
+ ""header"": {
+   ""Authorization"": ""Bearer YOUR_API_KEY""
+ },
+ ""json"": {
+   ""start_time"": ""2026-01-11T16:00:00Z"",
+   ""end_time"": ""2026-01-23T08:00:00Z"""
+236,"List up to 120 stations, skipping the first 40 entries (pagination: limit 120, offset 40).",GET,/api/v1/stations,"{""Content-Type"": ""application/json""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/api/v1/stations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""limit"": 120,
+   ""offset"": 40
+ }
+}"
+237,Fetch station details for station id 17.,GET,/api/v1/stations/17,"{""Content-Type"": ""application/json""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/api/v1/stations/17"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": null
+}"
+238,Get the most recent weather reading for station 33 using metric units.,NONE,,,,{
+239,Show the latest weather for station 33 but in imperial units (Fahrenheit/mph).,NONE,,,,{
+240,"Pull station 9 weather records between 2026-01-02T00:00:00Z and 2026-01-06T12:00:00Z, sorted newest-first, max 250 entries.",NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/pull_station/9?start=2026-01-02T00:00:00Z&end=2026-01-06T12:00:00Z&sort=time&limit=250""
+ ,""header"": {
+    ""Accept"": ""application/json"",
+    ""Content-Type"": ""application/json""
+   }
+ ,""json"": {}"
+241,"Retrieve up to 1000 observations for station 9 from 2026-01-02T00:00:00Z to 2026-01-06T12:00:00Z, ordered oldest-first.",NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/api/v1/stations/9/observations?start_time=2026-01-02T00:00:00Z&end_time=2026-01-06T12:00:00Z&order_by=timestamp&direction=asc"""
+242,Look up the latest weather using stationId as a query parameter (stationId=44).,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""http://api.weatherapi.com/v1/current.json?key=YOUR_API_KEY&q=44""
+ ,""header"": {
+    ""Content-Type"": ""application/json""
+  }"
+243,Get weather record details by weatherId 9051.,GET,/data/2.5/weather,"{""Accept"": ""application/json"", ""Content-Type"": ""application/json""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/data/2.5/weather"",
+ ""header"": {
+   ""Accept"": ""application/json"",
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""id"": 9051,
+   ""units"": ""metric""
+ }
+}"
+244,"Find the latest weather near coordinates (52.5200, 13.4050) within 7.5 km.",NONE,,,,{
+245,"Retrieve approximate latest weather close to (48.8566, 2.3522) using the default radius.",NONE,,,,{
+246,Get the latest weather for Berlin in Germany using country=DE and town=Berlin.,GET,/weatherapi/current.json,"{""accept"": ""application/json"", ""Content-Type"": ""application/x-www-form-urlencoded""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weatherapi/current.json"",
+ ""header"": {
+   ""accept"": ""application/json"",
+   ""Content-Type"": ""application/x-www-form-urlencoded""
+ },
+ ""json"": {
+   ""q"": ""Berlin,DE""
+ }
+}"
+247,"Request the newest weather update for Seattle, US by place lookup (country US, town Seattle).",GET,/weatherapi/current,"{""Content-Type"": ""application/json""}",,"{
+ ""method"": ""GET"",
+ ""path"": ""/weatherapi/current"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""location"": {
+     ""latitude"": 47.6062,
+     ""longitude"": -122.3321
+   }
+ }
+}"
+248,List cold alerts for station 12 where temperature is below -15°C.,NONE,,,,{
+249,Show hot alerts for station 12 when temperature is above 34°C.,POST,/api/v1/alerts,"{""Content-Type"": ""application/json""}","{""station_id"": ""12"", ""event_type"": ""temperature_alert"", ""parameters"": {""temperature_threshold"": 34, ""unit"": ""Celsius""}}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/alerts"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": ""12"",
+   ""event_type"": ""temperature_alert"",
+   ""parameters"": {
+     ""temperature_threshold"": 34,
+     ""unit"": ""Celsius""
+   }
+ }
+}"
+250,Return station 19 alerts for extreme temperatures outside -3°C to 29°C.,NONE,,,,{
+251,"Compare temperature across stations 1,2,3,4,5 for 2026-01-10T00:00:00Z through 2026-01-14T00:00:00Z.",NONE,,,,{
+252,"Compare humidity across stations 6,7,8,9 over 2026-01-12T06:00:00Z to 2026-01-18T18:00:00Z.",NONE,,,,{
+253,"Run a windSpeed comparison for stations 10,11,12 from 2026-01-15T03:00:00Z to 2026-01-20T21:00:00Z.",NONE,,,,{
+254,List stations for location 4 so I can see which devices belong to it.,NONE,,,,{
+255,Fetch the station roster for location 9.,NONE,,,,{
+256,Generate a daily-min temperature summary for location 2 between 2025-12-15T00:00:00Z and 2025-12-29T00:00:00Z.,NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v3/history_data/daily?lat=XX.XX&lon=YY.YY&dtstart=2025-12-15T00:00:00Z&dtend=2025-12-29T00:00:00Z&appid=YOUR_API_KEY"""
+257,Produce a daily-max humidity summary for location 2 from 2025-12-15T00:00:00Z to 2025-12-29T00:00:00Z.,NONE,,,,"{
+ ""method"": ""DELETE"",
+ ""path"": ""/v3/forecasts/daily?lat=XX.XXXX&lon=YY.YYYY&starttime=2025-12-15T00:00:00Z&endtime=2025-12-29T00:00:00Z""
+ ,""header"": {
+    ""X-API-Key"": ""YOUR_API_KEY"",
+    ""Content-Type"": """
+258,Compute an hourly-average wind speed rollup for location 7 across 2026-01-05T12:30:00Z to 2026-01-09T23:30:00Z.,NONE,,,,{
+259,"Create a new location named 'Reykjavik Harbour' in IS at (64.1466, -21.9426).",POST,/api/locations,"{""Content-Type"": ""application/json""}","{""name"": ""Reykjavik Harbour"", ""latitude"": 64.1466, ""longitude"": -21.9426, ""country_code"": ""IS""}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/locations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Reykjavik Harbour"",
+   ""latitude"": 64.1466,
+   ""longitude"": -21.9426,
+   ""country_code"": ""IS""
+ }
+}"
+260,"Add a location 'Lisbon Old Town' in PT with coordinates (38.7167, -9.1333).",POST,/locations,"{""Content-Type"": ""application/json""}","{""name"": ""Lisbon Old Town"", ""country_code"": ""PT"", ""coordinates"": {""latitude"": 38.7167, ""longitude"": -9.1333}}","{
+ ""method"": ""POST"",
+ ""path"": ""/locations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Lisbon Old Town"",
+   ""country_code"": ""PT"",
+   ""coordinates"": {
+     ""latitude"": 38.7167,
+     ""longitude"": -9.1333
+   }
+ }
+}"
+261,Create a person record for 'Marie Curie' using marie.curie@example.org.,NONE,,,,"{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/persons"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""firstName"": ""Marie"",
+   ""lastName"": ""Curie"",
+   ""email"": ""marie.curie@example.org"",
+   ""birthDate"": ""1867-11-07"",
+   ""deathDate"": null,
+   ""nationality"": ""Pol"
+262,Register 'Alan Turing' as a person (alan.turing@example.org).,POST,/people,"{""Content-Type"": ""application/json""}","{""name"": ""Alan Turing"", ""email"": ""alan.turing@example.org""}","{
+ ""method"": ""POST"",
+ ""path"": ""/people"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Alan Turing"",
+   ""email"": ""alan.turing@example.org""
+ }
+}"
+263,Create a station named 'Harbour Anemometer' linked to locationId 21 and owned by personId 7.,POST,/api/v1/stations,"{""Content-Type"": ""application/json""}","{""name"": ""Harbour Anemometer"", ""locationId"": 21, ""ownerId"": 7}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/stations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Harbour Anemometer"",
+   ""locationId"": 21,
+   ""ownerId"": 7
+ }
+}"
+264,Register a new station 'Old Town Rooftop' at location 22 with person 8 as the owner.,NONE,,,,{
+265,Batch insert three observations into station 12 at 2-hour intervals starting 2026-02-01T00:00:00Z.,NONE,,,,"{
+ ""method"": ""POST"",
+ ""path"": ""/api/observations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": 12,
+   ""time"": [
+     ""2026-02-01T00:00:00Z"",
+     ""2026-02-01T02:00:00Z"",
+     ""2026-02-01"
+266,Insert a small batch of weather readings for station 33 spanning 2026-02-03T06:00:00Z to 2026-02-03T10:00:00Z.,NONE,,,,"{
+ ""method"": ""POST"",
+ ""path"": ""/weather/readings"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""station_id"": 33,
+   ""timestamp"": [
+     ""2026-02-03T06:00:00Z"",
+     ""2026-02-03T07:00:00Z"",
+     ""2026-02"
+267,Run an advanced query for Berlin (DE) returning temperature and humidity with hourly averages from 2025-12-05T00:00:00Z to 2025-12-12T00:00:00Z.,NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/data/2.5/forecast?q=Berlin,DE&units=metric&appid=[YOUR_API_KEY]"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""cnt"": 720,
+   ""list"": [
+     {
+       ""dt"": ""$timestamp"",
+       ""main"": {
+         ""temp"": ""$temperature"",
+         ""humidity"": ""$humidity"""
+268,"Query stations 4, 8, and 15 for windSpeed with daily minimum aggregation between 2025-12-10T06:00:00Z and 2025-12-22T18:00:00Z.",NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/stations/4,8,15/windSpeed/dailyMin"",
+ ""header"": {
+   ""Content-Type"": ""application/json"",
+   ""Accept"": ""application/json""
+ },
+ ""json"": {
+   ""startTime"": ""2025-12-10T06:00:00Z"",
+   ""endTime"": ""2025-12-22T18:"
+269,"Run a multi-metric query (temperature, humidity, windSpeed) with daily max for all stations from 2025-12-20T00:00:00Z to 2025-12-31T23:00:00Z.",NONE,,,,{
+270,"Execute an advanced query for Paris (FR) returning humidity only, aggregated as daily average between 2026-01-02T12:00:00Z and 2026-01-14T12:00:00Z.",NONE,,,,{
+271,"Ask for raw (no aggregation) temperature values for stations 31, 32, 33 between 2026-01-07T00:00:00Z and 2026-01-09T00:00:00Z.",NONE,,,,"{
+ ""method"": ""GET"",
+ ""path"": ""/weather-data/stations/31,32,33/temperature"",
+ ""header"": {
+   ""Content-Type"": ""application/json"",
+   ""Accept"": ""application/json""
+ },
+ ""json"": {
+   ""start_time"": ""2026-01-07T00:00:00Z"",
+   ""end_time"": ""2026-01-09T00:"
+272,Run a Zürich (CH) query for humidity and windSpeed using daily minimum aggregation from 2025-12-28T06:00:00Z to 2026-01-08T06:00:00Z.,NONE,,,,{
+273,Get a daily-average temperature summary for location 22 from 2026-01-01T06:00:00Z to 2026-01-15T18:00:00Z.,NONE,,,,{
+274,Retrieve a daily-max windSpeed summary for location 21 between 2026-01-03T00:00:00Z and 2026-01-10T12:00:00Z.,NONE,,,,{
+275,"Update station 12 to rename it to 'Central Park Sensor', move it to location 5, and assign it to owner person 9.",NONE,,,,{
+276,Reassign station 7 to location 3 and update its display name to 'Downtown Rooftop Station'.,POST,/api/v1/stations,"{""Content-Type"": ""application/json""}","{""id"": 7, ""location_id"": 3, ""name"": ""Downtown Rooftop Station""}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/stations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""id"": 7,
+   ""location_id"": 3,
+   ""name"": ""Downtown Rooftop Station""
+ }
+}"
+277,Modify station 18 by moving it under location 12 and changing the owner to person 6.,POST,/api/stations,"{""Content-Type"": ""application/json""}","{""location_id"": 12, ""owner_id"": 6, ""station_number"": 18}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/stations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""location_id"": 12,
+   ""owner_id"": 6,
+   ""station_number"": 18
+ }
+}"
+278,Reconfigure station 63: rename it to 'Riverside Gauge' and reassign it to location 8 with person 4 as owner.,NONE,,,,{
+279,"Update station 2 so it belongs to location 1 and is owned by person 1, and label it 'North Ridge Primary'.",PUT,/stations/2,"{""Content-Type"": ""application/json""}","{""locationId"": ""1"", ""ownerId"": ""1"", ""name"": ""North Ridge Primary""}","{
+ ""method"": ""PUT"",
+ ""path"": ""/stations/2"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""locationId"": ""1"",
+   ""ownerId"": ""1"",
+   ""name"": ""North Ridge Primary""
+ }
+}"
+280,Update person 1: change the name to 'Ada Lovelace (Admin)' and set email to ada.admin@example.com.,PATCH,/persons/1,"{""Content-Type"": ""application/json""}","{""name"": ""Ada Lovelace (Admin)"", ""email"": ""ada.admin@example.com""}","{
+ ""method"": ""PATCH"",
+ ""path"": ""/persons/1"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Ada Lovelace (Admin)"",
+   ""email"": ""ada.admin@example.com""
+ }
+}"
+281,Rename person 9 to 'Test User 9 - QA' and update email to testuser9.qa@example.org.,PATCH,/api/v1/users/9,"{""Content-Type"": ""application/json""}","{""name"": ""Test User 9 - QA"", ""email"": ""testuser9.qa@example.org""}","{
+ ""method"": ""PATCH"",
+ ""path"": ""/api/v1/users/9"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Test User 9 - QA"",
+   ""email"": ""testuser9.qa@example.org""
+ }
+}"
+282,Update person 15: set the name to 'Katherine G. Johnson' and change email to katherine.johnson@example.org.,PATCH,/api/v1/persons/15,"{""Content-Type"": ""application/json""}","{""name"": ""Katherine G. Johnson"", ""email"": ""katherine.johnson@example.org""}","{
+ ""method"": ""PATCH"",
+ ""path"": ""/api/v1/persons/15"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Katherine G. Johnson"",
+   ""email"": ""katherine.johnson@example.org""
+ }
+}"
+283,Update person 21 details: rename to 'Marie Curie (Research)' and set email to marie.curie+research@example.org.,PUT,/persons/21,"{""Content-Type"": ""application/json""}","{""name"": ""Marie Curie (Research)"", ""email"": ""marie.curie+research@example.org""}","{
+ ""method"": ""PUT"",
+ ""path"": ""/persons/21"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Marie Curie (Research)"",
+   ""email"": ""marie.curie+research@example.org""
+ }
+}"
+284,Delete station 95 after migrating its data stream to a replacement device and decommissioning the old hardware.,NONE,,,,{
+285,Remove station 5 now that its coverage has been transferred to station 6 and the legacy unit is retired.,NONE,,,,{
+286,Delete station 24 (Seattle Downtown East) because it was superseded by a newer installation and should no longer appear in inventories.,NONE,,,,{
+287,Delete station 47 as part of deprovisioning the mobile fleet and finalizing the asset teardown workflow.,NONE,,,,{
+288,Delete person 12 after transferring all station ownerships to a new account and closing the legacy profile.,NONE,,,,{
+289,Remove person 7 to eliminate a duplicate entry and prevent future station assignments under the wrong identity.,NONE,,,,{
+290,Delete person 8 (staging account) now that integration tests are complete and the environment is being cleaned up.,NONE,,,,{
+291,"Permanently delete person 9 as part of QA data retention cleanup, removing the test identity from the directory.",NONE,,,,{
+292,Delete station 12 after confirming it has been replaced and should be fully removed from the active registry.,NONE,,,,{
+293,"Remove person 21 as part of a consolidation effort, ensuring the deprecated profile is purged after migration.",NONE,,,,{
+294,"Update station 12 by renaming it to 'Central Park Sensor', moving it to location 5, and reassigning ownership to person 9 in one change.",NONE,,,,{
+295,"Reconfigure station 63 to 'Riverside Gauge', switch it to location 8, and set person 4 as the new owner.",NONE,,,,{
+296,Change station 2 to 'North Ridge Primary' while also assigning it to location 1 and person 1 for ownership.,POST,/stations,"{""Content-Type"": ""application/json""}","{""name"": ""North Ridge Primary"", ""location_id"": 1, ""owner_id"": 1}","{
+ ""method"": ""POST"",
+ ""path"": ""/stations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""North Ridge Primary"",
+   ""location_id"": 1,
+   ""owner_id"": 1
+ }
+}"
+297,"Update station 24 to 'Seattle Downtown East', move it under location 3, and transfer ownership responsibility to person 4.",POST,/api/v1/stations,"{""Content-Type"": ""application/json""}","{""name"": ""Seattle Downtown East"", ""location_id"": 3, ""responsible_person_id"": 4}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/stations"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Seattle Downtown East"",
+   ""location_id"": 3,
+   ""responsible_person_id"": 4
+ }
+}"
+298,Revise person 1 by setting the name to 'Ada Lovelace (Admin)' and changing the email to ada.admin@example.com.,POST,/api/v1/users,"{""Content-Type"": ""application/json""}","{""name"": ""Ada Lovelace (Admin)"", ""email"": ""ada.admin@example.com"", ""password"": ""secure_password"", ""roles"": [""admin""]}","{
+ ""method"": ""POST"",
+ ""path"": ""/api/v1/users"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Ada Lovelace (Admin)"",
+   ""email"": ""ada.admin@example.com"",
+   ""password"": ""secure_password"",
+   ""roles"": [""admin""]
+ }
+}"
+299,Update person 15 to 'Katherine G. Johnson' and switch the email to katherine.johnson@example.org in the same request.,PATCH,/api/v1/persons/15,"{""Content-Type"": ""application/json""}","{""name"": ""Katherine G. Johnson"", ""email"": ""katherine.johnson@example.org""}","{
+ ""method"": ""PATCH"",
+ ""path"": ""/api/v1/persons/15"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Katherine G. Johnson"",
+   ""email"": ""katherine.johnson@example.org""
+ }
+}"
+300,Adjust person 21 by renaming the record to 'Marie Curie (Research)' and updating the email to marie.curie+research@example.org.,PUT,/api/v1/persons/21,"{""Content-Type"": ""application/json""}","{""name"": ""Marie Curie (Research)"", ""email"": ""marie.curie+research@example.org""}","{
+ ""method"": ""PUT"",
+ ""path"": ""/api/v1/persons/21"",
+ ""header"": {
+   ""Content-Type"": ""application/json""
+ },
+ ""json"": {
+   ""name"": ""Marie Curie (Research)"",
+   ""email"": ""marie.curie+research@example.org""
+ }
+}"

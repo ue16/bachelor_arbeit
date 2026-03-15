@@ -1,0 +1,5622 @@
+id,nl,method,path,header,json,raw
+1,List all stations.,GET,/stations,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""type"": ""array"",
+    ""items"": [
+      {
+        ""id"": 1,
+        ""name"": ""Station 1"",
+        ""latitude"": 40.7128,
+        ""longitude"": -74.0060
+      },
+      {
+        ""id"": 2,
+        ""name"": ""Station 2"",
+        ""latitude"": 40.7187,
+        ""longitude"": -74.0045
+      },
+      {
+        ""id"": 3,
+        ""name"": ""Station 3"",
+        ""latitude"": 40.7254,
+        ""longitude"": -74.0030
+      }
+    ]
+  }
+}"
+2,List stations starting from offset 10.,GET,/stations?offset=10,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations?offset=10""
+  ,""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""pagination"": {
+      ""offset"": 10
+    }
+  }
+}"
+3,Show me the first 60 stations.,GET,/stations,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""pagination"": {
+      ""currentPage"": 1,
+      ""totalPages"": 60
+    }
+  }
+}"
+4,List stations starting from offset 30.,GET,/stations?offset=30,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations?offset=30"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""pagination"": {
+      ""offset"": 30
+    }
+  }
+}"
+5,Show me the first 70 stations.,GET,/stations,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""pagination"": {
+      ""currentPage"": 1,
+      ""totalPages"": 70
+    }
+  }
+}"
+6,List stations starting from offset 50.,GET,/stations?offset=50,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations?offset=50"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""pagination"": {
+      ""offset"": 50
+    }
+  }
+}"
+7,Show me the first 80 stations.,GET,/stations,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""pagination"": {
+      ""currentPage"": 1,
+      ""totalPages"": 80
+    }
+  }
+}"
+8,List stations starting from offset 70.,GET,/stations?offset=70,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations?offset=70"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""pagination"": {
+      ""offset"": 70
+    }
+  }
+}"
+9,Show me the first 90 stations.,GET,/stations,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""limit"": 90
+  }
+}"
+10,List stations starting from offset 90.,GET,/stations?offset=90,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations?offset=90"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""pagination"": {
+      ""offset"": 90
+    }
+  }
+}"
+11,Get station 1.,GET,/stations/1,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/1"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {}
+}"
+12,Get station 2.,GET,/api/v1/stations/2,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/v1/stations/2"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {}
+}"
+13,Get station 3.,GET,/stations/3,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/3"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {}
+}"
+14,Get station 4.,GET,/stations/4,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/4"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {}
+}"
+15,Get location 5.,GET,/location/5,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/location/5"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {}
+}"
+16,Get location 6.,GET,/location/6,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/location/6"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,
+  ""json"": {}
+}"
+17,Get location 7.,GET,/location/7,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/location/7"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {}
+}"
+18,Get station 8.,GET,/stations/8,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/8"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {}
+}"
+19,Get station 9.,GET,/stations/9,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/9"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {}
+}"
+20,Get station 10.,GET,/stations/10,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/10""
+  ,
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": null
+}"
+21,Get the latest weather reading for station 1.,GET,/weather/data,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/data"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""id"": ""1"",
+    ""stationId"": ""1"",
+    ""observationTime"": ""2023-10-27T15:00:00Z"",
+    ""weather"": {
+      ""temperature"": 7.8,
+      ""humidity"": 68,
+      ""windSpeed"": 12.5,
+      ""cloudCover"": 0.2
+    }
+  }
+}"
+22,Get the latest weather reading for station 2.,GET,/weather/2/hourly,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/2/hourly"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""2"",
+    ""timeframe"": ""1h""
+  }
+}"
+23,Get the latest weather reading for station 3.,GET,/weather/data/2m/3/hourly,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/data/2m/3/hourly"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""request"": {
+      ""url"": ""https://api.accuweather.com/weather/2m/3/hourly?lat=37.7833&lon=-122.4167&units=metric&appid=YOUR_API_KEY""
+    }
+  }
+}"
+24,Get the latest weather reading for station 4.,GET,/weather/data,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/data"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""lat"": 40.7128,
+      ""lon"": -74.0060
+    },
+    ""params"": {
+      ""units"": ""metric""
+    }
+  }
+}"
+25,Get the latest weather reading for station 5.,GET,/weather/data/5,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/data/5"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""request"": {
+      ""url"": ""https://api.weather.gov/data/2.5/weather"",
+      ""params"": {
+        ""location"": ""5"",
+        ""units"": ""metric""
+      }
+    }
+  }
+}"
+26,Latest weather for stationId 6.,GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationId"": 6
+  }
+}"
+27,Latest weather for stationId 7.,GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationId"": 7
+  }
+}"
+28,Latest weather for stationId 8.,GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationId"": 8
+  }
+}"
+29,Latest weather for stationId 9.,GET,/weather,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationId"": 9
+  }
+}"
+30,Latest weather for stationId 10.,GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationId"": 10
+  }
+}"
+31,"What's the latest weather in Berlin, DE?",GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""query"": {
+      ""city"": ""Berlin"",
+      ""country"": ""DE""
+    }
+  }
+}"
+32,"What's the latest weather in Seattle, US?",GET,/weather,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""city"": ""Seattle"",
+    ""country"": ""US"",
+    ""state"": ""WA"",
+    ""zip"": ""98102"",
+    ""units"": ""metric""
+  }
+}"
+33,"What's the latest weather in Paris, FR?",GET,/weather,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""city"": ""Paris"",
+    ""country"": ""FR"",
+    ""date"": ""2023-10-27T15:00:00Z"",
+    ""main"": {
+      ""temp"": 15.5,
+      ""feels_like"": 16.1,
+      ""wind_speed"": 5.9,
+      ""humidity"": 89,
+      ""cloudiness"": 75
+    }
+  }
+}"
+34,"What's the latest weather in London, GB?",GET,/weather,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""query"": {
+      ""q"": ""London"",
+      ""units"": ""metric""
+    }
+  }
+}"
+35,"What's the latest weather in Madrid, ES?",GET,/weather,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""city"": ""Madrid"",
+    ""country"": ""ES"",
+    ""date"": ""2023-10-27T15:00:00Z"",
+    ""main"": {
+      ""temp"": 17.4,
+      ""feels_like"": 18.1,
+      ""wind_speed"": 5.9,
+      ""humidity"": 83,
+      ""cloudiness"": 75
+    }
+  }
+}"
+36,"Get the latest weather near coordinates 52.52, 13.405.",GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""latitude"": 52.52,
+    ""longitude"": 13.405
+  }
+}"
+37,"Get the latest weather near coordinates 48.8566, 2.3522.",GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""latitude"": 48.8566,
+    ""longitude"": 2.3522
+  }
+}"
+38,"Get the latest weather near coordinates 51.5074, -0.1278.",GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""latitude"": 51.5074,
+    ""longitude"": -0.1278
+  }
+}"
+39,"Get the latest weather near coordinates 40.4168, -3.7038.",GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""latitude"": 40.4168,
+    ""longitude"": -3.7038
+  }
+}"
+40,"Get the latest weather near coordinates 47.3769, 8.5417.",GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""latitude"": 47.3769,
+    ""longitude"": 8.5417
+  }
+}"
+41,Fetch weather record 1.,GET,/data/weather,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/weather"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""city,state""
+  }
+}"
+42,Fetch weather record 2.,GET,/data/weather,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/weather"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""CITY, COUNTRY""
+  }
+}"
+43,Fetch weather record 3.,GET,/weather,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""City, State""
+  }
+}"
+44,Fetch weather record 4.,GET,/weather/4,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/4"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""params"": {
+      ""location"": ""City, State""
+    }
+  }
+}"
+45,Fetch weather record 5.,GET,/weather/5,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/5"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""params"": {
+      ""location"": ""City, State""
+    }
+  }
+}"
+46,Show temperature alert records for station 1.,GET,/api/temperature/alert,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/temperature/alert"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationId"": ""1""
+  }
+}"
+47,Show temperature alert records for station 2.,GET,/api/temperature/alert,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/temperature/alert"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationId"": 2
+  }
+}"
+48,Show temperature alert records for station 3.,GET,/api/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/temperature"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationId"": 3
+  }
+}"
+49,Show temperature alert records for station 4.,GET,/api/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/temperature"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""params"": {
+      ""stationId"": 4
+    }
+  }
+}"
+50,Show temperature alert records for station 5.,NONE,/data/temperature,"{""date"": ""2023-10-27"", ""time"": ""00:00:00"", ""station"": ""5"", ""variable"": ""temperature""}","{""temperature"": [{""time"": ""00:00:00"", ""value"": 23.4}, {""time"": ""06:00:00"", ""value"": 24.5}, {""time"": ""12:00:00"", ""value"": 25.6}, {""time"": ""18:00:00"", ""value"": 24.7}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""/data/temperature"",
+  ""header"": {
+    ""date"": ""2023-10-27"",
+    ""time"": ""00:00:00"",
+    ""station"": ""5"",
+    ""variable"": ""temperature""
+  },
+  ""json"": {
+    ""temperature"": [
+      {
+        ""time"": ""00:00:00"",
+        ""value"": 23.4
+      },
+      {
+        ""time"": ""06:00:00"",
+        ""value"": 24.5
+      },
+      {
+        ""time"": ""12:00:00"",
+        ""value"": 25.6
+      },
+      {
+        ""time"": ""18:00:00"",
+        ""value"": 24.7
+      }
+    ]
+  }
+}"
+51,"Retrieve the most recent 50 weather records for station 1 between Dec 1 and Dec 3, 2025, ordered from newest to oldest.",GET,/weather/1/history,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/1/history"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2025-12-01"",
+    ""end_date"": ""2025-12-03"",
+    ""limit"": 50
+  }
+}"
+52,"Fetch up to 75 weather entries for station 2 from Dec 4 to Dec 6, 2025, sorted in chronological order.",GET,/weather/2/historic,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/2/historic"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""location"": ""2"",
+""start_date"": ""2025-12-04"",
+""end_date"": ""2025-12-06""
+}
+}"
+53,"Get the latest 100 weather observations recorded at station 3 between Dec 7 and Dec 9, 2025.",GET,/data/observations/3,"{""date_from"": ""2025-12-07"", ""date_to"": ""2025-12-09"", ""variable"": ""weather"", ""units"": ""metric""}",,"{
+""method"": ""GET"",
+""path"": ""/data/observations/3"",
+""header"": {
+""date_from"": ""2025-12-07"",
+""date_to"": ""2025-12-09"",
+""variable"": ""weather"",
+""units"": ""metric""
+},
+""json"": {
+""observations"": [
+{
+""date"": ""2025-12-07T12:00:00Z"",
+""temperature"": 15.5,
+""wind_speed"": 12.5,
+""humidity"": 78,
+""cloud_cover"": 25
+},
+{
+""date"": ""2025-12-07T15:00:00Z"",
+""temperature"": 14.8,
+""wind_speed"": 11.2,
+""humidity"": 82,
+""cloud_cover"": 10
+},
+{
+""date"": ""2025-12-08T09:00:00Z"",
+""temperature"": 15.2,
+""wind_speed"": 10.8,
+""humidity"": 79,
+""cloud_cover"": 20
+},
+{
+""date"": ""2025-12-08T12:00:00Z"",
+""temperature"": 14.5,
+""wind_speed"": 11.5,
+""humidity"": 83,
+""cloud_cover"": 15
+},
+{
+""date"": ""2025-12-09T09:00:00Z"",
+""temperature"": 15.1,
+""wind_speed"": 10.4,
+""humidity"": 80,
+""cloud_cover"": 25
+}
+]
+}
+}"
+54,"List up to 125 historical weather readings for station 4 from Dec 10 to Dec 13, 2025, ordered oldest first.",NONE,4,"{""date"": ""2025-12-10T00:00:00Z"", ""temp"": 5.5, ""wind"": 5.2, ""humidity"": 85}","{""weather"": [{""date"": ""2025-12-09T12:00:00Z"", ""temp"": 6.1, ""wind"": 4.8, ""humidity"": 84}, {""date"": ""2025-12-08T12:00:00Z"", ""temp"": 5.8, ""wind"": 5.0, ""humidity"": 83}, {""date"": ""2025-12-07T12:00:00Z"", ""temp"": 6.0, ""wind"": 4.7, ""humidity"": 82}, {""date"": ""2025-12-06T12:00:00Z"", ""temp"": 5.7, ""wind"": 5.1, ""humidity"": 81}, {""date"": ""2025-12-05T12:00:00Z"", ""temp"": 6.2, ""wind"": 4.9, ""humidity"": 80}, {""date"": ""2025-12-04T12:00:00Z"", ""temp"": 5.6, ""wind"": 5.0, ""humidity"": 80}, {""date"": ""2025-12-03T12:00:00Z"", ""temp"": 6.1, ""wind"": 4.8, ""humidity"": 83}, {""date"": ""2025-12-02T12:00:00Z"", ""temp"": 5.9, ""wind"": 5.2, ""humidity"": 82}, {""date"": ""2025-12-01T12:00:00Z"", ""temp"": 6.0, ""wind"": 5.0, ""humidity"": 81}]}","{
+""method"": ""NONE"",
+""path"": ""4"",
+""header"": {
+""date"": ""2025-12-10T00:00:00Z"",
+""temp"": 5.5,
+""wind"": 5.2,
+""humidity"": 85
+},
+""json"": {
+""weather"": [
+{
+""date"": ""2025-12-09T12:00:00Z"",
+""temp"": 6.1,
+""wind"": 4.8,
+""humidity"": 84
+},
+{
+""date"": ""2025-12-08T12:00:00Z"",
+""temp"": 5.8,
+""wind"": 5.0,
+""humidity"": 83
+},
+{
+""date"": ""2025-12-07T12:00:00Z"",
+""temp"": 6.0,
+""wind"": 4.7,
+""humidity"": 82
+},
+{
+""date"": ""2025-12-06T12:00:00Z"",
+""temp"": 5.7,
+""wind"": 5.1,
+""humidity"": 81
+},
+{
+""date"": ""2025-12-05T12:00:00Z"",
+""temp"": 6.2,
+""wind"": 4.9,
+""humidity"": 80
+},
+{
+""date"": ""2025-12-04T12:00:00Z"",
+""temp"": 5.6,
+""wind"": 5.0,
+""humidity"": 80
+},
+{
+""date"": ""2025-12-03T12:00:00Z"",
+""temp"": 6.1,
+""wind"": 4.8,
+""humidity"": 83
+},
+{
+""date"": ""2025-12-02T12:00:00Z"",
+""temp"": 5.9,
+""wind"": 5.2,
+""humidity"": 82
+},
+{
+""date"": ""2025-12-01T12:00:00Z"",
+""temp"": 6.0,
+""wind"": 5.0,
+""humidity"": 81
+}
+]
+}
+}"
+55,"Show the 150 most recent weather measurements for station 5 between Dec 13 and Dec 16, 2025.",NONE,,,,"{
+""method"": ""GET"",
+""path"": ""/data/weather/5"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""results"": [
+{
+""date"": ""2025-12-13T12:00:00Z"",
+""time"": ""12:00:00"",
+""temperature"": 6.4,
+""humidity"": 78,
+""wind_speed"": 5.6,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2025-12-13T13:00:00Z"",
+""time"": ""13:00:00"",
+""temperature"": 6.8,
+""humidity"": 79,
+""wind_speed"": 5.4,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2025-12-13T14:00:00Z"",
+""time"": ""14:00:00"",
+""temperature"": 7.2,
+""humidity"": 80,
+""wind_speed"": 5.2,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2025-12-13T15:00:00Z"",
+""time"": ""15:00:00"",
+""temperature"": 7.0,
+""humidity"": 81,
+""wind_speed"": 5.0,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2025-12-14T12:00:00Z"",
+""time"": ""12:00:00"",
+""temperature"": 6.8,
+""humidity"": 79,
+""wind_speed"": 5.6,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2025-12-14T13:00:00Z"",
+""time"": ""13:00:00"",
+""temperature"": 7.0,
+""humidity"": 80,
+""wind_speed"": 5.4,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2025-12-14T14:00:00Z"",
+""time"": ""14:00:00"",
+""temperature"": 6.6,
+""humidity"": 81,
+""wind_speed"": 5.2,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2025-12-14T15:00:00Z"",
+""time"": ""15:00:00"",
+""temperature"": 6.4,
+""humidity"": 82,
+""wind_speed"": 5.0,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2025-12-15T12:00:00Z"",
+""time"": ""12:00:00"",
+""temperature"": 6.8,
+""humidity"": 79,
+""wind_speed"": 5.6,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2025-12-15T13:00:0"
+56,"Retrieve up to 175 weather logs for station 6 from Dec 16 to Dec 19, 2025, sorted from earliest to latest.",GET,/weather/logs/6,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/logs/6"",
+""header"": {
+  ""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+  ""start_date"": ""2025-12-16"",
+  ""end_date"": ""2025-12-19""
+}
+}"
+57,"Get the 200 newest weather reports collected at station 7 between Dec 19 and Dec 21, 2025.",NONE,,,,"{
+""method"": ""GET"",
+""path"": ""/data/weather/2025-12-19/2025-12-21"",
+""header"": {
+""Range"": ""bytes=0-1999""
+},
+""json"": {
+""results"": [
+{
+""time"": ""2025-12-19T12:00:00Z"",
+""weatherId"": 701,
+""weatherDescription"": ""Scattered clouds"",
+""temperature"": 55,
+""windSpeed"": 10,
+""humidity"": 60
+},
+{
+""time"": ""2025-12-19T13:00:00Z"",
+""weatherId"": 702,
+""weatherDescription"": ""Overcast clouds"",
+""temperature"": 58,
+""windSpeed"": 8,
+""humidity"": 70
+},
+{
+""time"": ""2025-12-19T14:00:00Z"",
+""weatherId"": 703,
+""weatherDescription"": ""Scattered clouds"",
+""temperature"": 60,
+""windSpeed"": 12,
+""humidity"": 55
+},
+{
+""time"": ""2025-12-19T15:00:00Z"",
+""weatherId"": 704,
+""weatherDescription"": ""Overcast clouds"",
+""temperature"": 63,
+""windSpeed"": 9,
+""humidity"": 65
+},
+{
+""time"": ""2025-12-20T00:00:00Z"",
+""weatherId"": 701,
+""weatherDescription"": ""Scattered clouds"",
+""temperature"": 58,
+""windSpeed"": 11,
+""humidity"": 70
+},
+{
+""time"": ""2025-12-20T01:00:00Z"",
+""weatherId"": 702,
+""weatherDescription"": ""Overcast clouds"",
+""temperature"": 61,
+""windSpeed"": 8,
+""humidity"": 75
+},
+{
+""time"": ""2025-12-20T02:00:00Z"",
+""weatherId"": 703,
+""weatherDescription"": ""Scattered clouds"",
+""temperature"": 62,
+""windSpeed"": 10,
+""humidity"": 60
+},
+{
+""time"": ""2025-12-20T03:00:00Z"",
+""weatherId"": 704,
+""weatherDescription"": ""Overcast clouds"",
+""temperature"": 64,
+""windSpeed"": 9,
+""humidity"": 65
+},
+{
+""time"": ""2025-12-21T00:00:00Z"",
+""weatherId"": 701,
+""weatherDescription"": ""Scattered clouds"",
+""temperature"": 59,
+""windSpeed"": 12,
+""humidity"": 70
+},
+{
+""time"": ""2025-12-21T01:00:00Z"",
+""weatherId"": 702,
+""weatherDescription"": ""Overcast clouds"",
+""temperature"": 60,
+""windSpeed"": 8,
+""humidity"
+58,"Fetch historical weather data for station 8 from Dec 22 to Dec 24, 2025, starting with the oldest records (max 225).",GET,/weather/historic,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/historic"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""latitude"": 40.7128,
+      ""longitude"": -74.0060
+    },
+    ""start_date"": ""2025-12-22"",
+    ""end_date"": ""2025-12-24""
+  }
+}"
+59,"Pull the 250 most recent weather observations for station 9 between Dec 25 and Dec 28, 2025.",GET,/data/observations/2m/hourly,"{""Authorization"": ""Bearer YOUR_API_KEY"", ""Accept"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/data/observations/2m/hourly"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY"",
+""Accept"": ""application/json""
+},
+""json"": {
+""location"": {
+""latitude"": 40.7128,
+""longitude"": -74.0060
+},
+""timeframe"": ""1h"",
+""start_date"": ""2025-12-25"",
+""end_date"": ""2025-12-28""
+}
+}"
+60,"List up to 275 weather records for station 10 from Dec 28 to Dec 31, 2025, ordered from oldest to newest.",NONE,10,"{""date"": ""2025-12-28T00:00:00Z"", ""temp"": 5.5, ""wind_spd"": 5.2, ""wind_dir"": ""NW"", ""precip"": 0.1, ""humidity"": 78, ""cloud_cover"": 80}",,"{
+""method"": ""NONE"",
+""path"": ""10"",
+""header"": {
+""date"": ""2025-12-28T00:00:00Z"",
+""temp"": 5.5,
+""wind_spd"": 5.2,
+""wind_dir"": ""NW"",
+""precip"": 0.1,
+""humidity"": 78,
+""cloud_cover"": 80
+},
+""json"": null
+}"
+61,"Retrieve the latest 50 weather entries for station 11 between Dec 31, 2025 and Jan 3, 2026.",GET,/weather/11/history,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/11/history"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2025-12-31"",
+    ""end_date"": ""2026-01-03"",
+    ""limit"": 50
+  }
+}"
+62,"Fetch up to 75 weather observations for station 12 from Jan 3 to Jan 6, 2026, sorted in ascending time order.",GET,/weather/observations,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/observations"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""location"": ""12"",
+""startDate"": ""2026-01-03"",
+""endDate"": ""2026-01-06""
+}
+}"
+63,"Get the 100 most recent weather readings from station 13 between Jan 6 and Jan 8, 2026.",NONE,,,,"{
+""method"": ""GET"",
+""path"": ""/data/weather/13/hourly"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""results"": [
+{
+""date"": ""2026-01-06T17:00:00Z"",
+""time"": ""17:00:00"",
+""temp"": 78.0,
+""wind_speed"": 12.5,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2026-01-06T18:00:00Z"",
+""time"": ""18:00:00"",
+""temp"": 79.5,
+""wind_speed"": 11.8,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2026-01-06T19:00:00Z"",
+""time"": ""19:00:00"",
+""temp"": 80.2,
+""wind_speed"": 11.2,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2026-01-06T20:00:00Z"",
+""time"": ""20:00:00"",
+""temp"": 80.8,
+""wind_speed"": 10.9,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2026-01-06T21:00:00Z"",
+""time"": ""21:00:00"",
+""temp"": 81.4,
+""wind_speed"": 10.5,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2026-01-06T22:00:00Z"",
+""time"": ""22:00:00"",
+""temp"": 81.9,
+""wind_speed"": 9.8,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2026-01-06T23:00:00Z"",
+""time"": ""23:00:00"",
+""temp"": 82.5,
+""wind_speed"": 9.3,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2026-01-07T00:00:00Z"",
+""time"": ""00:00:00"",
+""temp"": 83.0,
+""wind_speed"": 8.6,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2026-01-07T01:00:00Z"",
+""time"": ""01:00:00"",
+""temp"": 83.5,
+""wind_speed"": 7.9,
+""wind_direction"": ""NW""
+},
+{
+""date"": ""2026-01-07T02:00:00Z"",
+""time"": ""02:00:00"",
+""temp"": 84.0,
+""wind_speed"": 7.2,
+""wind_direction"": ""NW""
+},
+{
+""date"":"
+64,"List historical weather data for station 14 from Jan 9 to Jan 11, 2026, starting with the earliest entries (max 125).",GET,/weather/14/daily,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/14/daily"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""start_date"": ""2026-01-09"",
+""end_date"": ""2026-01-11"",
+""params"": {
+""units"": ""metric""
+}
+}
+}"
+65,"Show the 150 newest weather observations recorded at station 15 between Jan 12 and Jan 15, 2026.",NONE,,,,"{
+""method"": ""NONE"",
+""path"": ""15"",
+""header"": {
+""date"": ""2026-01-12T00:00:00Z"",
+""time"": ""2026-01-12T15:00:00Z""
+},
+""json"": {
+""data"": [
+{
+""time"": ""2026-01-12T14:45:00Z"",
+""temp"": 15.5,
+""wind_speed"": 7.8,
+""wind_direction"": 230
+},
+{
+""time"": ""2026-01-12T15:00:00Z"",
+""temp"": 16.0,
+""wind_speed"": 8.1,
+""wind_direction"": 220
+},
+{
+""time"": ""2026-01-12T15:15:00Z"",
+""temp"": 15.8,
+""wind_speed"": 8.4,
+""wind_direction"": 210
+},
+{
+""time"": ""2026-01-12T15:30:00Z"",
+""temp"": 16.1,
+""wind_speed"": 8.7,
+""wind_direction"": 200
+},
+{
+""time"": ""2026-01-13T00:00:00Z"",
+""temp"": 15.9,
+""wind_speed"": 8.0,
+""wind_direction"": 230
+},
+{
+""time"": ""2026-01-13T00:15:00Z"",
+""temp"": 16.2,
+""wind_speed"": 8.3,
+""wind_direction"": 220
+},
+{
+""time"": ""2026-01-13T00:30:00Z"",
+""temp"": 16.0,
+""wind_speed"": 8.0,
+""wind_direction"": 210
+},
+{
+""time"": ""2026-01-13T00:45:00Z"",
+""temp"": 15.8,
+""wind_speed"": 8.4,
+""wind_direction"": 200
+},
+{
+""time"": ""2026-01-13T15:00:00Z"",
+""temp"": 16.1,
+""wind_speed"": 8.7,
+""wind_direction"": 190
+},
+{
+""time"": ""2026-01-13T15:15:00Z"",
+""temp"": 16.2,
+""wind_speed"": 8.3,
+""wind_direction"": 220
+},
+{
+""time"": ""2026-01-13T15:30:00Z"",
+""temp"": 16.0,
+""wind_speed"": 8.0,
+""wind_direction"": 210
+},
+{
+""time"": ""2026-01-14T00:00:00Z"",
+""temp"": 15.9"
+66,"Retrieve up to 175 weather records for station 16 from Jan 15 to Jan 17, 2026, sorted from earliest to latest.",GET,/weather/16/history/daily,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/16/history/daily"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2026-01-15"",
+    ""end_date"": ""2026-01-17"",
+    ""limit"": 175
+  }
+}"
+67,"Get the 200 most recent weather logs for station 17 between Jan 18 and Jan 21, 2026.",GET,/weather/2.5/history/200,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/2.5/history/200"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""query"": {
+      ""location"": ""17"",
+      ""start_date"": ""2026-01-18"",
+      ""end_date"": ""2026-01-21""
+    }
+  }
+}"
+68,"Fetch historical weather readings for station 18 from Jan 21 to Jan 24, 2026, ordered oldest first (max 225).",GET,/weather/historic,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/historic"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""latitude"": 37.7882,
+      ""longitude"": -122.4324
+    },
+    ""start_date"": ""2026-01-21"",
+    ""end_date"": ""2026-01-24"",
+    ""units"": ""metric""
+  }
+}"
+69,"Pull the 250 newest weather observations for station 19 between Jan 24 and Jan 26, 2026.",GET,/data/observations/weather/2m/19/2026-01-24/2026-01-26,"{""Accepts"": ""application/json"", ""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/data/observations/weather/2m/19/2026-01-24/2026-01-26"",
+""header"": {
+  ""Accepts"": ""application/json"",
+  ""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+  ""observationList"": [
+    {
+      ""time"": ""2026-01-24T12:00:00Z"",
+      ""temperature"": 7.8,
+      ""windSpeed"": 12.5,
+      ""humidity"": 85
+    },
+    {
+      ""time"": ""2026-01-24T13:00:00Z"",
+      ""temperature"": 8.2,
+      ""windSpeed"": 11.8,
+      ""humidity"": 84
+    },
+    {
+      ""time"": ""2026-01-24T14:00:00Z"",
+      ""temperature"": 8.5,
+      ""windSpeed"": 12.1,
+      ""humidity"": 83
+    },
+    {
+      ""time"": ""2026-01-25T12:00:00Z"",
+      ""temperature"": 7.9,
+      ""windSpeed"": 12.4,
+      ""humidity"": 85
+    },
+    {
+      ""time"": ""2026-01-25T13:00:00Z"",
+      ""temperature"": 8.3,
+      ""windSpeed"": 11.9,
+      ""humidity"": 84
+    },
+    {
+      ""time"": ""2026-01-25T14:00:00Z"",
+      ""temperature"": 8.6,
+      ""windSpeed"": 12.2,
+      ""humidity"": 83
+    },
+    {
+      ""time"": ""2026-01-26T12:00:00Z"",
+      ""temperature"": 8.0,
+      ""windSpeed"": 12.5,
+      ""humidity"": 85
+    },
+    {
+      ""time"": ""2026-01-26T13:00:00Z"",
+      ""temperature"": 8.3,
+      ""windSpeed"": 11.8,
+      ""humidity"": 84
+    },
+    {
+      ""time"": ""2026-01-26T14:00:00Z"",
+      ""temperature"": 8.6,
+      ""windSpeed"": 12.3,
+      ""humidity"": 83
+    }
+  ]
+}
+}"
+70,"List up to 275 weather entries for station 20 from Jan 27 to Jan 30, 2026, sorted in chronological order.",GET,/weather/20,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/20"",
+""header"": {
+  ""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+  ""data"": [
+    {
+      ""date"": ""2026-01-27T00:00:00Z"",
+      ""weather"": ""Scattered clouds"",
+      ""temperature"": 68,
+      ""wind_speed"": 5,
+      ""humidity"": 72
+    },
+    {
+      ""date"": ""2026-01-27T12:00:00Z"",
+      ""weather"": ""Overcast"",
+      ""temperature"": 72,
+      ""wind_speed"": 4,
+      ""humidity"": 70
+    },
+    {
+      ""date"": ""2026-01-28T00:00:00Z"",
+      ""weather"": ""Clear"",
+      ""temperature"": 75,
+      ""wind_speed"": 3,
+      ""humidity"": 68
+    },
+    {
+      ""date"": ""2026-01-28T12:00:00Z"",
+      ""weather"": ""Scattered clouds"",
+      ""temperature"": 73,
+      ""wind_speed"": 4,
+      ""humidity"": 72
+    },
+    {
+      ""date"": ""2026-01-29T00:00:00Z"",
+      ""weather"": ""Overcast"",
+      ""temperature"": 70,
+      ""wind_speed"": 5,
+      ""humidity"": 71
+    },
+    {
+      ""date"": ""2026-01-29T12:00:00Z"",
+      ""weather"": ""Clear"",
+      ""temperature"": 76,
+      ""wind_speed"": 3,
+      ""humidity"": 69
+    },
+    {
+      ""date"": ""2026-01-30T00:00:00Z"",
+      ""weather"": ""Scattered clouds"",
+      ""temperature"": 72,
+      ""wind_speed"": 4,
+      ""humidity"": 70
+    }
+  ]
+}
+}"
+71,"List weather observations for station 21 from 2025-12-01T04:00:00Z to 2025-12-03T16:00:00Z, sorted newest first (limit 50).",GET,/data/observations/21,"{""Authorization"": ""Bearer YOUR_API_KEY"", ""Accept"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/data/observations/21"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY"",
+""Accept"": ""application/json""
+},
+""json"": {
+""limit"": 50
+}
+}"
+72,"List weather observations for station 22 from 2025-12-04T09:00:00Z to 2025-12-07T03:00:00Z, sorted oldest first (limit 75).",GET,/data/observations/22,"{""Authorization"": ""Bearer YOUR_API_KEY"", ""Accept"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/data/observations/22"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY"",
+""Accept"": ""application/json""
+},
+""json"": {
+""startTime"": ""2025-12-04T09:00:00Z"",
+""endTime"": ""2025-12-07T03:00:00Z"",
+""limit"": 75
+}
+}"
+73,Fetch the most recent weather report for station 18 using metric units.,GET,/weather/data/2m/18/hourly,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/data/2m/18/hourly"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""request"": {
+      ""params"": {
+        ""location"": ""18""
+      }
+    }
+  }
+}"
+74,Retrieve the latest weather data from station 18 in imperial units.,GET,/data/weather/18,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/weather/18"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""units"": ""imperial""
+  }
+}"
+75,Show the current weather conditions at station 18 (metric).,GET,/weather/current,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/current"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""city"": ""station18"",
+    ""country"": ""your_country"",
+    ""region"": ""your_region"",
+    ""lat"": ""your_latitude"",
+    ""lon"": ""your_longitude"",
+    ""temp"": ""your_temperature"",
+    ""wind_speed"": ""your_wind_speed"",
+    ""wind_direction"": ""your_wind_direction"",
+    ""humidity"": ""your_humidity"",
+    ""cloudiness"": ""your_cloudiness""
+  }
+}"
+76,Get the newest weather reading for station 18 using imperial measurements.,GET,/weather/current,"{""Accepts"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/current"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""request"": {
+""url"": ""https://api.weather.gov/data/2.5/weather"",
+""params"": {
+""location"": ""18"",
+""units"": ""metric""
+}
+}
+}
+}"
+77,Pull the latest climate information for station 18 in metric units.,GET,/climate,"{""Accepts"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/climate"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""id"": ""18"",
+""location"": {
+""latitude"": 40.7128,
+""longitude"": -74.0060
+},
+""date"": ""2023-10-27T00:00:00Z"",
+""weather"": {
+""temperature"": 16.7,
+""conditions"": ""Cloudy"",
+""wind_speed"": 5.2,
+""humidity"": 78,
+"" precipitation"": 0.1
+}
+}
+}"
+78,Obtain the most up-to-date weather stats from station 18 (imperial).,GET,/weather/2/hourly?id=18&units=metric,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/2/hourly?id=18&units=metric"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  }
+  ,""json"": {
+    ""status"": 200,
+    ""data"": {
+      ""weather"": {
+        ""main"": {
+          ""temp"": 16.7,
+          ""feels_like"": 17.4,
+          ""wind_speed"": 11.2,
+          ""humidity"": 83,
+          ""pressure"": 1010.2
+        }
+      }
+    }
+  }
+}"
+79,Request the current weather snapshot for station 18 using metric.,GET,/weather/current,"{""Accepts"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/current"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""location"": ""18""
+}
+}"
+80,Access the latest meteorological data for station 18 in imperial units.,NONE,/met/18,"{""date"": ""2023-10-27T12:00:00Z"", ""time"": ""2023-10-27T11:00:00Z"", ""station"": ""18"", ""latitude"": ""40.7125"", ""longitude"": ""-74.0062""}","{""weather"": {""description"": ""Scattered clouds"", ""temperature"": 55.0, ""wind_speed"": 10.5, ""wind_direction"": ""NW""}, ""humidity"": 75, ""cloud_cover"": 30, ""precip_type"": ""Snow"", ""precip_amount"": 0.1}","{
+  ""method"": ""NONE"",
+  ""path"": ""/met/18"",
+  ""header"": {
+    ""date"": ""2023-10-27T12:00:00Z"",
+    ""time"": ""2023-10-27T11:00:00Z"",
+    ""station"": ""18"",
+    ""latitude"": ""40.7125"",
+    ""longitude"": ""-74.0062""
+  },
+  ""json"": {
+    ""weather"": {
+      ""description"": ""Scattered clouds"",
+      ""temperature"": 55.0,
+      ""wind_speed"": 10.5,
+      ""wind_direction"": ""NW""
+    },
+    ""humidity"": 75,
+    ""cloud_cover"": 30,
+    ""precip_type"": ""Snow"",
+    ""precip_amount"": 0.1
+  }
+}"
+81,Check the latest weather update for station 18 (metric system).,GET,/weather/2.5/forecast,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/2.5/forecast"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""location"": {
+      ""lat"": 40.7128,
+      ""lon"": -74.0060
+    },
+    ""time"": ""2023-10-27T15:00:00Z"",
+    ""data"": {
+      ""weather"": {
+        ""main"": ""Cloudy"",
+        ""description"": ""Scattered clouds"",
+        ""icon"": ""cloud""
+      },
+      ""wind"": {
+        ""speed"": 5.5,
+        ""direction"": ""NW""
+      },
+      ""temperature"": 15.5,
+      ""humidity"": 72
+    }
+  }
+}"
+82,Get the current atmospheric conditions at station 18 using imperial.,GET,/weather/current,"{""Accepts"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/current"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""location"": {
+""lat"": 40.7128,
+""lon"": -74.0060
+}
+}
+}"
+83,Retrieve real-time weather information for station 18 in metric units.,GET,/weather/live/stations/18,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/live/stations/18"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""parameters"": {
+      ""location"": ""18""
+    }
+  }
+}"
+84,Fetch the latest station 18 weather report in imperial format.,GET,/weather/latest,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/latest"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""format"": ""imperial""
+  }
+}"
+85,Pull current weather readings for station 18 using metric measurements.,GET,/weather/current,"{""Accepts"": ""application/json"", ""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/current"",
+  ""header"": {
+    ""Accepts"": ""application/json"",
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""params"": {
+      ""id"": ""18""
+    }
+  }
+}"
+86,Request the newest weather conditions from station 18 (imperial units).,GET,/weather/current,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/current"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""params"": {
+      ""id"": ""18""
+    }
+  }
+}"
+87,Get up-to-date weather data for station 18 in metric.,GET,/weather/2.5/forecast,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/2.5/forecast"",
+""header"": {
+""X-API-KEY"": ""YOUR_API_KEY""
+},
+""json"": {
+""location"": {
+""lat"": 37.7882,
+""lon"": -122.4194
+},
+""timeframe"": ""1h""
+}
+}"
+88,Retrieve the latest environmental readings from station 18 (imperial).,GET,/api/v1/environmental/readings/station/18,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/v1/environmental/readings/station/18"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""format"": ""json""
+  }
+}"
+89,Check the most recent weather metrics for station 18.,GET,/weather/metrics,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/metrics"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""18"",
+    ""timeframe"": ""1h""
+  }
+}"
+90,Access the newest weather update from station 18.,GET,/weather/latest,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/latest"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""data"": {
+      ""weather"": {
+        ""temperature"": 78,
+        ""conditions"": ""Clear sky"",
+        ""wind_speed"": 5,
+        ""humidity"": 65
+      }
+    }
+  }
+}"
+91,Show me the latest recorded weather at station 18.,GET,/weather/data,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/data"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationId"": 18,
+    ""startTime"": ""2023-10-27T15:00:00Z"",
+    ""endTime"": ""2023-10-27T15:00:00Z"",
+    ""data"": {
+      ""weather"": {
+        ""temperature"": 7.8,
+        ""windSpeed"": 12.5,
+        ""humidity"": 65,
+        ""cloudCover"": 20
+      }
+    }
+  }
+}"
+92,Retrieve all stations associated with location 1.,GET,/stations/location/1,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/location/1"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""location"": ""1""
+  }
+}"
+93,Fetch the list of stations available at location 2.,GET,/stations/2,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/2"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {}
+}"
+94,Show me the stations that belong to location 3.,GET,/stations,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""location"": 3
+  }
+}"
+95,Get all weather stations registered under location 4.,GET,/weather/stations,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""lat"": 4,
+      ""lon"": null
+    }
+  }
+}"
+96,List every station assigned to location 5.,GET,/stations,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""location"": 5
+  }
+}"
+97,Provide the stations mapped to location 6.,GET,/stations,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""location"": 6
+  }
+}"
+98,Return all stations found in location 7.,GET,/location/7,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/location/7"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""return"": ""stations""
+  }
+}"
+99,Display the collection of stations for location 8.,GET,/stations/8,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/8"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""type"": ""json""
+  }
+}"
+100,Retrieve the complete station list for location 9.,GET,/api/v1/stations,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/v1/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""9""
+  }
+}"
+101,Retrieve cold weather alerts for station 2 when the temperature drops below -5°C.,GET,/weather/alerts?lat=2&lon=123&units=metric&type=cold,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/alerts?lat=2&lon=123&units=metric&type=cold"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""alerts"": [
+      {
+        ""stationId"": 2,
+        ""alertId"": ""COLD"",
+        ""description"": ""Cold alert in effect for station 2. Temperature dropping below -5°C"",
+        ""startTime"": ""2023-10-27T12:00:00Z"",
+        ""endTime"": ""2023-10-27T18:00:00Z""
+      }
+    ]
+  }
+}"
+102,Display temperature alerts for station 3 when readings fall outside -2°C and 28°C.,GET,/stations/3,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/3"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""conditions"": [
+      {
+        ""temperature"": {
+          ""greaterThan"": -2,
+          ""lessThan"": 28
+        }
+      }
+    ]
+  }
+}"
+103,Get heat alerts for station 4 if the temperature exceeds 30°C.,GET,/heat_alerts,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/heat_alerts"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""station_id"": 4,
+    ""temperature"": 30
+  }
+}"
+104,List cold alerts for station 5 whenever temperatures go below -5°C.,GET,/data/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/temperature"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""conditions"": [
+      {
+        ""temperature"": {
+          ""greaterThan"": -5
+        }
+      }
+    ]
+  }
+}"
+105,Show out-of-range temperature alerts for station 6 (below -2°C or above 28°C).,GET,/metdata/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/metdata/temperature"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""location"": ""6"",
+""timeframe"": ""1h""
+}
+}"
+106,Retrieve hot weather alerts for station 7 when temperatures rise above 30°C.,GET,/weather/alerts/hot,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/alerts/hot"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""7"",
+    ""timeframe"": ""1h""
+  }
+}"
+107,Find low-temperature alerts for station 8 if it gets colder than -5°C.,GET,/weather/lowtemp,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/lowtemp"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""8"",
+    ""timeframe"": ""1h""
+  }
+}"
+108,Get alerts for station 9 when temperatures are outside the normal range of -2°C to 28°C.,GET,/alerts,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/alerts"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""conditions"": [
+      {
+        ""type"": ""temperature"",
+        ""value"": {
+          ""min"": -2,
+          ""max"": 28
+        }
+      }
+    ]
+  }
+}"
+109,Show heat-related alerts for station 10 when the temperature goes above 30°C.,GET,/heat_alerts,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/heat_alerts"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""temperature"": 30
+  }
+}"
+110,Retrieve cold weather alerts for station 11 if the temperature falls under -5°C.,GET,/weather/alerts?location=11&temperature=-5,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/alerts?location=11&temperature=-5"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+}
+  ,
+""json"": {
+""alerts"": [
+{
+""stationId"": 11,
+""alertType"": ""COLD WEATHER"",
+""description"": ""Cold weather alert for station 11. Temperature below -5°C."",
+""location"": ""Station 11"",
+""coordinates"": {
+""latitude"": 40.7128,
+""longitude"": -74.0060
+}
+}
+]
+}
+}"
+111,Display temperature alerts for station 12 when values are below -2°C or above 28°C.,GET,/stations/12,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/12"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""conditions"": [
+      {
+        ""temperature"": {
+          ""below"": -2,
+          ""above"": 28
+        }
+      }
+    ]
+  }
+}"
+112,"Compare temperature readings for stations 1, 2, and 3 between Dec 6 and Dec 10, 2025.",PATCH,temperature,"{""start_date"": ""2025-12-06"", ""end_date"": ""2025-12-10""}","{""temperature"": {""station_1"": [{""date"": ""2025-12-06"", ""value"": 15.2}, {""date"": ""2025-12-07"", ""value"": 15.8}, {""date"": ""2025-12-08"", ""value"": 16.5}], ""station_2"": [{""date"": ""2025-12-06"", ""value"": 14.9}, {""date"": ""2025-12-07"", ""value"": 15.5}, {""date"": ""2025-12-08"", ""value"": 16.2}], ""station_3"": [{""date"": ""2025-12-06"", ""value"": 15.7}, {""date"": ""2025-12-07"", ""value"": 16.0}, {""date"": ""2025-12-08"", ""value"": 16.7}]}}","{
+  ""method"": ""PATCH"",
+  ""path"": ""temperature"",
+  ""header"": {
+    ""start_date"": ""2025-12-06"",
+    ""end_date"": ""2025-12-10""
+  },
+  ""json"": {
+    ""temperature"": {
+      ""station_1"": [
+        {
+          ""date"": ""2025-12-06"",
+          ""value"": 15.2
+        },
+        {
+          ""date"": ""2025-12-07"",
+          ""value"": 15.8
+        },
+        {
+          ""date"": ""2025-12-08"",
+          ""value"": 16.5
+        }
+      ],
+      ""station_2"": [
+        {
+          ""date"": ""2025-12-06"",
+          ""value"": 14.9
+        },
+        {
+          ""date"": ""2025-12-07"",
+          ""value"": 15.5
+        },
+        {
+          ""date"": ""2025-12-08"",
+          ""value"": 16.2
+        }
+      ],
+      ""station_3"": [
+        {
+          ""date"": ""2025-12-06"",
+          ""value"": 15.7
+        },
+        {
+          ""date"": ""2025-12-07"",
+          ""value"": 16.0
+        },
+        {
+          ""date"": ""2025-12-08"",
+          ""value"": 16.7
+        }
+      ]
+    }
+  }
+}"
+113,"Analyze humidity levels across stations 4, 5, and 6 from Dec 7 to Dec 11, 2025.",NONE,,,,"{
+  ""method"": ""NONE"",
+  ""path"": ""Humidity"",
+  ""header"": {
+    ""date"": [""2025-12-07"", ""2025-12-08"", ""2025-12-09"", ""2025-12-10"", ""2025-12-11""],
+    ""values"": [
+      {
+        ""station"": ""4"",
+        ""date"": ""2025-12-07"",
+        ""value"": 78
+      },
+      {
+        ""station"": ""5"",
+        ""date"": ""2025-12-07"",
+        ""value"": 75
+      },
+      {
+        ""station"": ""6"",
+        ""date"": ""2025-12-07"",
+        ""value"": 82
+      },
+      {
+        ""station"": ""4"",
+        ""date"": ""2025-12-08"",
+        ""value"": 80
+      },
+      {
+        ""station"": ""5"",
+        ""date"": ""2025-12-08"",
+        ""value"": 78
+      },
+      {
+        ""station"": ""6"",
+        ""date"": ""2025-12-08"",
+        ""value"": 85
+      },
+      {
+        ""station"": ""4"",
+        ""date"": ""2025-12-09"",
+        ""value"": 85
+      },
+      {
+        ""station"": ""5"",
+        ""date"": ""2025-12-09"",
+        ""value"": 80
+      },
+      {
+        ""station"": ""6"",
+        ""date"": ""2025-12-09"",
+        ""value"": 88
+      },
+      {
+        ""station"": ""4"",
+        ""date"": ""2025-12-10"",
+        ""value"": 82
+      },
+      {
+        ""station"": ""5"",
+        ""date"": ""2025-12-10"",
+        ""value"": 79
+      },
+      {
+        ""station"": ""6"",
+        ""date"": ""2025-12-10"",
+        ""value"": 84
+      },
+      {
+        ""station"": ""4"",
+        ""date"": ""2025-12-11"",
+        ""value"": 81
+      },
+      {
+        ""station"": ""5"",
+        ""date"": ""2025-12-11"",
+        ""value"": 77
+      },
+      {
+        ""station"": ""6"",
+        ""date"": ""2025-12-11"",
+        ""value"": 86
+      }
+    ]
+  }
+  ,""json"": {
+    ""data"": [
+      {
+        ""station"": ""4"",
+        ""date"": ""2025-12-07"",
+        ""value"": 78,
+        ""max"": 85,
+        ""min"": 75
+      },
+      {
+        ""station"": ""5"",
+        ""date"": ""2025-12-07"",
+        ""value"": 75,"
+114,"Compare wind speed measurements for stations 7, 8, and 9 between Dec 8 and Dec 12, 2025.",PATCH,WIND,"{""start_date"": ""2025-12-08"", ""end_date"": ""2025-12-12"", ""stations"": [""7"", ""8"", ""9""]}","{""data"": [{""station"": ""7"", ""date"": ""2025-12-08"", ""time"": ""00:00:00"", ""wind_speed"": 12.5}, {""station"": ""7"", ""date"": ""2025-12-08"", ""time"": ""12:00:00"", ""wind_speed"": 11.8}, {""station"": ""8"", ""date"": ""2025-12-08"", ""time"": ""00:00:00"", ""wind_speed"": 13.2}, {""station"": ""8"", ""date"": ""2025-12-08"", ""time"": ""12:00:00"", ""wind_speed"": 12.7}, {""station"": ""9"", ""date"": ""2025-12-08"", ""time"": ""00:00:00"", ""wind_speed"": 11.9}, {""station"": ""9"", ""date"": ""2025-12-12"", ""time"": ""12:00:00"", ""wind_speed"": 12.4}]}","{
+  ""method"": ""PATCH"",
+  ""path"": ""WIND"",
+  ""header"": {
+    ""start_date"": ""2025-12-08"",
+    ""end_date"": ""2025-12-12"",
+    ""stations"": [""7"", ""8"", ""9""]
+  },
+  ""json"": {
+    ""data"": [
+      {
+        ""station"": ""7"",
+        ""date"": ""2025-12-08"",
+        ""time"": ""00:00:00"",
+        ""wind_speed"": 12.5
+      },
+      {
+        ""station"": ""7"",
+        ""date"": ""2025-12-08"",
+        ""time"": ""12:00:00"",
+        ""wind_speed"": 11.8
+      },
+      {
+        ""station"": ""8"",
+        ""date"": ""2025-12-08"",
+        ""time"": ""00:00:00"",
+        ""wind_speed"": 13.2
+      },
+      {
+        ""station"": ""8"",
+        ""date"": ""2025-12-08"",
+        ""time"": ""12:00:00"",
+        ""wind_speed"": 12.7
+      },
+      {
+        ""station"": ""9"",
+        ""date"": ""2025-12-08"",
+        ""time"": ""00:00:00"",
+        ""wind_speed"": 11.9
+      },
+      {
+        ""station"": ""9"",
+        ""date"": ""2025-12-12"",
+        ""time"": ""12:00:00"",
+        ""wind_speed"": 12.4
+      }
+    ]
+  }
+}"
+115,"Review temperature differences across stations 10, 11, and 12 from Dec 9 to Dec 13, 2025.",NONE,temperature,"{""date"": ""Dec 9, 2025"", ""time"": ""00:00:00"", ""site"": ""10"", ""value"": ""Temperature (Celsius)""}","{""temperature"": [{""date"": ""Dec 9, 2025"", ""time"": ""00:00:00"", ""site"": ""10"", ""value"": 15}, {""date"": ""Dec 10, 2025"", ""time"": ""00:00:00"", ""site"": ""10"", ""value"": 16}, {""date"": ""Dec 11, 2025"", ""time"": ""00:00:00"", ""site"": ""10"", ""value"": 17}, {""date"": ""Dec 12, 2025"", ""time"": ""00:00:00"", ""site"": ""10"", ""value"": 18}, {""date"": ""Dec 13, 2025"", ""time"": ""00:00:00"", ""site"": ""10"", ""value"": 19}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""temperature"",
+  ""header"": {
+    ""date"": ""Dec 9, 2025"",
+    ""time"": ""00:00:00"",
+    ""site"": ""10"",
+    ""value"": ""Temperature (Celsius)""
+  },
+  ""json"": {
+    ""temperature"": [
+      {
+        ""date"": ""Dec 9, 2025"",
+        ""time"": ""00:00:00"",
+        ""site"": ""10"",
+        ""value"": 15
+      },
+      {
+        ""date"": ""Dec 10, 2025"",
+        ""time"": ""00:00:00"",
+        ""site"": ""10"",
+        ""value"": 16
+      },
+      {
+        ""date"": ""Dec 11, 2025"",
+        ""time"": ""00:00:00"",
+        ""site"": ""10"",
+        ""value"": 17
+      },
+      {
+        ""date"": ""Dec 12, 2025"",
+        ""time"": ""00:00:00"",
+        ""site"": ""10"",
+        ""value"": 18
+      },
+      {
+        ""date"": ""Dec 13, 2025"",
+        ""time"": ""00:00:00"",
+        ""site"": ""10"",
+        ""value"": 19
+      }
+    ]
+  }
+}"
+116,Delete station 101 as it was created incorrectly.,DELETE,/stations/101,"{""Content-Type"": ""application/json""}",{},"{
+  ""method"": ""DELETE"",
+  ""path"": ""/stations/101""
+  ,""header"": {
+    ""Content-Type"": ""application/json""
+  }
+  ,""json"": {}
+}"
+117,Remove station 31 entirely.,DELETE,/stations/31,"{""Content-Type"": ""application/json""}",{},"{
+  ""method"": ""DELETE"",
+  ""path"": ""/stations/31""
+  ,""header"": {
+    ""Content-Type"": ""application/json""
+  }
+  ,""json"": {}
+}"
+118,Delete person 10 because the operational contact is no longer active.,DELETE,/people/10,"{""Authorization"": ""Bearer ""}","{""reason"": ""Operational contact is no longer active""}","{
+  ""method"": ""DELETE"",
+  ""path"": ""/people/10"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""reason"": ""Operational contact is no longer active""
+  }
+}"
+119,Delete person 22 due to a duplicate profile.,DELETE,/users/22,"{""operation"": ""DELETE""}",{},"{
+  ""method"": ""DELETE"",
+  ""path"": ""/users/22"",
+  ""header"": {
+    ""operation"": ""DELETE""
+  }
+  ,""json"": {}
+}"
+120,Remove person 30 from the directory.,DELETE,/users/person30,"{""Authorization"": ""Bearer <token>""}",{},"{
+  ""method"": ""DELETE"",
+  ""path"": ""/users/person30""
+  ,""header"": {
+    ""Authorization"": ""Bearer <token>""
+  }
+  ,""json"": {}
+}"
+121,"Review temperature data for stations 28, 29, and 30 from Dec 15 to Dec 19, 2025.",NONE,temperature,"{""start_date"": ""2025-12-15"", ""end_date"": ""2025-12-19""}","{""data"": [{""station_id"": 28, ""date"": ""2025-12-15"", ""value"": 15.2}, {""station_id"": 29, ""date"": ""2025-12-15"", ""value"": 14.8}, {""station_id"": 30, ""date"": ""2025-12-15"", ""value"": 15.0}, {""station_id"": 28, ""date"": ""2025-12-16"", ""value"": 15.5}, {""station_id"": 29, ""date"": ""2025-12-16"", ""value"": 15.1}, {""station_id"": 30, ""date"": ""2025-12-16"", ""value"": 15.2}, {""station_id"": 28, ""date"": ""2025-12-17"", ""value"": 15.8}, {""station_id"": 29, ""date"": ""2025-12-17"", ""value"": 15.4}, {""station_id"": 30, ""date"": ""2025-12-17"", ""value"": 15.3}, {""station_id"": 28, ""date"": ""2025-12-18"", ""value"": 15.3}, {""station_id"": 29, ""date"": ""2025-12-18"", ""value"": 15.0}, {""station_id"": 30, ""date"": ""2025-12-18"", ""value"": 15.1}, {""station_id"": 28, ""date"": ""2025-12-19"", ""value"": 15.4}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""temperature"",
+  ""header"": {
+    ""start_date"": ""2025-12-15"",
+    ""end_date"": ""2025-12-19""
+  },
+  ""json"": {
+    ""data"": [
+      {
+        ""station_id"": 28,
+        ""date"": ""2025-12-15"",
+        ""value"": 15.2
+      },
+      {
+        ""station_id"": 29,
+        ""date"": ""2025-12-15"",
+        ""value"": 14.8
+      },
+      {
+        ""station_id"": 30,
+        ""date"": ""2025-12-15"",
+        ""value"": 15.0
+      },
+      {
+        ""station_id"": 28,
+        ""date"": ""2025-12-16"",
+        ""value"": 15.5
+      },
+      {
+        ""station_id"": 29,
+        ""date"": ""2025-12-16"",
+        ""value"": 15.1
+      },
+      {
+        ""station_id"": 30,
+        ""date"": ""2025-12-16"",
+        ""value"": 15.2
+      },
+      {
+        ""station_id"": 28,
+        ""date"": ""2025-12-17"",
+        ""value"": 15.8
+      },
+      {
+        ""station_id"": 29,
+        ""date"": ""2025-12-17"",
+        ""value"": 15.4
+      },
+      {
+        ""station_id"": 30,
+        ""date"": ""2025-12-17"",
+        ""value"": 15.3
+      },
+      {
+        ""station_id"": 28,
+        ""date"": ""2025-12-18"",
+        ""value"": 15.3
+      },
+      {
+        ""station_id"": 29,
+        ""date"": ""2025-12-18"",
+        ""value"": 15.0
+      },
+      {
+        ""station_id"": 30,
+        ""date"": ""2025-12-18"",
+        ""value"": 15.1
+      },
+      {
+        ""station_id"": 28,
+        ""date"": ""2025-12-19"",
+        ""value"": 15.4
+      }
+    ]
+  }
+}"
+122,"Compare humidity conditions for stations 31, 32, and 33 between Dec 16 and Dec 19, 2025.",NONE,Humidity,"{""31"": {""Dec 16"": 78, ""Dec 19"": 82}, ""32"": {""Dec 16"": 75, ""Dec 19"": 79}, ""33"": {""Dec 16"": 72, ""Dec 19"": 76}}","{""31"": {""date"": ""Dec 16"", ""value"": 78}, ""32"": {""date"": ""Dec 16"", ""value"": 75}, ""33"": {""date"": ""Dec 16"", ""value"": 72}}","{
+  ""method"": ""NONE"",
+  ""path"": ""Humidity"",
+  ""header"": {
+    ""31"": {
+      ""Dec 16"": 78,
+      ""Dec 19"": 82
+    },
+    ""32"": {
+      ""Dec 16"": 75,
+      ""Dec 19"": 79
+    },
+    ""33"": {
+      ""Dec 16"": 72,
+      ""Dec 19"": 76
+    }
+  }
+  ,""json"": {
+    ""31"": {
+      ""date"": ""Dec 16"",
+      ""value"": 78
+    },
+    ""32"": {
+      ""date"": ""Dec 16"",
+      ""value"": 75
+    },
+    ""33"": {
+      ""date"": ""Dec 16"",
+      ""value"": 72
+    }
+  }
+}"
+123,"Retrieve all active alerts around the point (51.3, 0.1) within a 40 km radius.",GET,/api/alerts,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/alerts"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""lat"": 51.3,
+      ""lon"": 0.1
+    },
+    ""radius"": 40
+  }
+}"
+124,"Show weather warnings for the area centered at -22.9, -43.2 covering 50 km.",NONE,WRN,"{""type"": ""BASIC"", ""title"": ""Weather Warnings"", ""description"": ""This page provides weather warnings for the area centered at -22.9, -43.2 covering 50 km."", ""refreshInterval"": ""1h""}","{""warnings"": [{""timeValid"": ""2023-10-27T15:00:00Z"", ""type"": ""WIND"", ""description"": ""Winds of up to 50 km/h expected. Wind direction from the south. Be prepared for reduced visibility and potential for blowing down trees and power lines."", ""warnings"": [{""type"": ""SNOW"", ""description"": ""Snow accumulation of up to 10 cm possible in the higher elevations. Visibility may be reduced in snow. Be prepared for reduced visibility and potential for snow-related hazards.""}]}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""WRN"",
+  ""header"": {
+    ""type"": ""BASIC"",
+    ""title"": ""Weather Warnings"",
+    ""description"": ""This page provides weather warnings for the area centered at -22.9, -43.2 covering 50 km."",
+    ""refreshInterval"": ""1h""
+  },
+  ""json"": {
+    ""warnings"": [
+      {
+        ""timeValid"": ""2023-10-27T15:00:00Z"",
+        ""type"": ""WIND"",
+        ""description"": ""Winds of up to 50 km/h expected. Wind direction from the south. Be prepared for reduced visibility and potential for blowing down trees and power lines."",
+        ""warnings"": [
+          {
+            ""type"": ""SNOW"",
+            ""description"": ""Snow accumulation of up to 10 cm possible in the higher elevations. Visibility may be reduced in snow. Be prepared for reduced visibility and potential for snow-related hazards.""
+        }
+      ]
+    }
+  ]
+}
+}"
+125,Get nearby weather alerts within 20 km of coordinates 35.7 and 139.7.,GET,/weather/alerts,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/alerts"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""lat"": 35.7,
+      ""lon"": 139.7
+    },
+    ""distance"": 20
+  }
+}"
+126,List active weather advisories around latitude 48.8 and longitude 2.3 in a 35 km range.,GET,/weather/ advisories/current,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/ advisories/current"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""latitude"": 48.8,
+    ""longitude"": 2.3,
+    ""radius"": 35
+  }
+}"
+127,"Check for any weather alerts within a 45 km radius of (40.7, -74.0).",GET,/weather/alerts,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/alerts"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""lat"": 40.7,
+      ""lon"": -74.0
+    },
+    ""radius"": 45
+  }
+}"
+128,"Find weather warnings near the location 19.4, -99.1 covering up to 30 km.",GET,/weather/forecast,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/forecast"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""latitude"": 19.4,
+      ""longitude"": -99.1
+    },
+    ""radius"": 30
+  }
+}"
+129,Retrieve alerts for areas within 60 km of latitude 55.8 and longitude 37.6.,GET,/alerts?latitude=55.8&longitude=37.6&radius=60,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/alerts?latitude=55.8&longitude=37.6&radius=60"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""alerts"": []
+  }
+}"
+130,Change station 44 metadata: set stationName to 'Harbor Wind Mast' and switch ownership to person 2.,PATCH,/change_station,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""stationName"": ""Harbor Wind Mast"", ""owner"": 2}","{
+  ""method"": ""PATCH"",
+  ""path"": ""/change_station"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationName"": ""Harbor Wind Mast"",
+    ""owner"": 2
+  }
+}"
+131,Update station 101: rename to 'Airport Field Node' and set owner to person 15.,PUT,/stations/101,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""name"": ""Airport Field Node"", ""owner"": 15}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/101"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""name"": ""Airport Field Node"",
+    ""owner"": 15
+  }
+}"
+132,Update station 55 with a new name 'University Lab North' while keeping the same location and owner unchanged.,PUT,/stations/55,"{""Authorization"": ""Bearer ""}","{""name"": ""University Lab North""}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/55"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""name"": ""University Lab North""
+  }
+}"
+133,Adjust station 90: set stationName to 'Coastal Pier Sensor' and move it to location 19.,POST,/api/v1/stations/90,"{""Authorization"": ""Bearer "", ""Content-Type"": ""application/json""}","{""stationName"": ""Coastal Pier Sensor"", ""location"": {""latitude"": 19, ""longitude"": [-122.4194, 37.7882]}}","{
+  ""method"": ""POST"",
+  ""path"": ""/api/v1/stations/90"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      , ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""stationName"": ""Coastal Pier Sensor"",
+    ""location"": {
+      ""latitude"": 19,
+      ""longitude"": [-122.4194, 37.7882]
+    }
+  }
+}"
+134,Rename station 31 to 'Old Town Backup Node' and switch ownership to person 12.,PUT,/stations/31,"{""Authorization"": ""Bearer ""}","{""name"": ""Old Town Backup Node"", ""owner"": ""person12""}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/31"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""name"": ""Old Town Backup Node"",
+    ""owner"": ""person12""
+  }
+}"
+135,Modify person 2 by updating only their email to linus.torvalds+ops@example.com.,PATCH,/users/2,"{""Content-Type"": ""application/json""}","{""email"": ""linus.torvalds+ops@example.com""}","{
+  ""method"": ""PATCH"",
+  ""path"": ""/users/2"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""email"": ""linus.torvalds+ops@example.com""
+  }
+}"
+136,Update person 3 record to correct the display name to 'Grace M. Hopper'.,PUT,/people/3,"{""Content-Type"": ""application/json""}","{""name"": ""Grace M. Hopper""}","{
+  ""method"": ""PUT"",
+  ""path"": ""/people/3"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""name"": ""Grace M. Hopper""
+  }
+}"
+137,Change only the email address for person 6 to grace.hopper+dev@example.com.,POST,/api/users,"{""Content-Type"": ""application/json""}","{""email"": ""grace.hopper+dev@example.com""}","{
+  ""method"": ""POST"",
+  ""path"": ""/api/users"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""email"": ""grace.hopper+dev@example.com""
+  }
+}"
+138,Correct person 22 profile by setting the name to 'Alan M. Turing' while leaving the existing email untouched.,GET,/users/22,"{""Authorization"": ""Bearer eyJ0aW..."", ""Content-Type"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/users/22"",
+""header"": {
+""Authorization"": ""Bearer eyJ0aW..."",
+""Content-Type"": ""application/json""
+},
+""json"": {
+""name"": ""Alan M. Turing""
+}
+}"
+139,Update person 30: change the email to ops.user30@example.org.,PATCH,/people/30,"{""Content-Type"": ""application/json""}","{""email"": ""ops.user30@example.org""}","{
+  ""method"": ""PATCH"",
+  ""path"": ""/people/30"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""email"": ""ops.user30@example.org""
+  }
+}"
+140,Delete station 44 and remove it from active service.,DELETE,/stations/44,"{""Authorization"": ""Bearer ""}","{""reason"": ""Station 44 is deactivated and will be deleted from service.""}","{
+  ""method"": ""DELETE"",
+  ""path"": ""/stations/44"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""reason"": ""Station 44 is deactivated and will be deleted from service.""
+  }
+}"
+141,Retrieve station 9 cold alerts triggered by temperatures below -6°C.,GET,/stations/9/alerts?temperature_threshold=-6,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/9/alerts?temperature_threshold=-6"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {}
+}"
+142,Show heat-related alerts for station 10 when the temperature goes above 31°C.,GET,/heat_alerts,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/heat_alerts"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""temperature"": 31
+  }
+}"
+143,List station 11 alerts for temperatures outside the band -2°C to 28°C.,GET,/api/v1/alerts?location=station11&status=any&temperature=any&from=-2&to=28,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/v1/alerts?location=station11&status=any&temperature=any&from=-2&to=28"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""results"": [
+      {
+        ""station_id"": ""station11"",
+        ""temperature"": 15
+      },
+      {
+        ""station_id"": ""station11"",
+        ""temperature"": 18
+      },
+      {
+        ""station_id"": ""station11"",
+        ""temperature"": 25
+      }
+    ]
+  }
+}"
+144,Get cold threshold alerts for station 12 for readings below -9°C.,GET,/services/alerts/get,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/services/alerts/get"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""stationId"": ""12"",
+""threshold"": ""-9""
+}
+}"
+145,Fetch hot alerts for station 13 when temperatures reach more than 33°C.,GET,/api/alerts?stationId=13&temperatureThreshold=33,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/alerts?stationId=13&temperatureThreshold=33"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""filters"": [
+      {
+        ""property"": ""temperature"",
+        ""operator"": ""greaterthan"",
+        ""value"": 33
+      }
+    ]
+  }
+}"
+146,Retrieve temperature alerts for station 14 when values fall below 0°C or rise above 30°C.,GET,"/weather/alerts?stationId=14&temperatureRange=-0,30","{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/alerts?stationId=14&temperatureRange=-0,30"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""temperatureAlerts"": [
+      {
+        ""timestamp"": ""2023-10-27T12:00:00Z"",
+        ""temperature"": -5
+      },
+      {
+        ""timestamp"": ""2023-10-27T18:00:00Z"",
+        ""temperature"": 25
+      }
+    ]
+  }
+}"
+147,Show station 15 alerts for extreme temperatures: under -5°C or over 34°C.,GET,/weather/alerts?location=15&units=metric,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/alerts?location=15&units=metric"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""alertConditions"": [
+  {
+    ""stationId"": 15,
+    ""alertType"": ""TEMP_EXTREME"",
+    ""value"": {
+      ""greaterThan"": -5,
+      ""lessThan"": 34
+    }
+  }
+]
+}
+}"
+148,Retrieve cold alerts for station 16 when temperature is below -8°C.,GET,/weather/alerts?location=station16&temperature&value=-8,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/alerts?location=station16&temperature&value=-8"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""results"": [
+      {
+        ""id"": ""12345"",
+        ""type"": ""COLD ALERT"",
+        ""description"": ""Cold alert for station 16 when temperature is below -8°C."",
+        ""location"": ""station16"",
+        ""time"": ""2023-10-27T12:00:00Z""
+      }
+    ]
+  }
+}"
+149,Show temperature alerts for station 17 outside the range -2°C to 28°C.,GET,/data/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/temperature"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""17"",
+    ""timeframe"": ""1h""
+  }
+}"
+150,Update person 30: change the email to ops.user30@example.org.,PATCH,/people/30,"{""Content-Type"": ""application/json""}","{""email"": ""ops.user30@example.org""}","{
+  ""method"": ""PATCH"",
+  ""path"": ""/people/30"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""email"": ""ops.user30@example.org""
+  }
+}"
+151,Register a new person named Test User 5 with the email testuser5@example.org.,POST,/api/users,"{""Content-Type"": ""application/json""}","{""email"": ""testuser5@example.org""}","{
+  ""method"": ""POST"",
+  ""path"": ""/api/users"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""email"": ""testuser5@example.org""
+  }
+}"
+152,Add a person entry for Test User 6 using the address testuser6@example.org.,POST,/users,"{""Content-Type"": ""application/json""}","{""name"": ""Test User 6"", ""email"": ""testuser6@example.org"", ""role"": ""User""}","{
+  ""method"": ""POST"",
+  ""path"": ""/users"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""name"": ""Test User 6"",
+    ""email"": ""testuser6@example.org"",
+    ""role"": ""User""
+  }
+}"
+153,Create a new profile for Test User 7 with contact email testuser7@example.org.,NONE,,,,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/v1/users/7"",
+  ""header"": {
+    ""Authorization"": ""Bearer eyJhbGciOiBsaW5ldCBmb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3JldCBpbiBhbmRyb3IgdGhlIHNlY3"
+154,Insert a person record for Test User 8 (email: testuser8@example.org).,POST,/users,"{""Content-Type"": ""application/json""}","{""firstName"": ""Test"", ""lastName"": ""User"", ""email"": ""testuser8@example.org"", ""password"": ""password8"", ""role"": ""user""}","{
+  ""method"": ""POST"",
+  ""path"": ""/users"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""firstName"": ""Test"",
+    ""lastName"": ""User"",
+    ""email"": ""testuser8@example.org"",
+    ""password"": ""password8"",
+    ""role"": ""user""
+  }
+}"
+155,Create a new person account for Test User 9 using testuser9@example.org.,POST,/users,"{""Authorization"": ""Basic YWRtaW5hbGxvZy5vdCBsaW5hbXM=""}","{""username"": ""testuser9"", ""email"": ""testuser9@example.org"", ""password"": ""password9"", ""first_name"": ""John"", ""last_name"": ""Doe""}","{
+  ""method"": ""POST"",
+  ""path"": ""/users"",
+  ""header"": {
+    ""Authorization"": ""Basic YWRtaW5hbGxvZy5vdCBsaW5hbXM=""
+  },
+  ""json"": {
+    ""username"": ""testuser9"",
+    ""email"": ""testuser9@example.org"",
+    ""password"": ""password9"",
+    ""first_name"": ""John"",
+    ""last_name"": ""Doe""
+  }
+}"
+156,"Add the city TestTown 10 in Germany with coordinates (42.0, 3.0).",POST,/geocode,"{""Content-Type"": ""application/json""}","{""city"": ""TestTown 10"", ""latitude"": 42.0, ""longitude"": 3.0}","{
+  ""method"": ""POST"",
+  ""path"": ""/geocode"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""city"": ""TestTown 10"",
+    ""latitude"": 42.0,
+    ""longitude"": 3.0
+  }
+}"
+157,Create a new location called TestTown 11 in France at latitude 42.7 and longitude 4.3.,PUT,/location,"{""Content-Type"": ""application/json""}","{""name"": ""TestTown 11"", ""latitude"": 42.7, ""longitude"": 4.3, ""description"": ""A location for testing purposes"", ""type"": ""Administrative""}","{
+  ""method"": ""PUT"",
+  ""path"": ""/location"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""name"": ""TestTown 11"",
+    ""latitude"": 42.7,
+    ""longitude"": 4.3,
+    ""description"": ""A location for testing purposes"",
+    ""type"": ""Administrative""
+  }
+}"
+158,"Register TestTown 12 in the United States with coordinates 43.4, 5.6.",POST,/api/testtowns,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""address"": {""city"": ""TestTown"", ""state"": ""US"", ""zip"": 12345}}","{
+  ""method"": ""POST"",
+  ""path"": ""/api/testtowns"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""address"": {
+      ""city"": ""TestTown"",
+      ""state"": ""US"",
+      ""zip"": 12345
+    }
+  }
+}"
+159,"Insert a new UK location named TestTown 13 at (44.1, 6.9).",GET,TestTown 13,"{""name"": ""TestTown 13"", ""latitude"": 44.1, ""longitude"": 6.9}",,"{
+  ""method"": ""GET"",
+  ""path"": ""TestTown 13"",
+  ""header"": {
+    ""name"": ""TestTown 13"",
+    ""latitude"": 44.1,
+    ""longitude"": 6.9
+  }
+  ,""json"": {
+    ""type"": ""location"",
+    ""coordinates"": [44.1, 6.9]
+  }
+}"
+160,Add TestTown 14 in Spain with latitude 44.8 and longitude 8.2.,POST,/api/testtowns,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""latitude"": 44.8, ""longitude"": 8.2}","{
+  ""method"": ""POST"",
+  ""path"": ""/api/testtowns"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""latitude"": 44.8,
+    ""longitude"": 8.2
+  }
+}"
+161,Delete person 9 because the operational contact is no longer active.,DELETE,/people/9,"{""Authorization"": ""Bearer ""}","{""reason"": ""Operational contact is no longer active""}","{
+  ""method"": ""DELETE"",
+  ""path"": ""/people/9"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""reason"": ""Operational contact is no longer active""
+  }
+}"
+162,"Compare temperature measurements for stations 11 through 18 between Jan 21 and Jan 27, 2026.",NONE,,,,"{
+  ""method"": ""NONE"",
+  ""path"": ""temperature"",
+  ""header"": {
+    ""start_date"": ""2026-01-21"",
+    ""end_date"": ""2026-01-27""
+  },
+  ""json"": {
+    ""temperature"": {
+      ""11"": [
+        {
+          ""date"": ""2026-01-21T12:00:00Z"",
+          ""value"": 15.5
+        },
+        {
+          ""date"": ""2026-01-27T12:00:00Z"",
+          ""value"": 16.0
+        }
+      ],
+      ""12"": [
+        {
+          ""date"": ""2026-01-21T12:00:00Z"",
+          ""value"": 15.8
+        },
+        {
+          ""date"": ""2026-01-27T12:00:00Z"",
+          ""value"": 16.2
+        }
+      ],
+      ""13"": [
+        {
+          ""date"": ""2026-01-21T12:00:00Z"",
+          ""value"": 15.9
+        },
+        {
+          ""date"": ""2026-01-27T12:00:00Z"",
+          ""value"": 16.3
+        }
+      ],
+      ""14"": [
+        {
+          ""date"": ""2026-01-21T12:00:00Z"",
+          ""value"": 16.0
+        },
+        {
+          ""date"": ""2026-01-27T12:00:00Z"",
+          ""value"": 16.2
+        }
+      ],
+      ""15"": [
+        {
+          ""date"": ""2026-01-21T12:00:00Z"",
+          ""value"": 15.7
+        },
+        {
+          ""date"": ""2026-01-27T12:00:00Z"",
+          ""value"": 16.0
+        }
+      ],
+      ""16"": [
+        {
+          ""date"": ""2026-01-21T12:00:00Z"",
+          ""value"": 15.9
+        },
+        {
+          ""date"": ""2026-01-27T12:00:00Z"",
+          ""value"": 16.1
+        }
+      ],
+      ""17"": [
+        {
+          ""date"": ""2026-01-21T12:00:00Z"",
+          ""value"": 16.0
+        },
+        {
+          ""date"": ""2026-01-27T12:00:00Z"",
+          ""value"": 16.2
+        }
+      ],
+      ""18"": [
+        {
+          ""date"": ""2026-01-21T12:00:00Z"",
+          ""value"": 15"
+163,"Retrieve up to 1000 historical weather records for station 47 from Jan 4 to Jan 8, 2026, sorted by oldest first.",GET,/weather/historic?stationId=47&startDate=2026-01-04&endDate=2026-01-08,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/historic?stationId=47&startDate=2026-01-04&endDate=2026-01-08"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""limit"": 1000
+  }
+}"
+164,Get the latest weather report for station 92 using imperial units.,GET,/weather/current,"{""Accepts"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/current"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""location"": {
+""lat"": 40.7128,
+""lon"": -74.0060
+},
+""time"": ""2023-10-27T17:00:00Z"",
+""data"": {
+""weather"": {
+""description"": ""Cloudy"",
+""temperature"": 68.0,
+""wind_speed"": 10.5,
+""humidity"": 72,
+""cloud_cover"": 75
+}
+}
+}
+}"
+165,"Analyze temperature trends across stations 41 to 48 for the period Jan 24 to Jan 30, 2026.",NONE,temperature,"{""start_date"": ""2026-01-24"", ""end_date"": ""2026-01-30""}","{""temperature"": [{""station"": 41, ""date"": ""2026-01-24"", ""value"": 15.5}, {""station"": 41, ""date"": ""2026-01-25"", ""value"": 16.2}, {""station"": 41, ""date"": ""2026-01-26"", ""value"": 15.8}, {""station"": 42, ""date"": ""2026-01-24"", ""value"": 14.9}, {""station"": 42, ""date"": ""2026-01-25"", ""value"": 15.6}, {""station"": 42, ""date"": ""2026-01-26"", ""value"": 15.3}, {""station"": 43, ""date"": ""2026-01-24"", ""value"": 15.1}, {""station"": 43, ""date"": ""2026-01-25"", ""value"": 15.8}, {""station"": 43, ""date"": ""2026-01-26"", ""value"": 15.4}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""temperature"",
+  ""header"": {
+    ""start_date"": ""2026-01-24"",
+    ""end_date"": ""2026-01-30""
+  },
+  ""json"": {
+    ""temperature"": [
+      {
+        ""station"": 41,
+        ""date"": ""2026-01-24"",
+        ""value"": 15.5
+      },
+      {
+        ""station"": 41,
+        ""date"": ""2026-01-25"",
+        ""value"": 16.2
+      },
+      {
+        ""station"": 41,
+        ""date"": ""2026-01-26"",
+        ""value"": 15.8
+      },
+      {
+        ""station"": 42,
+        ""date"": ""2026-01-24"",
+        ""value"": 14.9
+      },
+      {
+        ""station"": 42,
+        ""date"": ""2026-01-25"",
+        ""value"": 15.6
+      },
+      {
+        ""station"": 42,
+        ""date"": ""2026-01-26"",
+        ""value"": 15.3
+      },
+      {
+        ""station"": 43,
+        ""date"": ""2026-01-24"",
+        ""value"": 15.1
+      },
+      {
+        ""station"": 43,
+        ""date"": ""2026-01-25"",
+        ""value"": 15.8
+      },
+      {
+        ""station"": 43,
+        ""date"": ""2026-01-26"",
+        ""value"": 15.4
+      }
+    ]
+  }
+}"
+166,"Fetch up to 1000 weather readings for station 86 between Jan 7 and Jan 10, 2026, ordered chronologically.",GET,/weather/historic/station/86/daily,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/historic/station/86/daily"",
+""header"": {
+  ""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+  ""start_date"": ""2026-01-07"",
+  ""end_date"": ""2026-01-10""
+}
+}"
+167,Display the most recent weather conditions for station 143 in Fahrenheit and mph.,GET,/weather/details,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/details"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""lat"": 37.7833,
+      ""lon"": -122.4167
+    },
+    ""current"": {
+      ""temp"": 78.0,
+      ""humidity"": 65,
+      ""windSpeed"": 10.5,
+      ""windDirection"": ""NW""
+    }
+  }
+}"
+168,"Compare temperature data for stations 21 through 28 from Jan 27 to Feb 2, 2026.",NONE,/data/temperature,"{""date"": [""Date""], ""station"": [""Station""], ""temperature"": [""Temperature (Celsius)""]}","{""temperature"": [{""date"": ""2026-01-27T00:00:00Z"", ""station"": ""21"", ""temperature"": 15.5}, {""date"": ""2026-01-28T00:00:00Z"", ""station"": ""21"", ""temperature"": 16.0}, {""date"": ""2026-01-27T00:00:00Z"", ""station"": ""22"", ""temperature"": 14.5}, {""date"": ""2026-01-28T00:00:00Z"", ""station"": ""22"", ""temperature"": 15.0}, {""date"": ""2026-02-01T00:00:00Z"", ""station"": ""23"", ""temperature"": 13.5}, {""date"": ""2026-02-01T00:00:00Z"", ""station"": ""23"", ""temperature"": 14.0}, {""date"": ""2026-02-02T00:00:00Z"", ""station"": ""24"", ""temperature"": 12.5}, {""date"": ""2026-02-02T00:00:00Z"", ""station"": ""24"", ""temperature"": 13.0}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""/data/temperature"",
+  ""header"": {
+    ""date"": [""Date""],
+    ""station"": [""Station""],
+    ""temperature"": [""Temperature (Celsius)""]
+  },
+  ""json"": {
+    ""temperature"": [
+      {
+        ""date"": ""2026-01-27T00:00:00Z"",
+        ""station"": ""21"",
+        ""temperature"": 15.5
+      },
+      {
+        ""date"": ""2026-01-28T00:00:00Z"",
+        ""station"": ""21"",
+        ""temperature"": 16.0
+      },
+      {
+        ""date"": ""2026-01-27T00:00:00Z"",
+        ""station"": ""22"",
+        ""temperature"": 14.5
+      },
+      {
+        ""date"": ""2026-01-28T00:00:00Z"",
+        ""station"": ""22"",
+        ""temperature"": 15.0
+      },
+      {
+        ""date"": ""2026-02-01T00:00:00Z"",
+        ""station"": ""23"",
+        ""temperature"": 13.5
+      },
+      {
+        ""date"": ""2026-02-01T00:00:00Z"",
+        ""station"": ""23"",
+        ""temperature"": 14.0
+      },
+      {
+        ""date"": ""2026-02-02T00:00:00Z"",
+        ""station"": ""24"",
+        ""temperature"": 12.5
+      },
+      {
+        ""date"": ""2026-02-02T00:00:00Z"",
+        ""station"": ""24"",
+        ""temperature"": 13.0
+      }
+    ]
+  }
+}"
+169,"Get up to 1000 past weather entries for station 5 between Jan 10 and Jan 14, 2026, starting with the oldest.",GET,/weather/5/history,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/5/history"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""start_date"": ""2026-01-10"",
+""end_date"": ""2026-01-14""
+}
+}"
+170,Show the latest available weather information for station 44 in imperial units.,GET,/weather/2/hourly,"{""date"": ""2023-10-27T15:00:00Z"", ""time"": ""2023-10-27T15:00:00Z"", ""units"": ""IM"", ""scale"": ""KM""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/2/hourly"",
+""header"": {
+""date"": ""2023-10-27T15:00:00Z"",
+""time"": ""2023-10-27T15:00:00Z"",
+""units"": ""IM"",
+""scale"": ""KM""
+},
+""json"": {
+""weather"": {
+""description"": ""Overcast clouds"",
+""icon"": ""cloud"",
+""temperature"": 15.5,
+""windSpeed"": 10.5,
+""humidity"": 78,
+""pressure"": 1010
+}
+}
+}"
+171,"Review temperature comparisons for stations 1 to 8 from Jan 30 to Feb 5, 2026.",NONE,temperature,"{""date"": ""Date"", ""station"": ""Station"", ""max_temp"": ""Maximum Temperature"", ""min_temp"": ""Minimum Temperature""}","{""data"": [{""date"": ""Jan 30"", ""station"": ""1"", ""max_temp"": 25, ""min_temp"": 15}, {""date"": ""Jan 31"", ""station"": ""2"", ""max_temp"": 28, ""min_temp"": 18}, {""date"": ""Feb 1"", ""station"": ""3"", ""max_temp"": 32, ""min_temp"": 20}, {""date"": ""Feb 2"", ""station"": ""4"", ""max_temp"": 35, ""min_temp"": 23}, {""date"": ""Feb 3"", ""station"": ""5"", ""max_temp"": 38, ""min_temp"": 25}, {""date"": ""Feb 4"", ""station"": ""6"", ""max_temp"": 40, ""min_temp"": 28}, {""date"": ""Feb 5"", ""station"": ""7"", ""max_temp"": 42, ""min_temp"": 30}]}","{
+""method"": ""NONE"",
+""path"": ""temperature"",
+""header"": {
+  ""date"": ""Date"",
+  ""station"": ""Station"",
+  ""max_temp"": ""Maximum Temperature"",
+  ""min_temp"": ""Minimum Temperature""
+},
+""json"": {
+  ""data"": [
+    {
+      ""date"": ""Jan 30"",
+      ""station"": ""1"",
+      ""max_temp"": 25,
+      ""min_temp"": 15
+    },
+    {
+      ""date"": ""Jan 31"",
+      ""station"": ""2"",
+      ""max_temp"": 28,
+      ""min_temp"": 18
+    },
+    {
+      ""date"": ""Feb 1"",
+      ""station"": ""3"",
+      ""max_temp"": 32,
+      ""min_temp"": 20
+    },
+    {
+      ""date"": ""Feb 2"",
+      ""station"": ""4"",
+      ""max_temp"": 35,
+      ""min_temp"": 23
+    },
+    {
+      ""date"": ""Feb 3"",
+      ""station"": ""5"",
+      ""max_temp"": 38,
+      ""min_temp"": 25
+    },
+    {
+      ""date"": ""Feb 4"",
+      ""station"": ""6"",
+      ""max_temp"": 40,
+      ""min_temp"": 28
+    },
+    {
+      ""date"": ""Feb 5"",
+      ""station"": ""7"",
+      ""max_temp"": 42,
+      ""min_temp"": 30
+    }
+  ]
+}
+}"
+172,"Retrieve up to 1000 weather samples for station 44 between Jan 13 and Jan 17, 2026, ordered from earliest.",GET,/weather/historic?location=44&start_date=2026-01-13&end_date=2026-01-17,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/historic?location=44&start_date=2026-01-13&end_date=2026-01-17"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""limit"": 1000
+  }
+}"
+173,Get the most recent weather update for station 95 in Fahrenheit and mph.,GET,/weather/data,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/data"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""location"": {
+      ""latitude"": 37.7833,
+      ""longitude"": -122.4167
+    },
+    ""time"": ""2023-10-27T17:00:00Z"",
+    ""data"": {
+      ""weather"": {
+        ""description"": ""Scattered clouds"",
+        ""temperature"": 68,
+        ""wind_speed"": 10,
+        ""wind_direction"": ""NW""
+      }
+    }
+  }
+}"
+174,"Compare temperature metrics across stations 31 to 38 between Feb 2 and Feb 8, 2026.",NONE,temperature,"{""start_date"": ""2026-02-02"", ""end_date"": ""2026-02-08""}","{""data"": [{""station"": 31, ""date"": ""2026-02-02"", ""value"": 15.5}, {""station"": 31, ""date"": ""2026-02-08"", ""value"": 16.2}, {""station"": 32, ""date"": ""2026-02-02"", ""value"": 14.8}, {""station"": 32, ""date"": ""2026-02-08"", ""value"": 15.1}, {""station"": 33, ""date"": ""2026-02-02"", ""value"": 15.9}, {""station"": 33, ""date"": ""2026-02-08"", ""value"": 16.6}, {""station"": 34, ""date"": ""2026-02-02"", ""value"": 15.7}, {""station"": 34, ""date"": ""2026-02-08"", ""value"": 16.4}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""temperature"",
+  ""header"": {
+    ""start_date"": ""2026-02-02"",
+    ""end_date"": ""2026-02-08""
+  },
+  ""json"": {
+    ""data"": [
+      {
+        ""station"": 31,
+        ""date"": ""2026-02-02"",
+        ""value"": 15.5
+      },
+      {
+        ""station"": 31,
+        ""date"": ""2026-02-08"",
+        ""value"": 16.2
+      },
+      {
+        ""station"": 32,
+        ""date"": ""2026-02-02"",
+        ""value"": 14.8
+      },
+      {
+        ""station"": 32,
+        ""date"": ""2026-02-08"",
+        ""value"": 15.1
+      },
+      {
+        ""station"": 33,
+        ""date"": ""2026-02-02"",
+        ""value"": 15.9
+      },
+      {
+        ""station"": 33,
+        ""date"": ""2026-02-08"",
+        ""value"": 16.6
+      },
+      {
+        ""station"": 34,
+        ""date"": ""2026-02-02"",
+        ""value"": 15.7
+      },
+      {
+        ""station"": 34,
+        ""date"": ""2026-02-08"",
+        ""value"": 16.4
+      }
+    ]
+  }
+}"
+175,"Load up to 1000 historical readings for station 83 from Jan 16 to Jan 20, 2026.",GET,/data/station_data/83/16/2026/hourly,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/station_data/83/16/2026/hourly"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2026-01-16"",
+    ""end_date"": ""2026-01-20"",
+    ""interval"": ""1h""
+  }
+}"
+176,Display the most recent weather report for station 146 using imperial units.,GET,/weather/2m/146,"{""date"": ""2023-10-27T17:00:00Z"", ""time"": ""17:00:00Z"", ""symbol"": ""°C"", ""units"": ""metric""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/2m/146"",
+  ""header"": {
+    ""date"": ""2023-10-27T17:00:00Z"",
+    ""time"": ""17:00:00Z"",
+    ""symbol"": ""°C"",
+    ""units"": ""metric""
+  },
+  ""json"": {
+    ""weather"": {
+      ""description"": ""Light rain"",
+      ""temperature"": ""18.0°C"",
+      ""wind_speed"": ""5.2 km/h"",
+      ""humidity"": ""85%""
+    }
+  }
+}"
+177,"Compare temperature values for stations 11 through 18 from Feb 5 to Feb 10, 2026.",NONE,,,,"{
+""method"": ""PATCH"",
+""path"": ""temperature"",
+""header"": {
+""start_date"": ""2026-02-05"",
+""end_date"": ""2026-02-10"",
+""interval"": ""DAILY"",
+""group"": ""STATION"",
+""variables"": [""temperature""]
+},
+""json"": {
+""temperature"": [
+  {
+    ""station"": ""11"",
+    ""date"": ""2026-02-05"",
+    ""value"": 15.5
+  },
+  {
+    ""station"": ""11"",
+    ""date"": ""2026-02-06"",
+    ""value"": 16.2
+  },
+  {
+    ""station"": ""11"",
+    ""date"": ""2026-02-07"",
+    ""value"": 15.8
+  },
+  {
+    ""station"": ""12"",
+    ""date"": ""2026-02-05"",
+    ""value"": 14.9
+  },
+  {
+    ""station"": ""12"",
+    ""date"": ""2026-02-06"",
+    ""value"": 15.4
+  },
+  {
+    ""station"": ""12"",
+    ""date"": ""2026-02-07"",
+    ""value"": 15.7
+  },
+  {
+    ""station"": ""13"",
+    ""date"": ""2026-02-05"",
+    ""value"": 16.0
+  },
+  {
+    ""station"": ""13"",
+    ""date"": ""2026-02-06"",
+    ""value"": 16.5
+  },
+  {
+    ""station"": ""13"",
+    ""date"": ""2026-02-07"",
+    ""value"": 16.2
+  },
+  {
+    ""station"": ""14"",
+    ""date"": ""2026-02-05"",
+    ""value"": 15.6
+  },
+  {
+    ""station"": ""14"",
+    ""date"": ""2026-02-06"",
+    ""value"": 16.1
+  },
+  {
+    ""station"": ""14"",
+    ""date"": ""2026-02-07"",
+    ""value"": 15.9
+  },
+  {
+    ""station"": ""15"",
+    ""date"": ""2026-02-05"",
+    ""value"": 15.4
+  },
+  {
+    ""station"": ""15"",
+    ""date"": ""2026-02-06"",
+    ""value"": 15.9
+  },
+  {
+    ""station"": ""15"",
+    ""date"": ""2026-02-07"",
+    ""value"": 15.8
+  },
+  {
+    ""station"": ""16"",
+    ""date"": ""2026-02-05"",
+    ""value"": 15.3
+  },
+  {
+    ""station"": ""16"",
+    ""date"": ""2026-02-06"",
+    ""value"
+178,"Retrieve up to 1000 archived readings for station 2 between Jan 19 and Jan 22, 2026.",GET,/archive/readings/2,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/archive/readings/2"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2026-01-19"",
+    ""end_date"": ""2026-01-22"",
+    ""limit"": 1000
+  }
+}"
+179,Show the latest weather conditions for station 47 in imperial units.,GET,/weather/latest,"{""Accepts"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/latest"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""location"": {
+""lat"": 41.88,
+""lon"": -74.05
+},
+""time"": ""2023-10-27T17:00:00Z"",
+""weather"": {
+""description"": ""Overcast clouds"",
+""temperature"": 68.0,
+""wind_speed"": 10.5,
+""wind_direction"": ""NW""
+}
+}
+}"
+180,"Analyze temperature comparisons for stations 41 to 48 between Feb 8 and Feb 15, 2026.",NONE,temperature_comparison,"{""date"": [""date""], ""station"": [""station_name""], ""temperature"": [""temperature""]}","{""temperature"": [{""date"": ""2026-02-08T00:00:00"", ""station"": ""41"", ""temperature"": 15.5}, {""date"": ""2026-02-15T00:00:00"", ""station"": ""41"", ""temperature"": 16.2}, {""date"": ""2026-02-08T00:00:00"", ""station"": ""48"", ""temperature"": 14.8}, {""date"": ""2026-02-15T00:00:00"", ""station"": ""48"", ""temperature"": 15.1}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""temperature_comparison"",
+  ""header"": {
+    ""date"": [""date""],
+    ""station"": [""station_name""],
+    ""temperature"": [""temperature""]
+  },
+  ""json"": {
+    ""temperature"": [
+      {
+        ""date"": ""2026-02-08T00:00:00"",
+        ""station"": ""41"",
+        ""temperature"": 15.5
+      },
+      {
+        ""date"": ""2026-02-15T00:00:00"",
+        ""station"": ""41"",
+        ""temperature"": 16.2
+      },
+      {
+        ""date"": ""2026-02-08T00:00:00"",
+        ""station"": ""48"",
+        ""temperature"": 14.8
+      },
+      {
+        ""date"": ""2026-02-15T00:00:00"",
+        ""station"": ""48"",
+        ""temperature"": 15.1
+      }
+    ]
+  }
+}"
+181,Create a new station called North Ridge Station at location 1 owned by person 1.,POST,/stations,"{""Authorization"": ""Bearer ""}","{""name"": ""North Ridge Station"", ""location"": {""latitude"": 40.7128, ""longitude"": -74.006}, ""owner"": ""person1"", ""type"": ""railroad""}","{
+  ""method"": ""POST"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+        }
+  ,
+  ""json"": {
+    ""name"": ""North Ridge Station"",
+    ""location"": {
+      ""latitude"": 40.7128,
+      ""longitude"": -74.0060
+    },
+    ""owner"": ""person1"",
+    ""type"": ""railroad""
+  }
+}"
+182,Register Harbor Pier Station at location 2 and assign ownership to person 2.,POST,/register-harbor-pier-station,"{""Content-Type"": ""application/json""}","{""location"": 2, ""owner"": 2}","{
+  ""method"": ""POST"",
+  ""path"": ""/register-harbor-pier-station"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""location"": 2,
+    ""owner"": 2
+  }
+}"
+183,Set up Old Town Station at location 3 with person 3 as the owner.,PUT,/stations/3,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""owner"": 3}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/3"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""owner"": 3
+  }
+}"
+184,Add a new station named University Lab Station at location 4 under person 4.,POST,/stations,"{""Content-Type"": ""application/json""}","{""name"": ""University Lab Station"", ""location"": 4, ""person"": 4}","{
+  ""method"": ""POST"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""name"": ""University Lab Station"",
+    ""location"": 4,
+    ""person"": 4
+  }
+}"
+185,Register Airport Field Station at location 5 with person 5 as the owner.,POST,/api/field-stations,"{""Authorization"": ""Bearer ""}","{""location"": 5, ""owner"": 5}","{
+  ""method"": ""POST"",
+  ""path"": ""/api/field-stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+        }
+  ,
+  ""json"": {
+    ""location"": 5,
+    ""owner"": 5
+  }
+}"
+186,Execute an advanced weather query for Berlin (DE): temperature with no aggregation from 2025-12-01T04:00:00Z to 2025-12-11T16:00:00Z.,GET,/weather/2.5/forecast,"{""Authorization"": ""Bearer YOUR_API_KEY"", ""Accept"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/2.5/forecast"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY"",
+    ""Accept"": ""application/json""
+  },
+  ""json"": {
+    ""location"": ""DE/Berlin"",
+    ""start_date"": ""2025-12-01T04:00:00Z"",
+    ""end_date"": ""2025-12-11T16:00:00Z""
+  }
+}"
+187,"Request hourly-average humidity for stations 9, 10, and 11 between 2025-12-03T09:00:00Z and 2025-12-14T03:00:00Z.",GET,/data/v1/observations/hourly,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/data/v1/observations/hourly"",
+""header"": {
+  ""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+  ""start_time"": ""2025-12-03T09:00:00Z"",
+  ""end_time"": ""2025-12-14T03:00:00Z"",
+  ""variables"": [""humidity""],
+  ""stations"": [9, 10, 11]
+}
+}"
+188,"Run an advanced query for Seattle, US: daily-min windSpeed for stations 23–25 from 2025-12-05T14:00:00Z to 2025-12-16T14:00:00Z.",GET,/wind/daily-min/23-25/2025-12-05T14:00:00Z/2025-12-16T14:00:00Z,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/wind/daily-min/23-25/2025-12-05T14:00:00Z/2025-12-16T14:00:00Z"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""units"": ""km/s""
+  }
+}"
+189,Query all stations for temperature and humidity using daily-max aggregation between 2025-12-07T19:00:00Z and 2025-12-19T01:00:00Z.,GET,/stations/temperature-humidity,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/temperature-humidity"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""timeframe"": {
+      ""start"": ""2025-12-07T19:00:00Z"",
+      ""end"": ""2025-12-19T01:00:00Z""
+    },
+    ""metrics"": [""temperature"", ""humidity""]
+  }
+}"
+190,Run a Madrid (ES) advanced query for temperature and windSpeed with daily-average aggregation from 2025-12-09T00:00:00Z to 2025-12-19T00:00:00Z.,GET,/data/2.5/historic/weather,"{""Authorization"": ""Bearer YOUR_API_KEY"", ""Content-Type"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/2.5/historic/weather"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY"",
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""location"": ""Madrid"",
+    ""timeframe"": ""DAILY"",
+    ""start"": ""2025-12-09T00:00:00Z"",
+    ""end"": ""2025-12-19T00:00:00Z""
+  }
+}"
+191,Fetch raw (no aggregation) humidity and windSpeed for stations 37 and 38 from 2025-12-11T05:00:00Z to 2025-12-21T11:00:00Z.,GET,data/raw/humidity_and_wind_data.csv,"{""Humidity"": ""Humidity"", ""WindSpeed"": ""WindSpeed""}",,"{
+""method"": ""GET"",
+""path"": ""data/raw/humidity_and_wind_data.csv"",
+""header"": {
+""Humidity"": ""Humidity"",
+""WindSpeed"": ""WindSpeed""
+},
+""json"": {
+""start_date"": ""2025-12-11T05:00:00Z"",
+""end_date"": ""2025-12-21T11:00:00Z""
+}
+}"
+192,"Run a Rome (IT) query: hourly-average temperature, humidity, and windSpeed for stations 7–9 between 2025-12-13T10:00:00Z and 2025-12-23T22:00:00Z.",GET,https://api.rome.it/v1/weather/hourly,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""https://api.rome.it/v1/weather/hourly"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""city"": ""Rome"",
+      ""country"": ""Italy""
+    },
+    ""timeframe"": {
+      ""start"": ""2025-12-13T10:00:00Z"",
+      ""end"": ""2025-12-23T22:00:00Z""
+    },
+    ""variables"": [""temperature"", ""humidity"", ""windspeed""]
+  }
+}"
+193,Query all stations for temperature aggregated as daily minimum from 2025-12-15T15:00:00Z to 2025-12-26T09:00:00Z.,GET,/stations/temperature/dailymin,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/temperature/dailymin"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2025-12-15T15:00:00Z"",
+    ""end_date"": ""2025-12-26T09:00:00Z""
+  }
+}"
+194,Execute an advanced Paris (FR) query for humidity with daily-max aggregation from 2025-12-17T20:00:00Z to 2025-12-28T20:00:00Z.,GET,/climate/measurements/historic/dailymax,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/climate/measurements/historic/dailymax"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start"": ""2025-12-17T20:00:00Z"",
+    ""end"": ""2025-12-28T20:00:00Z"",
+    ""metric"": ""humidity""
+  }
+}"
+195,Request daily-average windSpeed for stations 65–70 from 2025-12-19T01:00:00Z through 2025-12-30T07:00:00Z.,GET,/data/wind/1h/65-70/2025-12-19T01:00:00Z/2025-12-30T07:00:00Z,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/data/wind/1h/65-70/2025-12-19T01:00:00Z/2025-12-30T07:00:00Z"",
+""header"": {
+  ""Authorization"": ""Bearer YOUR_API_KEY""
+}
+  ,""json"": {
+    ""units"": ""km/h""
+  }
+}"
+196,"Run a London (GB) advanced query for temperature and humidity with no aggregation, limited to stations 51–53, from 2025-12-21T06:00:00Z to 2025-12-31T06:00:00Z.",GET,/data/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY"", ""Accept"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/temperature"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY"",
+    ""Accept"": ""application/json""
+  },
+  ""json"": {
+    ""location"": {
+      ""type"": ""Point"",
+      ""coordinates"": [
+        51.505051,
+        -0.127886
+      ]
+    },
+    ""timeRange"": {
+      ""start"": ""2025-12-21T06:00:00Z"",
+      ""end"": ""2025-12-31T06:00:00Z""
+    },
+    ""variables"": [""temperature"", ""humidity""]
+  }
+}"
+197,Query all stations for temperature and windSpeed using hourly-average aggregation between 2025-12-23T11:00:00Z and 2026-01-02T17:00:00Z.,GET,/data/stations/temperature-windspeed,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/stations/temperature-windspeed"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""timeframe"": {
+      ""start"": ""2025-12-23T11:00:00Z"",
+      ""end"": ""2026-01-02T17:00:00Z""
+    },
+    ""metrics"": [""temperature"", ""windspeed""]
+  }
+}"
+198,Execute a Zürich (CH) query for humidity and windSpeed with daily-min aggregation from 2025-12-25T16:00:00Z to 2026-01-05T04:00:00Z.,GET,/historic/data/v1/observations,"{""Authorization"": ""Bearer YOUR_API_KEY"", ""Content-Type"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/historic/data/v1/observations"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY"",
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""start"": ""2025-12-25T16:00:00Z"",
+    ""end"": ""2026-01-05T04:00:00Z"",
+    ""metrics"": [""humidity"", ""windspeed""],
+    ""groupby"": [""date""]
+  }
+}"
+199,"Request daily-maximum temperature, humidity, and windSpeed for stations 13–17 from 2025-12-27T21:00:00Z to 2026-01-07T15:00:00Z.",GET,/weather/2.5/historic/daily,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/2.5/historic/daily"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""locations"": [
+      {
+        ""id"": 13,
+        ""latitude"": 40.7128,
+        ""longitude"": -74.0060
+      },
+      {
+        ""id"": 14,
+        ""latitude"": 40.7048,
+        ""longitude"": -73.9612
+      },
+      {
+        ""id"": 15,
+        ""latitude"": 40.6976,
+        ""longitude"": -73.9548
+      },
+      {
+        ""id"": 16,
+        ""latitude"": 40.6898,
+        ""longitude"": -73.9456
+      },
+      {
+        ""id"": 17,
+        ""latitude"": 40.6824,
+        ""longitude"": -73.9380
+      }
+    ],
+    ""timeRange"": ""1day"",
+    ""units"": ""metric""
+  }
+}"
+200,Run a Berlin (DE) advanced query: daily-average temperature for stations 35–37 between 2025-12-29T02:00:00Z and 2026-01-09T02:00:00Z.,GET,"/odata/v4/stations(35,36,37)/dailyAverageTemperature","{""Authorization"": ""Bearer YOUR_API_KEY"", ""Accept"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/odata/v4/stations(35,36,37)/dailyAverageTemperature"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY"",
+    ""Accept"": ""application/json""
+  },
+  ""json"": {
+    ""timePeriod"": {
+      ""from"": ""2025-12-29T02:00:00Z"",
+      ""to"": ""2026-01-09T02:00:00Z""
+    }
+  }
+}"
+201,Query all stations for humidity with no aggregation from 2025-12-31T07:00:00Z to 2026-01-11T13:00:00Z.,GET,/stations/humidity?start=2025-12-31T07:00:00Z&end=2026-01-11T13:00:00Z&noAggregation=true,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/humidity?start=2025-12-31T07:00:00Z&end=2026-01-11T13:00:00Z&noAggregation=true"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {}
+}"
+202,Execute a Seattle (US) advanced query for windSpeed aggregated as hourly average from 2026-01-02T12:00:00Z to 2026-01-12T12:00:00Z.,GET,/data/windSpeed,"{""Authorization"": ""Bearer YOUR_API_KEY"", ""Accept"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/windSpeed"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY"",
+    ""Accept"": ""application/json""
+  },
+  ""json"": {
+    ""timeFrame"": {
+      ""start"": ""2026-01-02T12:00:00Z"",
+      ""end"": ""2026-01-12T12:00:00Z""
+    },
+    ""variables"": [
+      ""windSpeed""
+    ]
+  }
+}"
+203,Request daily-min temperature and humidity for stations 41–44 between 2026-01-04T17:00:00Z and 2026-01-14T23:00:00Z.,GET,/weather/2.5/historic/daily,"{""Accepts"": ""application/json"", ""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/2.5/historic/daily"",
+""header"": {
+  ""Accepts"": ""application/json"",
+  ""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+  ""locations"": [
+    {
+      ""latitude"": 41.8833,
+      ""longitude"": -87.6298
+    },
+    {
+      ""latitude"": 42.05,
+      ""longitude"": -87.65
+    },
+    {
+      ""latitude"": 42.08,
+      ""longitude"": -87.6
+    },
+    {
+      ""latitude"": 42.15,
+      ""longitude"": -87.58
+    }
+  ],
+  ""timeRange"": {
+    ""start"": ""2026-01-04T17:00:00Z"",
+    ""end"": ""2026-01-14T23:00:00Z""
+  }
+}
+}"
+204,Run a Madrid (ES) advanced query: daily-max temperature and windSpeed for stations 19–21 from 2026-01-06T22:00:00Z to 2026-01-17T10:00:00Z.,GET,/weather/daily,"{""Authorization"": ""Bearer YOUR_API_KEY"", ""Content-Type"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/daily"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY"",
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""location"": {
+      ""city"": ""Madrid"",
+      ""country"": ""ES""
+    },
+    ""timeframe"": {
+      ""start"": ""2026-01-06T22:00:00Z"",
+      ""end"": ""2026-01-17T10:00:00Z""
+    },
+    ""variables"": [
+      ""dailyMaxTemperature"",
+      ""windSpeed""
+    ]
+  }
+}"
+205,Query all stations for humidity and windSpeed using daily-average aggregation from 2026-01-08T03:00:00Z to 2026-01-18T21:00:00Z.,GET,/data/stations/historic,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/stations/historic"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2026-01-08T03:00:00Z"",
+    ""end_date"": ""2026-01-18T21:00:00Z"",
+    ""metrics"": [""humidity"", ""windspeed""]
+  }
+}"
+206,"Execute a Rome (IT) advanced query for temperature, humidity, and windSpeed with no aggregation from 2026-01-10T08:00:00Z to 2026-01-21T08:00:00Z.",GET,/data/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/temperature"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""startTime"": ""2026-01-10T08:00:00Z"",
+    ""endTime"": ""2026-01-21T08:00:00Z""
+  }
+}"
+207,Register a location named Berlin Mitte in Germany at latitude 52.52 and longitude 13.405.,PUT,/locations,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""name"": ""Berlin Mitte"", ""latitude"": 52.52, ""longitude"": 13.405}","{
+  ""method"": ""PUT"",
+  ""path"": ""/locations"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""name"": ""Berlin Mitte"",
+    ""latitude"": 52.52,
+    ""longitude"": 13.405
+  }
+}"
+208,"Add the location Paris Centre in France with coordinates (48.8566, 2.3522).",PUT,/location,"{""Content-Type"": ""application/json""}","{""location"": {""latitude"": 48.8566, ""longitude"": 2.3522}}","{
+  ""method"": ""PUT"",
+  ""path"": ""/location"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""location"": {
+      ""latitude"": 48.8566,
+      ""longitude"": 2.3522
+    }
+  }
+}"
+209,"Create a US location entry for Seattle Downtown at 47.6062, -122.3321.",GET,/location/us/washington/seattle/downtown,"{""name"": ""Seattle Downtown"", ""latitude"": 47.6062, ""longitude"": -122.3321}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/location/us/washington/seattle/downtown"",
+  ""header"": {
+    ""name"": ""Seattle Downtown"",
+    ""latitude"": 47.6062,
+    ""longitude"": -122.3321
+  }
+  ,""json"": {
+    ""type"": ""Point"",
+    ""coordinates"": [47.6062, -122.3321]
+  }
+}"
+210,Create a person profile for Ada Lovelace using ada@example.com.,NONE,Ada Lovelace,"{""name"": ""Ada Lovelace"", ""title"": ""Polymath"", ""born"": ""1815-1882"", ""died"": ""1882-1962"", ""location"": ""London, England""}","{""born"": ""1815-1882-09-21"", ""died"": ""1882-10-12"", ""nationality"": ""English"", ""death"": ""1882-10-12"", ""achievements"": [""Inventor of the first practical mechanical calculator"", ""Pioneer in computer science and mathematics"", ""Writer and lecturer on diverse subjects"", ""Advocate for women's rights and social justice""]}","{
+  ""method"": ""NONE"",
+  ""path"": ""Ada Lovelace"",
+  ""header"": {
+    ""name"": ""Ada Lovelace"",
+    ""title"": ""Polymath"",
+    ""born"": ""1815-1882"",
+    ""died"": ""1882-1962"",
+    ""location"": ""London, England""
+  },
+  ""json"": {
+    ""born"": ""1815-1882-09-21"",
+    ""died"": ""1882-10-12"",
+    ""nationality"": ""English"",
+    ""death"": ""1882-10-12"",
+    ""achievements"": [
+      ""Inventor of the first practical mechanical calculator"",
+      ""Pioneer in computer science and mathematics"",
+      ""Writer and lecturer on diverse subjects"",
+      ""Advocate for women's rights and social justice""
+    ]
+  }
+}"
+211,Register Linus Torvalds as a person with the email linus@example.com.,POST,/api/users,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""email"": ""linus@example.com""}","{
+  ""method"": ""POST"",
+  ""path"": ""/api/users"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""email"": ""linus@example.com""
+  }
+}"
+212,Add a new person record for Grace Hopper (grace@example.com).,POST,/users,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""name"": ""Grace Hopper"", ""email"": ""grace@example.com"", ""role"": ""User""}","{
+  ""method"": ""POST"",
+  ""path"": ""/users"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""name"": ""Grace Hopper"",
+    ""email"": ""grace@example.com"",
+    ""role"": ""User""
+  }
+}"
+213,Set up the station 'Mitte Rooftop' at location 1 and assign person 1 as the manager.,PUT,/stations/1,"{""Authorization"": ""Bearer ""}","{""name"": ""Mitte Rooftop"", ""location"": {""x"": 10.123456, ""y"": 54.56789}, ""manager"": {""name"": ""Person 1"", ""role"": ""Manager""}}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/1"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""name"": ""Mitte Rooftop"",
+    ""location"": {
+      ""x"": 10.123456,
+      ""y"": 54.567890
+    },
+    ""manager"": {
+      ""name"": ""Person 1"",
+      ""role"": ""Manager""
+    }
+  }
+}"
+214,Create the station 'Paris Riverbank' for location 2 under the responsibility of person 3.,POST,/api/stations,"{""Authorization"": ""Bearer ""}","{""name"": ""Paris Riverbank"", ""location"": {""latitude"": 48.8738, ""longitude"": 2.436}, ""description"": ""The Paris Riverbank is a riverside park located in the 2nd arrondissement of Paris, France. It is one of the most popular parks in Paris and is home to a variety of attractions including the Musée du quai de la Seine, the Jardin des Plantes et de la Villette, and the Musée Rodin."", ""type"": ""park""}","{
+  ""method"": ""POST"",
+  ""path"": ""/api/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+        }
+  ,
+  ""json"": {
+    ""name"": ""Paris Riverbank"",
+    ""location"": {
+      ""latitude"": 48.8738,
+      ""longitude"": 2.4360
+    },
+    ""description"": ""The Paris Riverbank is a riverside park located in the 2nd arrondissement of Paris, France. It is one of the most popular parks in Paris and is home to a variety of attractions including the Musée du quai de la Seine, the Jardin des Plantes et de la Villette, and the Musée Rodin."",
+    ""type"": ""park""
+  }
+}"
+215,Register a new station named 'Seattle Central' for location 3 and assign it to person 2.,POST,/stations,"{""Authorization"": ""Bearer ""}","{""location"": 3, ""assignedTo"": 2}","{
+  ""method"": ""POST"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+        } ,
+  ""json"": {
+    ""location"": 3,
+    ""assignedTo"": 2
+  }
+}"
+216,Generate a location-level summary for location 1 showing daily minimum temperature over the interval 2025-12-02T03:00:00Z to 2025-12-12T21:00:00Z.,GET,/data/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/temperature"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""1"",
+    ""timeframe"": ""day"",
+    ""start"": ""2025-12-02T03:00:00Z"",
+    ""end"": ""2025-12-12T21:00:00Z""
+  }
+}"
+217,"Pull an aggregated weather synopsis for location 2, using daily maximum humidity from 2025-12-04T08:30:00Z through 2025-12-15T17:30:00Z.",NONE,/products/weather/2m/aggregated,"{""date"": ""2025-12-04T08:30:00Z"", ""time"": ""2025-12-15T17:30:00Z"", ""location"": ""2"", ""variables"": [""humidity""]}","{""weather"": {""summary"": ""Light rain likely throughout the period."", ""description"": ""Scattered showers and light rain are expected throughout the day."", ""temperature"": {""max"": 68.0, ""min"": 64.0}, ""humidity"": {""max"": 85.0, ""min"": 75.0}}}","{
+""method"": ""NONE"",
+""path"": ""/products/weather/2m/aggregated"",
+""header"": {
+""date"": ""2025-12-04T08:30:00Z"",
+""time"": ""2025-12-15T17:30:00Z"",
+""location"": ""2"",
+""variables"": [""humidity""]
+},
+""json"": {
+""weather"": {
+""summary"": ""Light rain likely throughout the period."",
+""description"": ""Scattered showers and light rain are expected throughout the day."",
+""temperature"": {
+""max"": 68.0,
+""min"": 64.0
+},
+""humidity"": {
+""max"": 85.0,
+""min"": 75.0
+}
+}
+}
+}"
+218,Compute a wind speed summary for location 3 as an hourly average between 2025-12-06T14:15:00Z and 2025-12-18T02:45:00Z.,NONE,WIND,"{""start"": ""2025-12-06T14:15:00Z"", ""end"": ""2025-12-18T02:45:00Z""}","{""hourly"": [{""time"": ""2025-12-06T14:15:00Z"", ""speed"": 5.2}, {""time"": ""2025-12-06T15:15:00Z"", ""speed"": 4.8}, {""time"": ""2025-12-06T16:15:00Z"", ""speed"": 5.0}, {""time"": ""2025-12-06T17:15:00Z"", ""speed"": 4.6}, {""time"": ""2025-12-06T18:15:00Z"", ""speed"": 5.4}, {""time"": ""2025-12-12T09:15:00Z"", ""speed"": 4.9}, {""time"": ""2025-12-12T10:15:00Z"", ""speed"": 5.1}, {""time"": ""2025-12-12T11:15:00Z"", ""speed"": 4.7}, {""time"": ""2025-12-12T12:15:00Z"", ""speed"": 5.0}, {""time"": ""2025-12-18T09:15:00Z"", ""speed"": 5.3}, {""time"": ""2025-12-18T10:15:00Z"", ""speed"": 5.0}, {""time"": ""2025-12-18T11:15:00Z"", ""speed"": 4.8}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""WIND"",
+  ""header"": {
+    ""start"": ""2025-12-06T14:15:00Z"",
+    ""end"": ""2025-12-18T02:45:00Z""
+  },
+  ""json"": {
+    ""hourly"": [
+      {
+        ""time"": ""2025-12-06T14:15:00Z"",
+        ""speed"": 5.2
+      },
+      {
+        ""time"": ""2025-12-06T15:15:00Z"",
+        ""speed"": 4.8
+      },
+      {
+        ""time"": ""2025-12-06T16:15:00Z"",
+        ""speed"": 5.0
+      },
+      {
+        ""time"": ""2025-12-06T17:15:00Z"",
+        ""speed"": 4.6
+      },
+      {
+        ""time"": ""2025-12-06T18:15:00Z"",
+        ""speed"": 5.4
+      },
+      {
+        ""time"": ""2025-12-12T09:15:00Z"",
+        ""speed"": 4.9
+      },
+      {
+        ""time"": ""2025-12-12T10:15:00Z"",
+        ""speed"": 5.1
+      },
+      {
+        ""time"": ""2025-12-12T11:15:00Z"",
+        ""speed"": 4.7
+      },
+      {
+        ""time"": ""2025-12-12T12:15:00Z"",
+        ""speed"": 5.0
+      },
+      {
+        ""time"": ""2025-12-18T09:15:00Z"",
+        ""speed"": 5.3
+      },
+      {
+        ""time"": ""2025-12-18T10:15:00Z"",
+        ""speed"": 5.0
+      },
+      {
+        ""time"": ""2025-12-18T11:15:00Z"",
+        ""speed"": 4.8
+      }
+    ]
+  }
+}"
+219,Return a daily-average temperature overview for location 4 covering 2025-12-08T00:00:00Z to 2025-12-19T12:00:00Z.,NONE,/api/v1/observations/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""dailyAverage"": {""temperature"": {""2025-12-08T00:00:00Z"": 10.5, ""2025-12-08T12:00:00Z"": 11.2, ""2025-12-09T00:00:00Z"": 10.8, ""2025-12-09T12:00:00Z"": 11.5, ""2025-12-10T00:00:00Z"": 11.0, ""2025-12-10T12:00:00Z"": 11.8, ""2025-12-11T00:00:00Z"": 11.3, ""2025-12-11T12:00:00Z"": 12.0, ""2025-12-12T00:00:00Z"": 11.9, ""2025-12-12T12:00:00Z"": 12.5}}}","{
+  ""method"": ""NONE"",
+  ""path"": ""/api/v1/observations/temperature"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""dailyAverage"": {
+      ""temperature"": {
+        ""2025-12-08T00:00:00Z"": 10.5,
+        ""2025-12-08T12:00:00Z"": 11.2,
+        ""2025-12-09T00:00:00Z"": 10.8,
+        ""2025-12-09T12:00:00Z"": 11.5,
+        ""2025-12-10T00:00:00Z"": 11.0,
+        ""2025-12-10T12:00:00Z"": 11.8,
+        ""2025-12-11T00:00:00Z"": 11.3,
+        ""2025-12-11T12:00:00Z"": 12.0,
+        ""2025-12-12T00:00:00Z"": 11.9,
+        ""2025-12-12T12:00:00Z"": 12.5
+      }
+    }
+  }
+}"
+220,Fetch the daily minimum humidity summary for location 5 for the time window 2025-12-10T05:00:00Z to 2025-12-21T23:00:00Z.,GET,/data/v2/observations/hourly?location=5&timeframe=DAILY&start=2025-12-10T05:00:00Z&end=2025-12-21T23:00:00Z,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/v2/observations/hourly?location=5&timeframe=DAILY&start=2025-12-10T05:00:00Z&end=2025-12-21T23:00:00Z"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""summary"": ""dailyMinimumHumidity""
+  }
+}"
+221,Create an aggregated windSpeed report for location 6 using daily maximum values from 2025-12-12T11:20:00Z to 2025-12-24T07:40:00Z.,NONE,WindSpeed,"{""location"": ""6"", ""timeframe"": ""DAILY"", ""start_date"": ""2025-12-12"", ""end_date"": ""2025-12-24""}","{""data"": [{""date"": ""2025-12-12"", ""max_speed"": 15.2}, {""date"": ""2025-12-13"", ""max_speed"": 12.5}, {""date"": ""2025-12-14"", ""max_speed"": 14.8}, {""date"": ""2025-12-15"", ""max_speed"": 13.1}, {""date"": ""2025-12-16"", ""max_speed"": 12.8}, {""date"": ""2025-12-17"", ""max_speed"": 14.1}, {""date"": ""2025-12-18"", ""max_speed"": 15.5}, {""date"": ""2025-12-19"", ""max_speed"": 13.4}, {""date"": ""2025-12-20"", ""max_speed"": 12.9}, {""date"": ""2025-12-21"", ""max_speed"": 14.4}, {""date"": ""2025-12-22"", ""max_speed"": 15.0}, {""date"": ""2025-12-23"", ""max_speed"": 13.8}, {""date"": ""2025-12-24"", ""max_speed"": 12.7}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""WindSpeed"",
+  ""header"": {
+    ""location"": ""6"",
+    ""timeframe"": ""DAILY"",
+    ""start_date"": ""2025-12-12"",
+    ""end_date"": ""2025-12-24""
+  },
+  ""json"": {
+    ""data"": [
+      {
+        ""date"": ""2025-12-12"",
+        ""max_speed"": 15.2
+      },
+      {
+        ""date"": ""2025-12-13"",
+        ""max_speed"": 12.5
+      },
+      {
+        ""date"": ""2025-12-14"",
+        ""max_speed"": 14.8
+      },
+      {
+        ""date"": ""2025-12-15"",
+        ""max_speed"": 13.1
+      },
+      {
+        ""date"": ""2025-12-16"",
+        ""max_speed"": 12.8
+      },
+      {
+        ""date"": ""2025-12-17"",
+        ""max_speed"": 14.1
+      },
+      {
+        ""date"": ""2025-12-18"",
+        ""max_speed"": 15.5
+      },
+      {
+        ""date"": ""2025-12-19"",
+        ""max_speed"": 13.4
+      },
+      {
+        ""date"": ""2025-12-20"",
+        ""max_speed"": 12.9
+      },
+      {
+        ""date"": ""2025-12-21"",
+        ""max_speed"": 14.4
+      },
+      {
+        ""date"": ""2025-12-22"",
+        ""max_speed"": 15.0
+      },
+      {
+        ""date"": ""2025-12-23"",
+        ""max_speed"": 13.8
+      },
+      {
+        ""date"": ""2025-12-24"",
+        ""max_speed"": 12.7
+      }
+    ]
+  }
+}"
+222,Provide an hourly-average temperature summary for location 7 spanning 2025-12-14T16:00:00Z through 2025-12-26T04:00:00Z.,NONE,/temperature/hourly,"{""date"": ""2025-12-14T16:00:00Z"", ""end_date"": ""2025-12-26T04:00:00Z"", ""locations"": [""7""], ""variables"": [""temperature""]}","{""hourly"": [{""time"": ""16:00:00"", ""temperature"": 7.8}, {""time"": ""17:00:00"", ""temperature"": 8.1}, {""time"": ""18:00:00"", ""temperature"": 8.5}, {""time"": ""19:00:00"", ""temperature"": 8.9}, {""time"": ""20:00:00"", ""temperature"": 9.2}, {""time"": ""21:00:00"", ""temperature"": 9.5}, {""time"": ""22:00:00"", ""temperature"": 9.8}, {""time"": ""23:00:00"", ""temperature"": 10.1}, {""time"": ""00:00:00"", ""temperature"": 10.4}, {""time"": ""01:00:00"", ""temperature"": 10.7}, {""time"": ""02:00:00"", ""temperature"": 11.0}, {""time"": ""03:00:00"", ""temperature"": 11.3}, {""time"": ""04:00:00"", ""temperature"": 11.6}]}","{
+""method"": ""NONE"",
+""path"": ""/temperature/hourly"",
+""header"": {
+""date"": ""2025-12-14T16:00:00Z"",
+""end_date"": ""2025-12-26T04:00:00Z"",
+""locations"": [""7""],
+""variables"": [""temperature""]
+},
+""json"": {
+""hourly"": [
+{
+""time"": ""16:00:00"",
+""temperature"": 7.8
+},
+{
+""time"": ""17:00:00"",
+""temperature"": 8.1
+},
+{
+""time"": ""18:00:00"",
+""temperature"": 8.5
+},
+{
+""time"": ""19:00:00"",
+""temperature"": 8.9
+},
+{
+""time"": ""20:00:00"",
+""temperature"": 9.2
+},
+{
+""time"": ""21:00:00"",
+""temperature"": 9.5
+},
+{
+""time"": ""22:00:00"",
+""temperature"": 9.8
+},
+{
+""time"": ""23:00:00"",
+""temperature"": 10.1
+},
+{
+""time"": ""00:00:00"",
+""temperature"": 10.4
+},
+{
+""time"": ""01:00:00"",
+""temperature"": 10.7
+},
+{
+""time"": ""02:00:00"",
+""temperature"": 11.0
+},
+{
+""time"": ""03:00:00"",
+""temperature"": 11.3
+},
+{
+""time"": ""04:00:00"",
+""temperature"": 11.6
+}
+]
+}
+}"
+223,Summarize humidity for location 8 as a daily average between 2025-12-16T02:10:00Z and 2025-12-27T18:50:00Z.,GET,/data/humidity,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/data/humidity"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""start_date"": ""2025-12-16T02:10:00Z"",
+""end_date"": ""2025-12-27T18:50:00Z""
+}
+}"
+224,Get a location-wide wind speed summary for location 9 using daily minimum aggregation from 2025-12-18T09:00:00Z to 2025-12-30T21:00:00Z.,GET,/wind/location/summary,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/wind/location/summary"",
+""header"": {
+  ""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+  ""location"": ""9"",
+  ""timeframe"": ""daily"",
+  ""start_date"": ""2025-12-18T09:00:00Z"",
+  ""end_date"": ""2025-12-30T21:00:00Z""
+}
+}"
+225,Return the daily maximum temperature rollup for location 10 over 2025-12-20T13:30:00Z to 2026-01-01T05:30:00Z.,GET,/daily_maximum_temperature_rollup,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/daily_maximum_temperature_rollup"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""location"": ""10"",
+""start_date"": ""2025-12-20T13:30:00Z"",
+""end_date"": ""2026-01-01T05:30:00Z""
+}
+}"
+226,"Produce an aggregated humidity summary for location 11, calculated as hourly averages from 2025-12-22T18:00:00Z to 2026-01-03T06:00:00Z.",NONE,11,"{""avgHourlyHumidity"": {""min"": 38.0, ""max"": 78.0, ""avg"": 55.0}}","{""hourlyAverages"": [{""time"": ""18:00:00"", ""value"": 55.0}, {""time"": ""19:00:00"", ""value"": 62.0}, {""time"": ""20:00:00"", ""value"": 68.0}, {""time"": ""21:00:00"", ""value"": 78.0}, {""time"": ""22:00:00"", ""value"": 72.0}, {""time"": ""23:00:00"", ""value"": 65.0}, {""time"": ""00:00:00"", ""value"": 58.0}]}","{
+""method"": ""NONE"",
+""path"": ""11"",
+""header"": {
+""avgHourlyHumidity"": {
+""min"": 38.0,
+""max"": 78.0,
+""avg"": 55.0
+}
+}
+  ,""json"": {
+""hourlyAverages"": [
+{
+""time"": ""18:00:00"",
+""value"": 55.0
+},
+{
+""time"": ""19:00:00"",
+""value"": 62.0
+},
+{
+""time"": ""20:00:00"",
+""value"": 68.0
+},
+{
+""time"": ""21:00:00"",
+""value"": 78.0
+},
+{
+""time"": ""22:00:00"",
+""value"": 72.0
+},
+{
+""time"": ""23:00:00"",
+""value"": 65.0
+},
+{
+""time"": ""00:00:00"",
+""value"": 58.0
+}
+]
+}
+}"
+227,Generate a daily-average windSpeed summary for location 12 covering the period 2025-12-24T23:15:00Z through 2026-01-05T11:45:00Z.,NONE,WIND,"{""start"": ""2025-12-24T23:15:00Z"", ""end"": ""2026-01-05T11:45:00Z""}","{""dailyAverages"": [{""date"": ""2025-12-24"", ""avgSpeed"": 10.5, ""avgDirection"": 120, ""maxSpeed"": 15.2, ""minSpeed"": 8.9}, {""date"": ""2025-12-25"", ""avgSpeed"": 9.8, ""avgDirection"": 118, ""maxSpeed"": 14.1, ""minSpeed"": 8.5}, {""date"": ""2025-12-26"", ""avgSpeed"": 11.4, ""avgDirection"": 116, ""maxSpeed"": 15.8, ""minSpeed"": 9.1}, {""date"": ""2025-12-27"", ""avgSpeed"": 10.2, ""avgDirection"": 122, ""maxSpeed"": 14.5, ""minSpeed"": 8.8}, {""date"": ""2025-12-28"", ""avgSpeed"": 10.8, ""avgDirection"": 114, ""maxSpeed"": 15.3, ""minSpeed"": 9.0}, {""date"": ""2025-12-29"", ""avgSpeed"": 11.1, ""avgDirection"": 112, ""maxSpeed"": 15.9, ""minSpeed"": 9.2}, {""date"": ""2025-12-30"", ""avgSpeed"": 10.4, ""avgDirection"": 121, ""maxSpeed"": 15.0, ""minSpeed"": 9.1}, {""date"": ""2026-01-01"", ""avgSpeed"": 9.7, ""avgDirection"": 119, ""maxSpeed"": 14.2, ""minSpeed"": 8.6}]}","{
+""method"": ""NONE"",
+""path"": ""WIND"",
+""header"": {
+""start"": ""2025-12-24T23:15:00Z"",
+""end"": ""2026-01-05T11:45:00Z""
+},
+""json"": {
+""dailyAverages"": [
+{
+""date"": ""2025-12-24"",
+""avgSpeed"": 10.5,
+""avgDirection"": 120,
+""maxSpeed"": 15.2,
+""minSpeed"": 8.9
+},
+{
+""date"": ""2025-12-25"",
+""avgSpeed"": 9.8,
+""avgDirection"": 118,
+""maxSpeed"": 14.1,
+""minSpeed"": 8.5
+},
+{
+""date"": ""2025-12-26"",
+""avgSpeed"": 11.4,
+""avgDirection"": 116,
+""maxSpeed"": 15.8,
+""minSpeed"": 9.1
+},
+{
+""date"": ""2025-12-27"",
+""avgSpeed"": 10.2,
+""avgDirection"": 122,
+""maxSpeed"": 14.5,
+""minSpeed"": 8.8
+},
+{
+""date"": ""2025-12-28"",
+""avgSpeed"": 10.8,
+""avgDirection"": 114,
+""maxSpeed"": 15.3,
+""minSpeed"": 9.0
+},
+{
+""date"": ""2025-12-29"",
+""avgSpeed"": 11.1,
+""avgDirection"": 112,
+""maxSpeed"": 15.9,
+""minSpeed"": 9.2
+},
+{
+""date"": ""2025-12-30"",
+""avgSpeed"": 10.4,
+""avgDirection"": 121,
+""maxSpeed"": 15.0,
+""minSpeed"": 9.1
+},
+{
+""date"": ""2026-01-01"",
+""avgSpeed"": 9.7,
+""avgDirection"": 119,
+""maxSpeed"": 14.2,
+""minSpeed"": 8.6
+}
+]
+}
+}"
+228,Retrieve a daily minimum temperature summary for location 13 from 2025-12-27T04:00:00Z to 2026-01-07T20:00:00Z.,GET,/data/temperature/daily,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/data/temperature/daily"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""location"": ""13"",
+""start_date"": ""2025-12-27T04:00:00Z"",
+""end_date"": ""2026-01-07T20:00:00Z""
+}
+}"
+229,Return an aggregated humidity overview for location 14 using daily maximums between 2025-12-29T09:45:00Z and 2026-01-10T03:15:00Z.,NONE,/data/aggregated_humidity,"{""date"": ""date"", ""max_humidity"": ""max_humidity""}","{""date"": [""2025-12-29T09:45:00Z"", ""2026-01-10T03:15:00Z""], ""max_humidity"": [""85.5"", ""87.8""]}","{
+  ""method"": ""NONE"",
+  ""path"": ""/data/aggregated_humidity"",
+  ""header"": {
+    ""date"": ""date"",
+    ""max_humidity"": ""max_humidity""
+  },
+  ""json"": {
+    ""date"": [""2025-12-29T09:45:00Z"", ""2026-01-10T03:15:00Z""],
+    ""max_humidity"": [""85.5"", ""87.8""]
+  }
+}"
+230,Compute an hourly-average wind speed summary for location 15 from 2025-12-31T14:30:00Z to 2026-01-12T02:30:00Z.,NONE,,,,"{
+  ""method"": ""NONE"",
+  ""path"": ""WIND"",
+  ""header"": {
+    ""start"": ""2025-12-31T14:30:00Z"",
+    ""end"": ""2026-01-12T02:30:00Z""
+  },
+  ""json"": {
+    ""hourly"": [
+      {
+        ""time"": ""2025-12-31T14:30:00Z"",
+        ""avgSpeed"": 5.2
+      },
+      {
+        ""time"": ""2025-12-31T15:00:00Z"",
+        ""avgSpeed"": 4.8
+      },
+      {
+        ""time"": ""2025-12-31T15:30:00Z"",
+        ""avgSpeed"": 5.0
+      },
+      {
+        ""time"": ""2025-12-31T16:00:00Z"",
+        ""avgSpeed"": 4.9
+      },
+      {
+        ""time"": ""2025-12-31T16:30:00Z"",
+        ""avgSpeed"": 5.1
+      },
+      {
+        ""time"": ""2025-12-31T17:00:00Z"",
+        ""avgSpeed"": 4.7
+      },
+      {
+        ""time"": ""2025-12-31T17:30:00Z"",
+        ""avgSpeed"": 4.9
+      },
+      {
+        ""time"": ""2025-12-31T18:00:00Z"",
+        ""avgSpeed"": 5.0
+      },
+      {
+        ""time"": ""2025-12-31T18:30:00Z"",
+        ""avgSpeed"": 4.8
+      },
+      {
+        ""time"": ""2025-12-31T19:00:00Z"",
+        ""avgSpeed"": 5.1
+      },
+      {
+        ""time"": ""2025-12-31T19:30:00Z"",
+        ""avgSpeed"": 4.9
+      },
+      {
+        ""time"": ""2025-12-31T20:00:00Z"",
+        ""avgSpeed"": 5.0
+      },
+      {
+        ""time"": ""2025-12-31T20:30:00Z"",
+        ""avgSpeed"": 4.8
+      },
+      {
+        ""time"": ""2025-12-31T21:00:00Z"",
+        ""avgSpeed"": 5.1
+      },
+      {
+        ""time"": ""2025-12-31T21:30:00Z"",
+        ""avgSpeed"": 4.9
+      },
+      {
+        ""time"": ""2025-12-31T22:00:00Z"",
+        ""avgSpeed"": 5.0
+      },
+      {
+        ""time"": ""2025-"
+231,Fetch a daily-average temperature summary for location 16 spanning 2026-01-02T19:00:00Z through 2026-01-14T11:00:00Z.,GET,/data/temperature/daily,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/data/temperature/daily"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""location"": ""16"",
+""start_date"": ""2026-01-02T19:00:00Z"",
+""end_date"": ""2026-01-14T11:00:00Z""
+}
+}"
+232,Provide a daily minimum humidity rollup for location 17 from 2026-01-05T00:20:00Z to 2026-01-16T16:40:00Z.,NONE,,,,"{
+""method"": ""GET"",
+""path"": ""17"",
+""header"": {
+""start"": ""2026-01-05T00:20:00Z"",
+""end"": ""2026-01-16T16:40:00Z""
+},
+""json"": {
+""minimumHumidity"": [
+{
+""date"": ""2026-01-05T08:00:00Z"",
+""value"": 35
+},
+{
+""date"": ""2026-01-05T12:00:00Z"",
+""value"": 45
+},
+{
+""date"": ""2026-01-06T00:00:00Z"",
+""value"": 50
+},
+{
+""date"": ""2026-01-06T12:00:00Z"",
+""value"": 55
+},
+{
+""date"": ""2026-01-07T00:00:00Z"",
+""value"": 60
+},
+{
+""date"": ""2026-01-07T12:00:00Z"",
+""value"": 65
+},
+{
+""date"": ""2026-01-08T00:00:00Z"",
+""value"": 70
+},
+{
+""date"": ""2026-01-08T12:00:00Z"",
+""value"": 75
+},
+{
+""date"": ""2026-01-09T00:00:00Z"",
+""value"": 80
+},
+{
+""date"": ""2026-01-09T12:00:00Z"",
+""value"": 85
+},
+{
+""date"": ""2026-01-10T00:00:00Z"",
+""value"": 90
+},
+{
+""date"": ""2026-01-10T12:00:00Z"",
+""value"": 95
+},
+{
+""date"": ""2026-01-11T00:00:00Z"",
+""value"": 100
+},
+{
+""date"": ""2026-01-11T12:00:00Z"",
+""value"": 105
+},
+{
+""date"": ""2026-01-12T00:00:00Z"",
+""value"": 110
+},
+{
+""date"": ""2026-01-12T12:00:00Z"",
+""value"": 115
+},
+{
+""date"": ""2026-01-13T00:00:00Z"",
+""value"": 120
+},
+{
+""date"": ""2026-01-13T12:00:00Z"",
+""value"": 125
+},
+{
+""date"": ""2026-01-14T00:00:00Z"",
+""value"": 130"
+233,Generate a daily-maximum windSpeed summary for location 18 across 2026-01-07T06:00:00Z to 2026-01-18T22:00:00Z.,NONE,WIND,"{""date"": ""2026-01-07T06:00:00Z"", ""time"": ""2026-01-18T22:00:00Z"", ""location"": ""18"", ""variables"": [""WS""]}","{""dailyMaxWindSpeed"": [{""date"": ""2026-01-07T06:00:00Z"", ""maxSpeed"": 15.5}, {""date"": ""2026-01-10T12:00:00Z"", ""maxSpeed"": 18.2}, {""date"": ""2026-01-12T00:00:00Z"", ""maxSpeed"": 16.8}, {""date"": ""2026-01-14T18:00:00Z"", ""maxSpeed"": 17.5}, {""date"": ""2026-01-16T14:00:00Z"", ""maxSpeed"": 18.8}, {""date"": ""2026-01-18T22:00:00Z"", ""maxSpeed"": 15.8}]}","{
+""method"": ""NONE"",
+""path"": ""WIND"",
+""header"": {
+""date"": ""2026-01-07T06:00:00Z"",
+""time"": ""2026-01-18T22:00:00Z"",
+""location"": ""18"",
+""variables"": [""WS""]
+},
+""json"": {
+""dailyMaxWindSpeed"": [
+{
+""date"": ""2026-01-07T06:00:00Z"",
+""maxSpeed"": 15.5
+},
+{
+""date"": ""2026-01-10T12:00:00Z"",
+""maxSpeed"": 18.2
+},
+{
+""date"": ""2026-01-12T00:00:00Z"",
+""maxSpeed"": 16.8
+},
+{
+""date"": ""2026-01-14T18:00:00Z"",
+""maxSpeed"": 17.5
+},
+{
+""date"": ""2026-01-16T14:00:00Z"",
+""maxSpeed"": 18.8
+},
+{
+""date"": ""2026-01-18T22:00:00Z"",
+""maxSpeed"": 15.8
+}
+]
+}
+}"
+234,Create an hourly-average temperature summary for location 19 between 2026-01-09T11:10:00Z and 2026-01-21T03:50:00Z.,PATCH,19,"{""start"": ""2026-01-09T11:10:00Z"", ""end"": ""2026-01-21T03:50:00Z""}","{""hourly"": [{""time"": ""2026-01-09T11:10:00Z"", ""temp"": 15.5}, {""time"": ""2026-01-10T00:10:00Z"", ""temp"": 14.8}, {""time"": ""2026-01-11T00:10:00Z"", ""temp"": 15.1}, {""time"": ""2026-01-12T00:10:00Z"", ""temp"": 14.9}, {""time"": ""2026-01-13T00:10:00Z"", ""temp"": 15.2}, {""time"": ""2026-01-14T00:10:00Z"", ""temp"": 15.0}, {""time"": ""2026-01-15T00:10:00Z"", ""temp"": 14.8}, {""time"": ""2026-01-16T00:10:00Z"", ""temp"": 15.0}, {""time"": ""2026-01-17T00:10:00Z"", ""temp"": 14.7}, {""time"": ""2026-01-18T00:10:00Z"", ""temp"": 15.1}, {""time"": ""2026-01-19T00:10:00Z"", ""temp"": 14.9}, {""time"": ""2026-01-20T00:10:00Z"", ""temp"": 15.0}, {""time"": ""2026-01-21T00:10:00Z"", ""temp"": 14.8}]}","{
+  ""method"": ""PATCH"",
+  ""path"": ""19"",
+  ""header"": {
+    ""start"": ""2026-01-09T11:10:00Z"",
+    ""end"": ""2026-01-21T03:50:00Z""
+  },
+  ""json"": {
+    ""hourly"": [
+      {
+        ""time"": ""2026-01-09T11:10:00Z"",
+        ""temp"": 15.5
+      },
+      {
+        ""time"": ""2026-01-10T00:10:00Z"",
+        ""temp"": 14.8
+      },
+      {
+        ""time"": ""2026-01-11T00:10:00Z"",
+        ""temp"": 15.1
+      },
+      {
+        ""time"": ""2026-01-12T00:10:00Z"",
+        ""temp"": 14.9
+      },
+      {
+        ""time"": ""2026-01-13T00:10:00Z"",
+        ""temp"": 15.2
+      },
+      {
+        ""time"": ""2026-01-14T00:10:00Z"",
+        ""temp"": 15.0
+      },
+      {
+        ""time"": ""2026-01-15T00:10:00Z"",
+        ""temp"": 14.8
+      },
+      {
+        ""time"": ""2026-01-16T00:10:00Z"",
+        ""temp"": 15.0
+      },
+      {
+        ""time"": ""2026-01-17T00:10:00Z"",
+        ""temp"": 14.7
+      },
+      {
+        ""time"": ""2026-01-18T00:10:00Z"",
+        ""temp"": 15.1
+      },
+      {
+        ""time"": ""2026-01-19T00:10:00Z"",
+        ""temp"": 14.9
+      },
+      {
+        ""time"": ""2026-01-20T00:10:00Z"",
+        ""temp"": 15.0
+      },
+      {
+        ""time"": ""2026-01-21T00:10:00Z"",
+        ""temp"": 14.8
+      }
+    ]
+  }
+}"
+235,Return a daily-average humidity summary for location 20 covering 2026-01-11T16:00:00Z to 2026-01-23T08:00:00Z.,GET,/data/humidity,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/data/humidity"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""date"": ""2026-01-11T16:00:00Z"",
+""to"": ""2026-01-23T08:00:00Z"",
+""location"": ""20"",
+""variables"": [""humidity""]
+}
+}"
+236,"List up to 120 stations, skipping the first 40 entries (pagination: limit 120, offset 40).",GET,/stations,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""limit"": 120,
+    ""offset"": 40
+  }
+}"
+237,Fetch station details for station id 17.,GET,/stations/17,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/17"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""station_id"": 17
+  }
+}"
+238,Get the most recent weather reading for station 33 using metric units.,GET,/weather/data/33,"{""Accepts"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/weather/data/33"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""status"": 200,
+""data"": {
+""time"": ""2023-10-27T17:00:00Z"",
+""weather"": {
+""temperature"": 25.5,
+""conditions"": ""Cloudy"",
+""wind_speed"": 5.2,
+""humidity"": 68
+}
+}
+}
+}"
+239,Show the latest weather for station 33 but in imperial units (Fahrenheit/mph).,GET,/weather,"{""Accepts"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/weather"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""location"": {
+""lat"": 37.7833,
+""lon"": -122.4167
+},
+""time"": ""2023-10-27T17:00:00Z""
+}
+}"
+240,"Pull station 9 weather records between 2026-01-02T00:00:00Z and 2026-01-06T12:00:00Z, sorted newest-first, max 250 entries.",GET,/weather/pullstation/9/historic,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/pullstation/9/historic"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2026-01-02T00:00:00Z"",
+    ""end_date"": ""2026-01-06T12:00:00Z"",
+    ""max_entries"": 250
+  }
+}"
+241,"Retrieve up to 1000 observations for station 9 from 2026-01-02T00:00:00Z to 2026-01-06T12:00:00Z, ordered oldest-first.",GET,/data/stations/9,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/stations/9"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2026-01-02T00:00:00Z"",
+    ""end_date"": ""2026-01-06T12:00:00Z""
+  }
+}"
+242,Look up the latest weather using stationId as a query parameter (stationId=44).,GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""stationId"": 44
+  }
+}"
+243,Get weather record details by weatherId 9051.,GET,/data/2.5/weather,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/2.5/weather"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""params"": {
+      ""weatherId"": 9051
+    }
+  }
+}"
+244,"Find the latest weather near coordinates (52.5200, 13.4050) within 7.5 km.",GET,/weather,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": {
+      ""lat"": 52.5200,
+      ""lon"": 13.4050
+    },
+    ""radius"": 7.5,
+    ""units"": ""metric""
+  }
+}"
+245,"Retrieve approximate latest weather close to (48.8566, 2.3522) using the default radius.",GET,/weather/closure,"{""X-API-KEY"": ""YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/closure"",
+  ""header"": {
+    ""X-API-KEY"": ""YOUR_API_KEY""
+  },
+  ""json"": {
+    ""latitude"": 48.8566,
+    ""longitude"": 2.3522
+  }
+}"
+246,Get the latest weather for Berlin in Germany using country=DE and town=Berlin.,GET,/weather,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""country"": ""DE"",
+    ""town"": ""Berlin""
+  }
+}"
+247,"Request the newest weather update for Seattle, US by place lookup (country US, town Seattle).",GET,/weather/forecast,"{""Accepts"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/forecast"",
+  ""header"": {
+    ""Accepts"": ""application/json""
+  },
+  ""json"": {
+    ""place"": ""Seattle, US""
+  }
+}"
+248,List cold alerts for station 12 where temperature is below -15°C.,NONE,/metars/alerts,"{""Accept-Encoding"": ""identity"", ""Content-Type"": ""application/json""}","{""alertList"": [{""stationId"": ""12"", ""temperature"": -18.5, ""time"": ""2023-10-27T12:00:00Z""}, {""stationId"": ""12"", ""temperature"": -16.8, ""time"": ""2023-10-27T12:15:00Z""}, {""stationId"": ""12"", ""temperature"": -15.2, ""time"": ""2023-10-27T12:30:00Z""}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""/metars/alerts"",
+  ""header"": {
+    ""Accept-Encoding"": ""identity"",
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""alertList"": [
+      {
+        ""stationId"": ""12"",
+        ""temperature"": -18.5,
+        ""time"": ""2023-10-27T12:00:00Z""
+      },
+      {
+        ""stationId"": ""12"",
+        ""temperature"": -16.8,
+        ""time"": ""2023-10-27T12:15:00Z""
+      },
+      {
+        ""stationId"": ""12"",
+        ""temperature"": -15.2,
+        ""time"": ""2023-10-27T12:30:00Z""
+      }
+    ]
+  }
+}"
+249,Show hot alerts for station 12 when temperature is above 34°C.,GET,/api/hotalerts,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/hotalerts"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""temperature"": {
+      ""gt"": 34
+    }
+  }
+}"
+250,Return station 19 alerts for extreme temperatures outside -3°C to 29°C.,GET,/return_station_19/alerts,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/return_station_19/alerts"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""conditions"": [
+      {
+        ""temperature"": {
+          ""greaterThan"": -3,
+          ""lessThan"": 29
+        }
+      }
+    ]
+  }
+}"
+251,"Compare temperature across stations 1,2,3,4,5 for 2026-01-10T00:00:00Z through 2026-01-14T00:00:00Z.",GET,/api/data/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/data/temperature"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2026-01-10T00:00:00Z"",
+    ""end_date"": ""2026-01-14T00:00:00Z"",
+    ""stations"": [""1"", ""2"", ""3"", ""4"", ""5""]
+  }
+}"
+252,"Compare humidity across stations 6,7,8,9 over 2026-01-12T06:00:00Z to 2026-01-18T18:00:00Z.",GET,/data/humidity,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/humidity"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2026-01-12T06:00:00Z"",
+    ""end_date"": ""2026-01-18T18:00:00Z""
+  }
+}"
+253,"Run a windSpeed comparison for stations 10,11,12 from 2026-01-15T03:00:00Z to 2026-01-20T21:00:00Z.",GET,/wind_speed,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/wind_speed"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""start_date"": ""2026-01-15T03:00:00Z"",
+    ""end_date"": ""2026-01-20T21:00:00Z"",
+    ""stations"": [10, 11, 12]
+  }
+}"
+254,List stations for location 4 so I can see which devices belong to it.,GET,/stations/location/4,"{""Authorization"": ""Bearer ""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/location/4"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""location"": 4
+  }
+}"
+255,Fetch the station roster for location 9.,GET,/api/v1/stations/9,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/api/v1/stations/9"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""success"": true,
+    ""data"": {
+      ""stationRoster"": {
+        ""rows"": [
+          {
+            ""id"": ""1234"",
+            ""name"": ""Station A"",
+            ""type"": ""Main Station"",
+            ""location"": {
+              ""latitude"": 40.7128,
+              ""longitude"": -74.0060
+            }
+          },
+          {
+            ""id"": ""5678"",
+            ""name"": ""Station B"",
+            ""type"": ""Freight Terminal"",
+            ""location"": {
+              ""latitude"": 40.7125,
+              ""longitude"": -74.0055
+            }
+          }
+        ]
+      }
+    }
+  }
+}"
+256,Generate a daily-min temperature summary for location 2 between 2025-12-15T00:00:00Z and 2025-12-29T00:00:00Z.,NONE,/weather/2m/summary,"{""date"": ""2025-12-15T00:00:00Z"", ""end_date"": ""2025-12-29T00:00:00Z""}","{""temperature"": {""2025-12-15T06:00:00Z"": 10.5, ""2025-12-15T12:00:00Z"": 11.0, ""2025-12-15T18:00:00Z"": 10.8, ""2025-12-15T24:00:00Z"": 10.7, ""2025-12-20T06:00:00Z"": 11.2, ""2025-12-20T12:00:00Z"": 11.5, ""2025-12-20T18:00:00Z"": 11.1, ""2025-12-20T24:00:00Z"": 11.0}}","{
+""method"": ""NONE"",
+""path"": ""/weather/2m/summary"",
+""header"": {
+""date"": ""2025-12-15T00:00:00Z"",
+""end_date"": ""2025-12-29T00:00:00Z""
+},
+""json"": {
+""temperature"": {
+""2025-12-15T06:00:00Z"": 10.5,
+""2025-12-15T12:00:00Z"": 11.0,
+""2025-12-15T18:00:00Z"": 10.8,
+""2025-12-15T24:00:00Z"": 10.7,
+""2025-12-20T06:00:00Z"": 11.2,
+""2025-12-20T12:00:00Z"": 11.5,
+""2025-12-20T18:00:00Z"": 11.1,
+""2025-12-20T24:00:00Z"": 11.0
+}
+}
+}"
+257,Produce a daily-max humidity summary for location 2 from 2025-12-15T00:00:00Z to 2025-12-29T00:00:00Z.,GET,/data/2m/hourly,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/data/2m/hourly"",
+""header"": {
+""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+""start_time"": ""2025-12-15T00:00:00Z"",
+""end_time"": ""2025-12-29T00:00:00Z""
+}
+}"
+258,Compute an hourly-average wind speed rollup for location 7 across 2026-01-05T12:30:00Z to 2026-01-09T23:30:00Z.,PATCH,7,"{""start_date"": ""2026-01-05T12:30:00Z"", ""end_date"": ""2026-01-09T23:30:00Z""}","{""hourly_winds"": {""time_step"": ""1h"", ""values"": [{""time"": ""2026-01-05T12:30:00Z"", ""wind_speed"": 10.5}, {""time"": ""2026-01-05T13:30:00Z"", ""wind_speed"": 11.2}, {""time"": ""2026-01-05T14:30:00Z"", ""wind_speed"": 10.8}, {""time"": ""2026-01-05T15:30:00Z"", ""wind_speed"": 11.5}, {""time"": ""2026-01-05T16:30:00Z"", ""wind_speed"": 11.0}, {""time"": ""2026-01-05T17:30:00Z"", ""wind_speed"": 10.7}, {""time"": ""2026-01-05T18:30:00Z"", ""wind_speed"": 11.0}, {""time"": ""2026-01-05T19:30:00Z"", ""wind_speed"": 10.8}, {""time"": ""2026-01-05T20:30:00Z"", ""wind_speed"": 11.2}, {""time"": ""2026-01-05T21:30:00Z"", ""wind_speed"": 10.5}, {""time"": ""2026-01-05T22:30:00Z"", ""wind_speed"": 11.0}, {""time"": ""2026-01-05T23:30:00Z"", ""wind_speed"": 10.8}]}}","{
+  ""method"": ""PATCH"",
+  ""path"": ""7"",
+  ""header"": {
+    ""start_date"": ""2026-01-05T12:30:00Z"",
+    ""end_date"": ""2026-01-09T23:30:00Z""
+  },
+  ""json"": {
+    ""hourly_winds"": {
+      ""time_step"": ""1h"",
+      ""values"": [
+        {
+          ""time"": ""2026-01-05T12:30:00Z"",
+          ""wind_speed"": 10.5
+        },
+        {
+          ""time"": ""2026-01-05T13:30:00Z"",
+          ""wind_speed"": 11.2
+        },
+        {
+          ""time"": ""2026-01-05T14:30:00Z"",
+          ""wind_speed"": 10.8
+        },
+        {
+          ""time"": ""2026-01-05T15:30:00Z"",
+          ""wind_speed"": 11.5
+        },
+        {
+          ""time"": ""2026-01-05T16:30:00Z"",
+          ""wind_speed"": 11.0
+        },
+        {
+          ""time"": ""2026-01-05T17:30:00Z"",
+          ""wind_speed"": 10.7
+        },
+        {
+          ""time"": ""2026-01-05T18:30:00Z"",
+          ""wind_speed"": 11.0
+        },
+        {
+          ""time"": ""2026-01-05T19:30:00Z"",
+          ""wind_speed"": 10.8
+        },
+        {
+          ""time"": ""2026-01-05T20:30:00Z"",
+          ""wind_speed"": 11.2
+        },
+        {
+          ""time"": ""2026-01-05T21:30:00Z"",
+          ""wind_speed"": 10.5
+        },
+        {
+          ""time"": ""2026-01-05T22:30:00Z"",
+          ""wind_speed"": 11.0
+        },
+        {
+          ""time"": ""2026-01-05T23:30:00Z"",
+          ""wind_speed"": 10.8
+        }
+      ]
+    }
+  }
+}"
+259,"Create a new location named 'Reykjavik Harbour' in IS at (64.1466, -21.9426).",PUT,/locations,"{""Content-Type"": ""application/json""}","{""name"": ""Reykjavik Harbour"", ""latitude"": 64.1466, ""longitude"": -21.9426, ""description"": ""The main harbour of Reykjavík, Iceland.""}","{
+  ""method"": ""PUT"",
+  ""path"": ""/locations"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""name"": ""Reykjavik Harbour"",
+    ""latitude"": 64.1466,
+    ""longitude"": -21.9426,
+    ""description"": ""The main harbour of Reykjavík, Iceland.""
+  }
+}"
+260,"Add a location 'Lisbon Old Town' in PT with coordinates (38.7167, -9.1333).",PUT,/location,"{""Content-Type"": ""application/json""}","{""location"": {""latitude"": 38.7167, ""longitude"": -9.1333}}","{
+  ""method"": ""PUT"",
+  ""path"": ""/location"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""location"": {
+      ""latitude"": 38.7167,
+      ""longitude"": -9.1333
+    }
+  }
+}"
+261,Create a person record for 'Marie Curie' using marie.curie@example.org.,NONE,Marie Curie,"{""name"": ""Marie Curie"", ""born"": ""1867-11-7"", ""died"": ""1934-07-04"", ""nationality"": ""Polish"", ""country"": ""France""}","{""born_date"": ""1867-11-07"", ""death_date"": ""1934-07-04"", ""nationality"": ""Polish"", ""country"": ""France"", ""achievements"": [{""title"": ""Discovery of radium and polonium"", ""year"": 1898}, {""title"": ""Nobel Prize in Physics"", ""year"": 1911}, {""title"": ""First woman to win a Nobel Prize"", ""year"": 1911}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""Marie Curie"",
+  ""header"": {
+    ""name"": ""Marie Curie"",
+    ""born"": ""1867-11-7"",
+    ""died"": ""1934-07-04"",
+    ""nationality"": ""Polish"",
+    ""country"": ""France""
+  },
+  ""json"": {
+    ""born_date"": ""1867-11-07"",
+    ""death_date"": ""1934-07-04"",
+    ""nationality"": ""Polish"",
+    ""country"": ""France"",
+    ""achievements"": [
+      {
+        ""title"": ""Discovery of radium and polonium"",
+        ""year"": 1898
+      },
+      {
+        ""title"": ""Nobel Prize in Physics"",
+        ""year"": 1911
+      },
+      {
+        ""title"": ""First woman to win a Nobel Prize"",
+        ""year"": 1911
+      }
+    ]
+  }
+}"
+262,Register 'Alan Turing' as a person (alan.turing@example.org).,POST,/users,"{""Content-Type"": ""application/json""}","{""person"": {""name"": ""Alan Turing"", ""email"": ""alan.turing@example.org""}}","{
+  ""method"": ""POST"",
+  ""path"": ""/users"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""person"": {
+      ""name"": ""Alan Turing"",
+      ""email"": ""alan.turing@example.org""
+    }
+  }
+}"
+263,Create a station named 'Harbour Anemometer' linked to locationId 21 and owned by personId 7.,POST,/stations,"{""Authorization"": ""Bearer "", ""Content-Type"": ""application/json""}","{""locationId"": 21, ""owner"": 7, ""name"": ""Harbour Anemometer"", ""description"": ""Anemometer measuring wind speed and direction at Harbour A."", ""coordinates"": {""latitude"": 37.78825, ""longitude"": -122.41945}, ""data"": {""windSpeed"": {""value"": 10.5, ""unit"": ""m/s""}, ""windDirection"": {""value"": 120, ""unit"": ""°""}}}","{
+  ""method"": ""POST"",
+  ""path"": ""/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      , ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""locationId"": 21,
+    ""owner"": 7,
+    ""name"": ""Harbour Anemometer"",
+    ""description"": ""Anemometer measuring wind speed and direction at Harbour A."",
+    ""coordinates"": {
+      ""latitude"": 37.78825,
+      ""longitude"": -122.41945
+    },
+    ""data"": {
+      ""windSpeed"": {
+        ""value"": 10.5,
+        ""unit"": ""m/s""
+      },
+      ""windDirection"": {
+        ""value"": 120,
+        ""unit"": ""°""
+      }
+    }
+  }
+}"
+264,Register a new station 'Old Town Rooftop' at location 22 with person 8 as the owner.,POST,/api/stations,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""station"": {""name"": ""Old Town Rooftop"", ""location"": {""latitude"": 22.3456, ""longitude"": -122.0345}, ""owner"": {""person"": 8}}}","{
+  ""method"": ""POST"",
+  ""path"": ""/api/stations"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""station"": {
+      ""name"": ""Old Town Rooftop"",
+      ""location"": {
+        ""latitude"": 22.3456,
+        ""longitude"": -122.0345
+      },
+      ""owner"": {
+        ""person"": 8
+      }
+    }
+  }
+}"
+265,Batch insert three observations into station 12 at 2-hour intervals starting 2026-02-01T00:00:00Z.,POST,/your_path/to/insert_data,"{""Content-Type"": ""application/json""}","{""data"": [{""timestamp"": ""2026-02-01T00:00:00Z"", ""value1"": 10, ""value2"": 20, ""value3"": 30}, {""timestamp"": ""2026-02-01T02:00:00Z"", ""value1"": 40, ""value2"": 50, ""value3"": 60}, {""timestamp"": ""2026-02-01T04:00:00Z"", ""value1"": 70, ""value2"": 80, ""value3"": 90}]}","{
+  ""method"": ""POST"",
+  ""path"": ""/your_path/to/insert_data"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""data"": [
+      {
+        ""timestamp"": ""2026-02-01T00:00:00Z"",
+        ""value1"": 10,
+        ""value2"": 20,
+        ""value3"": 30
+      },
+      {
+        ""timestamp"": ""2026-02-01T02:00:00Z"",
+        ""value1"": 40,
+        ""value2"": 50,
+        ""value3"": 60
+      },
+      {
+        ""timestamp"": ""2026-02-01T04:00:00Z"",
+        ""value1"": 70,
+        ""value2"": 80,
+        ""value3"": 90
+      }
+    ]
+  }
+}"
+266,Insert a small batch of weather readings for station 33 spanning 2026-02-03T06:00:00Z to 2026-02-03T10:00:00Z.,NONE,33,"{""time"": ""2026-02-03T06:00:00Z"", ""station"": ""33"", ""variable"": ""Temperature""}","{""values"": [{""time"": ""2026-02-03T06:00:00Z"", ""value"": 15.5}, {""time"": ""2026-02-03T07:00:00Z"", ""value"": 16.0}, {""time"": ""2026-02-03T08:00:00Z"", ""value"": 15.8}, {""time"": ""2026-02-03T09:00:00Z"", ""value"": 16.2}, {""time"": ""2026-02-03T10:00:00Z"", ""value"": 15.9}]}","{
+  ""method"": ""NONE"",
+  ""path"": ""33"",
+  ""header"": {
+    ""time"": ""2026-02-03T06:00:00Z"",
+    ""station"": ""33"",
+    ""variable"": ""Temperature""
+  },
+  ""json"": {
+    ""values"": [
+      {
+        ""time"": ""2026-02-03T06:00:00Z"",
+        ""value"": 15.5
+      },
+      {
+        ""time"": ""2026-02-03T07:00:00Z"",
+        ""value"": 16.0
+      },
+      {
+        ""time"": ""2026-02-03T08:00:00Z"",
+        ""value"": 15.8
+      },
+      {
+        ""time"": ""2026-02-03T09:00:00Z"",
+        ""value"": 16.2
+      },
+      {
+        ""time"": ""2026-02-03T10:00:00Z"",
+        ""value"": 15.9
+      }
+    ]
+  }
+}"
+267,Run an advanced query for Berlin (DE) returning temperature and humidity with hourly averages from 2025-12-05T00:00:00Z to 2025-12-12T00:00:00Z.,GET,/data/temperature?location=Berlin&timeframe=hourly&start=2025-12-05T00:00:00Z&end=2025-12-12T00:00:00Z,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/temperature?location=Berlin&timeframe=hourly&start=2025-12-05T00:00:00Z&end=2025-12-12T00:00:00Z"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""metrics"": [""temperature"", ""humidity""]
+  }
+}"
+268,"Query stations 4, 8, and 15 for windSpeed with daily minimum aggregation between 2025-12-10T06:00:00Z and 2025-12-22T18:00:00Z.",GET,"/stations/4,8,15/windSpeed","{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/4,8,15/windSpeed"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""timeframe"": {
+      ""start"": ""2025-12-10T06:00:00Z"",
+      ""end"": ""2025-12-22T18:00:00Z""
+    },
+    ""metrics"": [""windSpeed""]
+  }
+}"
+269,"Run a multi-metric query (temperature, humidity, windSpeed) with daily max for all stations from 2025-12-20T00:00:00Z to 2025-12-31T23:00:00Z.",GET,/stations/max,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/stations/max"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""timeframe"": {
+      ""start"": ""2025-12-20T00:00:00Z"",
+      ""end"": ""2025-12-31T23:00:00Z""
+    },
+    ""metric"": [""temperature"", ""humidity"", ""windspeed""],
+    ""type"": ""max""
+  }
+}"
+270,"Execute an advanced query for Paris (FR) returning humidity only, aggregated as daily average between 2026-01-02T12:00:00Z and 2026-01-14T12:00:00Z.",GET,/weather/2.5/historic/daily,"{""Authorization"": ""Bearer YOUR_API_KEY"", ""Accept"": ""application/json""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/weather/2.5/historic/daily"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY"",
+    ""Accept"": ""application/json""
+  },
+  ""json"": {
+    ""location"": ""Paris,FR"",
+    ""start"": ""2026-01-02T12:00:00Z"",
+    ""end"": ""2026-01-14T12:00:00Z""
+  }
+}"
+271,"Ask for raw (no aggregation) temperature values for stations 31, 32, 33 between 2026-01-07T00:00:00Z and 2026-01-09T00:00:00Z.",GET,/data/temperature,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+""method"": ""GET"",
+""path"": ""/data/temperature"",
+""header"": {
+  ""Authorization"": ""Bearer YOUR_API_KEY""
+},
+""json"": {
+  ""start_date"": ""2026-01-07T00:00:00Z"",
+  ""end_date"": ""2026-01-09T00:00:00Z"",
+  ""stations"": [31, 32, 33]
+}
+}"
+272,Run a Zürich (CH) query for humidity and windSpeed using daily minimum aggregation from 2025-12-28T06:00:00Z to 2026-01-08T06:00:00Z.,GET,"/opendata/weather/historic?location=CH18&variables=humidity,windspeed&period=DAILY&start=2025-12-28T06:00:00Z&end=2026-01-08T06:00:00Z","{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/opendata/weather/historic?location=CH18&variables=humidity,windspeed&period=DAILY&start=2025-12-28T06:00:00Z&end=2026-01-08T06:00:00Z"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  }
+  ,""json"": {
+    ""format"": ""JSON""
+  }
+}"
+273,Get a daily-average temperature summary for location 22 from 2026-01-01T06:00:00Z to 2026-01-15T18:00:00Z.,GET,/data/temperature/22/2026-01-01T06:00:00Z/2026-01-15T18:00:00Z,"{""Accepts"": ""application/json""}",,"{
+""method"": ""GET"",
+""path"": ""/data/temperature/22/2026-01-01T06:00:00Z/2026-01-15T18:00:00Z"",
+""header"": {
+""Accepts"": ""application/json""
+},
+""json"": {
+""temperature"": {
+""daily"": {
+""average"": 15.8
+}
+}
+}
+}"
+274,Retrieve a daily-max windSpeed summary for location 21 between 2026-01-03T00:00:00Z and 2026-01-10T12:00:00Z.,GET,/data/windSpeed,"{""Authorization"": ""Bearer YOUR_API_KEY""}",,"{
+  ""method"": ""GET"",
+  ""path"": ""/data/windSpeed"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""location"": ""21"",
+    ""startDate"": ""2026-01-03T00:00:00Z"",
+    ""endDate"": ""2026-01-10T12:00:00Z""
+  }
+}"
+275,"Update station 12 to rename it to 'Central Park Sensor', move it to location 5, and assign it to owner person 9.",PUT,/stations/12,"{""Authorization"": ""Bearer ""}","{""name"": ""Central Park Sensor"", ""location"": 5, ""owner"": 9}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/12"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""name"": ""Central Park Sensor"",
+    ""location"": 5,
+    ""owner"": 9
+  }
+}"
+276,Reassign station 7 to location 3 and update its display name to 'Downtown Rooftop Station'.,PUT,/stations/7,"{""Authorization"": ""Bearer ""}","{""location"": 3}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/7"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""location"": 3
+  }
+}"
+277,Modify station 18 by moving it under location 12 and changing the owner to person 6.,PUT,/stations/18,"{""Authorization"": ""Bearer ""}","{""location"": {""x"": 12, ""y"": 45}, ""owner"": 6}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/18"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {
+    ""location"": {
+      ""x"": 12,
+      ""y"": 45
+    },
+    ""owner"": 6
+  }
+}"
+278,Reconfigure station 63: rename it to 'Riverside Gauge' and reassign it to location 8 with person 4 as owner.,POST,/stations/63,"{""Content-Type"": ""application/json""}","{""name"": ""Riverside Gauge"", ""location"": 8}","{
+""method"": ""POST"",
+""path"": ""/stations/63"",
+""header"": {
+""Content-Type"": ""application/json""
+},
+""json"": {
+""name"": ""Riverside Gauge"",
+""location"": 8
+}
+}"
+279,"Update station 2 so it belongs to location 1 and is owned by person 1, and label it 'North Ridge Primary'.",PUT,/stations/2,"{""Authorization"": ""Bearer "", ""Content-Type"": ""application/json""}","{""location"": ""1"", ""owner"": ""1""}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/2"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      , ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""location"": ""1"",
+    ""owner"": ""1""
+  }
+}"
+280,Update person 1: change the name to 'Ada Lovelace (Admin)' and set email to ada.admin@example.com.,PUT,/users/1,"{""Authorization"": ""Bearer YOUR_API_KEY""}","{""name"": ""Ada Lovelace (Admin)"", ""email"": ""ada.admin@example.com""}","{
+  ""method"": ""PUT"",
+  ""path"": ""/users/1"",
+  ""header"": {
+    ""Authorization"": ""Bearer YOUR_API_KEY""
+  },
+  ""json"": {
+    ""name"": ""Ada Lovelace (Admin)"",
+    ""email"": ""ada.admin@example.com""
+  }
+}"
+281,Rename person 9 to 'Test User 9 - QA' and update email to testuser9.qa@example.org.,PATCH,/users/9,"{""Content-Type"": ""application/json""}","{""name"": ""Test User 9 - QA"", ""email"": ""testuser9.qa@example.org""}","{
+  ""method"": ""PATCH"",
+  ""path"": ""/users/9"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""name"": ""Test User 9 - QA"",
+    ""email"": ""testuser9.qa@example.org""
+  }
+}"
+282,Update person 15: set the name to 'Katherine G. Johnson' and change email to katherine.johnson@example.org.,PATCH,/people/15,"{""Content-Type"": ""application/json""}","{""name"": ""Katherine G. Johnson"", ""email"": ""katherine.johnson@example.org""}","{
+  ""method"": ""PATCH"",
+  ""path"": ""/people/15"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""name"": ""Katherine G. Johnson"",
+    ""email"": ""katherine.johnson@example.org""
+  }
+}"
+283,Update person 21 details: rename to 'Marie Curie (Research)' and set email to marie.curie+research@example.org.,POST,/api/people/21,"{""Content-Type"": ""application/json""}","{""person"": {""name"": ""Marie Curie (Research)"", ""email"": ""marie.curie+research@example.org""}}","{
+  ""method"": ""POST"",
+  ""path"": ""/api/people/21"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""person"": {
+      ""name"": ""Marie Curie (Research)"",
+      ""email"": ""marie.curie+research@example.org""
+    }
+  }
+}"
+284,Delete station 95 after migrating its data stream to a replacement device and decommissioning the old hardware.,DELETE,/stations/95,"{""operation"": ""DELETE""}","{""reason"": ""Migration of data stream to a replacement device and decommissioning of the old hardware.""}","{
+  ""method"": ""DELETE"",
+  ""path"": ""/stations/95"",
+  ""header"": {
+    ""operation"": ""DELETE""
+  }
+  ,""json"": {
+    ""reason"": ""Migration of data stream to a replacement device and decommissioning of the old hardware.""
+  }
+}"
+285,Remove station 5 now that its coverage has been transferred to station 6 and the legacy unit is retired.,DELETE,/stations/5,"{""Content-Type"": ""application/json""}",{},"{
+  ""method"": ""DELETE"",
+  ""path"": ""/stations/5"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {}
+}"
+286,Delete station 24 (Seattle Downtown East) because it was superseded by a newer installation and should no longer appear in inventories.,DELETE,/stations/24,"{""description"": ""Delete station 24 (Seattle Downtown East)""}","{""operation"": ""DELETE""}","{
+  ""method"": ""DELETE"",
+  ""path"": ""/stations/24"",
+  ""header"": {
+    ""description"": ""Delete station 24 (Seattle Downtown East)""
+  }
+  ,""json"": {
+    ""operation"": ""DELETE""
+  }
+}"
+287,Delete station 47 as part of deprovisioning the mobile fleet and finalizing the asset teardown workflow.,DELETE,/stations/47,"{""Content-Type"": ""application/json""}","{""reason"": ""Deprovisioning of mobile fleet and finalization of asset teardown workflow""}","{
+  ""method"": ""DELETE"",
+  ""path"": ""/stations/47"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""reason"": ""Deprovisioning of mobile fleet and finalization of asset teardown workflow""
+  }
+}"
+288,Delete person 12 after transferring all station ownerships to a new account and closing the legacy profile.,DELETE,/people/12,"{""delete"": true}",{},"{
+  ""method"": ""DELETE"",
+  ""path"": ""/people/12"",
+  ""header"": {
+    ""delete"": true
+  }
+  ,""json"": {}
+}"
+289,Remove person 7 to eliminate a duplicate entry and prevent future station assignments under the wrong identity.,DELETE,/users/7,"{""delete"": true}","{""operation"": ""DELETE""}","{
+  ""method"": ""DELETE"",
+  ""path"": ""/users/7"",
+  ""header"": {
+    ""delete"": true
+  }
+  ,""json"": {
+    ""operation"": ""DELETE""
+  }
+}"
+290,Delete person 8 (staging account) now that integration tests are complete and the environment is being cleaned up.,DELETE,/users/8,"{""Authorization"": ""Bearer ""}",{},"{
+  ""method"": ""DELETE"",
+  ""path"": ""/users/8"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+      }
+  ,
+  ""json"": {}
+}"
+291,"Permanently delete person 9 as part of QA data retention cleanup, removing the test identity from the directory.",DELETE,/data/qa/retention/person/9,"{""Authorization"": ""Bearer ""}","{""force"": true}","{
+    ""method"": ""DELETE"",
+    ""path"": ""/data/qa/retention/person/9"",
+    ""header"": {
+        ""Authorization"": ""Bearer ""
+            }
+    ,
+    ""json"": {
+        ""force"": true
+    }
+}"
+292,Delete station 12 after confirming it has been replaced and should be fully removed from the active registry.,DELETE,/stations/12,"{""operation"": ""DELETE""}",{},"{
+  ""method"": ""DELETE"",
+  ""path"": ""/stations/12"",
+  ""header"": {
+    ""operation"": ""DELETE""
+  }
+  ,""json"": {}
+}"
+293,"Remove person 21 as part of a consolidation effort, ensuring the deprecated profile is purged after migration.",DELETE,/users/21,"{""If-Match"": ""DELETE""}","{""force"": true}","{
+  ""method"": ""DELETE"",
+  ""path"": ""/users/21"",
+  ""header"": {
+    ""If-Match"": ""DELETE""
+  },
+  ""json"": {
+    ""force"": true
+  }
+}"
+294,"Update station 12 by renaming it to 'Central Park Sensor', moving it to location 5, and reassigning ownership to person 9 in one change.",PUT,/stations/12,"{""Content-Type"": ""application/json""}","{""name"": ""Central Park Sensor"", ""location"": 5, ""owner"": 9}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/12"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""name"": ""Central Park Sensor"",
+    ""location"": 5,
+    ""owner"": 9
+  }
+}"
+295,"Reconfigure station 63 to 'Riverside Gauge', switch it to location 8, and set person 4 as the new owner.",POST,/stations/63,"{""Authorization"": ""Bearer ""}","{""location"": 8, ""owner"": 4}","{
+""method"": ""POST"",
+""path"": ""/stations/63"",
+""header"": {
+""Authorization"": ""Bearer ""
+},
+""json"": {
+""location"": 8,
+""owner"": 4
+}
+}"
+296,Change station 2 to 'North Ridge Primary' while also assigning it to location 1 and person 1 for ownership.,PATCH,/change_station,"{""Authorization"": ""Bearer ""}","{""change_station"": ""North Ridge Primary"", ""location"": 1, ""person"": 1}","{
+  ""method"": ""PATCH"",
+  ""path"": ""/change_station"",
+  ""header"": {
+    ""Authorization"": ""Bearer ""
+        }
+  ,
+  ""json"": {
+    ""change_station"": ""North Ridge Primary"",
+    ""location"": 1,
+    ""person"": 1
+  }
+}"
+297,"Update station 24 to 'Seattle Downtown East', move it under location 3, and transfer ownership responsibility to person 4.",PUT,/stations/24,"{""Content-Type"": ""application/json""}","{""location"": {""x"": 122.4194, ""y"": 47.6218}, ""owner"": ""4""}","{
+  ""method"": ""PUT"",
+  ""path"": ""/stations/24"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""location"": {
+      ""x"": 122.4194,
+      ""y"": 47.6218
+    },
+    ""owner"": ""4""
+  }
+}"
+298,Revise person 1 by setting the name to 'Ada Lovelace (Admin)' and changing the email to ada.admin@example.com.,POST,/users/ada.admin@example.com,"{""Content-Type"": ""application/json""}","{""name"": ""Ada Lovelace (Admin)"", ""email"": ""ada.admin@example.com""}","{
+  ""method"": ""POST"",
+  ""path"": ""/users/ada.admin@example.com"",
+  ""header"": {
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""name"": ""Ada Lovelace (Admin)"",
+    ""email"": ""ada.admin@example.com""
+  }
+}"
+299,Update person 15 to 'Katherine G. Johnson' and switch the email to katherine.johnson@example.org in the same request.,PATCH,/people/15,"{""Authorization"": ""Bearer <your_access_token>"", ""Content-Type"": ""application/json""}","{""person"": {""name"": ""Katherine G. Johnson"", ""email"": ""katherine.johnson@example.org""}}","{
+  ""method"": ""PATCH"",
+  ""path"": ""/people/15"",
+  ""header"": {
+    ""Authorization"": ""Bearer <your_access_token>"",
+    ""Content-Type"": ""application/json""
+  },
+  ""json"": {
+    ""person"": {
+      ""name"": ""Katherine G. Johnson"",
+      ""email"": ""katherine.johnson@example.org""
+    }
+  }
+}"
+300,Adjust person 21 by renaming the record to 'Marie Curie (Research)' and updating the email to marie.curie+research@example.org.,POST,/api/person,"{""Content-Type"": ""application/json""}","{""person"": {""id"": 21, ""name"": ""Marie Curie (Research)"", ""email"": ""marie.curie+research@example.org""}}","{
+    ""method"": ""POST"",
+    ""path"": ""/api/person"",
+    ""header"": {
+        ""Content-Type"": ""application/json""
+    },
+    ""json"": {
+        ""person"": {
+            ""id"": 21,
+            ""name"": ""Marie Curie (Research)"",
+            ""email"": ""marie.curie+research@example.org""
+        }
+    }
+}"
