@@ -1,0 +1,23 @@
+API endpoint,Query parameters,JSON body,Path parameters
+GET /stations,"limit, offset (optional)",--,--
+POST /stations,--,"stationName, locationId, personId",--
+DELETE /stations,--,--,--
+DELETE /stations/{stationId},--,--,stationId
+GET /stations/{stationId},--,--,stationId
+PUT /stations/{stationId},--,"stationName, locationId, personId",stationId
+GET /stations/{stationId}/weather/latest,-- (optional header X-Units),--,stationId
+GET /stations/{stationId}/weather,"from, to, limit, sort",--,stationId
+POST /stations/{stationId}/weather/batch,--,"array of {observedAt, humidity, temperature, windSpeed}",stationId
+GET /weather/{weatherId},--,--,weatherId
+GET /weather/by-coordinates,"lat, lon, radiusKm (optional)",--,--
+GET /weather/by-place,"country, town",--,--
+GET /weather/alerts,"stationId, maxTemp, minTemp (optional)",--,--
+GET /weather/compare,"stationIds, from, to, metric (optional)",--,--
+POST /weather/query,--,"from, to, metrics, aggregation, country, town, stationIds",--
+POST /locations,--,"name, country, lat, lon",--
+GET /locations/{locationId}/stations,--,--,locationId
+GET /locations/{locationId}/weather/summary,"from, to, metric, agg",--,locationId
+POST /people,--,"name, email",--
+GET /people/{personId},--,--,personId
+PUT /people/{personId},--,"name, email",personId
+DELETE /people/{personId},--,--,personId
